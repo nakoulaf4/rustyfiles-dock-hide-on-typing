@@ -1,3 +1,684 @@
+diff --git a/crates/rf-app/locales/_source.json b/crates/rf-app/locales/_source.json
+index a17e0cf0..fa58ad13 100644
+--- a/crates/rf-app/locales/_source.json
++++ b/crates/rf-app/locales/_source.json
+@@ -21519,5 +21519,17 @@
+   "key": "USB sürücüsünü durdurma kısayolu",
+   "tr": "USB sürücüsünü durdurma kısayolu",
+   "en": "Shortcut to stop the USB drive"
++ },
++ {
++  "id": "5d3f4ec4",
++  "key": "Yazarken Dock'u gizle",
++  "tr": "Yazarken Dock'u gizle",
++  "en": "Hide the Dock while typing"
++ },
++ {
++  "id": "0985e251",
++  "key": "Klavyeden bir şey yazmaya başladığınızda Dock kayarak gizlenir. İmleci ekranın kenarına getirince ya da Dock'un bir paneli açılınca geri gelir.",
++  "tr": "Klavyeden bir şey yazmaya başladığınızda Dock kayarak gizlenir. İmleci ekranın kenarına getirince ya da Dock'un bir paneli açılınca geri gelir.",
++  "en": "When you start typing on the keyboard, the Dock slides away. It comes back when the pointer reaches the screen edge or a Dock panel opens."
+  }
+ ]
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/af.json b/crates/rf-app/locales/af.json
+index 95123406..38c1dde1 100644
+--- a/crates/rf-app/locales/af.json
++++ b/crates/rf-app/locales/af.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Regsklik op die klankknoppie maak 'n spyskaart oop",
+  "162cfb07": "'n Regsklik op die dock se klankknoppie maak 'n spyskaart oop soos die netwerkknoppie s'n: klankinstellings, volumemenger, versteek hierdie ikoon, dock-instellings. Af, maak 'n regsklik die uitvoertoestelle dadelik oop, soos dit vandag doen. Die linksklik is altyd dieselfde.",
+  "ca0d2fd0": "HyperSearch-kortpad",
+- "4178ef6a": "Kortpad om die USB-skyf te stop"
++ "4178ef6a": "Kortpad om die USB-skyf te stop",
++ "5d3f4ec4": "Versteek die Dock terwyl jy tik",
++ "0985e251": "Wanneer jy op die sleutelbord begin tik, gly die Dock weg. Dit kom terug wanneer die aanwyser die skermrand bereik of 'n Dock-paneel oopmaak."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ar.json b/crates/rf-app/locales/ar.json
+index 83ec1047..d394595e 100644
+--- a/crates/rf-app/locales/ar.json
++++ b/crates/rf-app/locales/ar.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "النقر بزر الفأرة الأيمن على زر الصوت يفتح قائمة",
+  "162cfb07": "النقر بزر الفأرة الأيمن على زر الصوت في الـ Dock يفتح قائمة مثل قائمة زر الشبكة: إعدادات الصوت، ومزج الصوت، وإخفاء هذه الأيقونة، وإعدادات الـ Dock. عند الإيقاف يفتح النقر بالزر الأيمن أجهزة الإخراج فورًا كما هو اليوم. النقر بالزر الأيسر واحد في الحالتين.",
+  "ca0d2fd0": "اختصار HyperSearch",
+- "4178ef6a": "اختصار لإيقاف محرك USB"
++ "4178ef6a": "اختصار لإيقاف محرك USB",
++ "5d3f4ec4": "إخفاء Dock أثناء الكتابة",
++ "0985e251": "عندما تبدأ في الكتابة على لوحة المفاتيح، ينزلق Dock بعيدًا. يعود عندما يصل المؤشر إلى حافة الشاشة أو عند فتح لوحة Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/be-BY.json b/crates/rf-app/locales/be-BY.json
+index d7dd83f4..050cdc2e 100644
+--- a/crates/rf-app/locales/be-BY.json
++++ b/crates/rf-app/locales/be-BY.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Правая кнопка на кнопцы гуку адкрывае меню",
+  "162cfb07": "Правая кнопка мышы на кнопцы гуку ў Dock адкрывае меню, як у кнопкі сеткі: налады гуку, мікшар гучнасці, схаваць гэты значок, налады Dock. Калі выключана, правы клік адразу адкрывае прылады вываду, як і цяпер. Левы клік у абодвух выпадках той самы.",
+  "ca0d2fd0": "Спалучэнне клавіш HyperSearch",
+- "4178ef6a": "Спалучэнне клавіш для бяспечнага выдалення USB-дыска"
++ "4178ef6a": "Спалучэнне клавіш для бяспечнага выдалення USB-дыска",
++ "5d3f4ec4": "Хаваць Dock падчас набору",
++ "0985e251": "Калі вы пачынаеце друкаваць на клавіятуры, Dock з'язджае ўбок. Ён вяртаецца, калі паказальнік дасягае краю экрана або адкрываецца панэль Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/bg.json b/crates/rf-app/locales/bg.json
+index f8125be9..bf100eea 100644
+--- a/crates/rf-app/locales/bg.json
++++ b/crates/rf-app/locales/bg.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Десен клик върху бутона за звук отваря меню",
+  "162cfb07": "Десният клик върху бутона за звук в dock отваря меню, както бутонът за мрежата: настройки на звука, миксер за силата на звука, скриване на тази икона, настройки на dock. Когато е изключено, десният клик веднага отваря изходните устройства, както става днес. Левият клик е същият и в двата случая.",
+  "ca0d2fd0": "Пряк път за HyperSearch",
+- "4178ef6a": "Пряк път за спиране на USB устройството"
++ "4178ef6a": "Пряк път за спиране на USB устройството",
++ "5d3f4ec4": "Скриване на дока при писане",
++ "0985e251": "Когато започнете да пишете на клавиатурата, докът се плъзга встрани. Връща се, когато показалецът достигне ръба на екрана или се отвори панел на дока."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ca.json b/crates/rf-app/locales/ca.json
+index 574e5104..6e3afb68 100644
+--- a/crates/rf-app/locales/ca.json
++++ b/crates/rf-app/locales/ca.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Clic dret al botó de so obre un menú",
+  "162cfb07": "Un clic dret al botó de so del Dock obre un menú com el del botó de xarxa: configuració de so, mesclador de volum, amaga aquesta icona, configuració del Dock. Desactivat, un clic dret obre de seguida els dispositius de sortida, com fa ara. El clic esquerre és el mateix en tots dos casos.",
+  "ca0d2fd0": "Drecera de HyperSearch",
+- "4178ef6a": "Drecera per expulsar la unitat USB"
++ "4178ef6a": "Drecera per expulsar la unitat USB",
++ "5d3f4ec4": "Amaga el Dock en escriure",
++ "0985e251": "Quan comences a escriure al teclat, el Dock llisca cap enfora. Torna quan el punter arriba a la vora de la pantalla o s'obre un tauler del Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/cs-CZ.json b/crates/rf-app/locales/cs-CZ.json
+index 84a53ef0..2ec5962d 100644
+--- a/crates/rf-app/locales/cs-CZ.json
++++ b/crates/rf-app/locales/cs-CZ.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Pravé tlačítko na tlačítku zvuku otevře nabídku",
+  "162cfb07": "Pravé kliknutí na tlačítko zvuku v Docku otevře nabídku jako tlačítko sítě: nastavení zvuku, mixér hlasitosti, skrýt tuto ikonu, nastavení Docku. Když je vypnuto, pravé kliknutí hned otevře výstupní zařízení, jako dosud. Levé kliknutí je v obou případech stejné.",
+  "ca0d2fd0": "Zkratka HyperSearch",
+- "4178ef6a": "Zkratka pro bezpečné odebrání USB disku"
++ "4178ef6a": "Zkratka pro bezpečné odebrání USB disku",
++ "5d3f4ec4": "Skrývat Dock při psaní",
++ "0985e251": "Když začnete psát na klávesnici, Dock odjede stranou. Vrátí se, až ukazatel dosáhne okraje obrazovky nebo se otevře panel Docku."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/da.json b/crates/rf-app/locales/da.json
+index 0ab6ea42..b77701be 100644
+--- a/crates/rf-app/locales/da.json
++++ b/crates/rf-app/locales/da.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Højreklik på lydknappen åbner en menu",
+  "162cfb07": "Et højreklik på Docks lydknap åbner en menu ligesom netværksknappens: lydindstillinger, lydstyrkeblander, skjul dette ikon, Dock-indstillinger. Når det er fra, åbner et højreklik straks outputenhederne, som i dag. Venstreklik er ens i begge tilfælde.",
+  "ca0d2fd0": "HyperSearch-genvej",
+- "4178ef6a": "Genvej til at skubbe USB-drevet ud"
++ "4178ef6a": "Genvej til at skubbe USB-drevet ud",
++ "5d3f4ec4": "Skjul docken, mens du skriver",
++ "0985e251": "Når du begynder at skrive på tastaturet, glider docken væk. Den vender tilbage, når markøren når skærmkanten, eller et dockpanel åbnes."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/de-DE.json b/crates/rf-app/locales/de-DE.json
+index 6fa065ec..1aa0084c 100644
+--- a/crates/rf-app/locales/de-DE.json
++++ b/crates/rf-app/locales/de-DE.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Rechtsklick auf die Lautstärke-Schaltfläche öffnet ein Menü",
+  "162cfb07": "Ein Rechtsklick auf die Ton-Schaltfläche des Docks öffnet ein Menü wie bei der Netzwerk-Schaltfläche: Toneinstellungen, Lautstärkemixer, dieses Symbol ausblenden, Dock-Einstellungen. Ist die Option aus, öffnet ein Rechtsklick sofort die Ausgabegeräte, wie es bisher geschieht. Der Linksklick ist in beiden Fällen gleich.",
+  "ca0d2fd0": "Tastenkürzel HyperSearch",
+- "4178ef6a": "Tastenkürzel zum Auswerfen des USB-Sticks"
++ "4178ef6a": "Tastenkürzel zum Auswerfen des USB-Sticks",
++ "5d3f4ec4": "Dock beim Tippen ausblenden",
++ "0985e251": "Sobald Sie anfangen, auf der Tastatur zu tippen, gleitet das Dock weg. Es kommt zurück, wenn der Zeiger den Bildschirmrand erreicht oder ein Dock-Panel geöffnet wird."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/el.json b/crates/rf-app/locales/el.json
+index 63cb6c0f..f49de7cf 100644
+--- a/crates/rf-app/locales/el.json
++++ b/crates/rf-app/locales/el.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Το δεξί κλικ στο κουμπί ήχου ανοίγει μενού",
+  "162cfb07": "Με δεξί κλικ στο κουμπί ήχου του Dock ανοίγει μενού όπως του κουμπιού δικτύου: ρυθμίσεις ήχου, μίκτης έντασης, απόκρυψη αυτού του εικονιδίου, ρυθμίσεις Dock. Όταν είναι ανενεργό, το δεξί κλικ ανοίγει αμέσως τις συσκευές εξόδου, όπως σήμερα. Το αριστερό κλικ είναι το ίδιο και στις δύο περιπτώσεις.",
+  "ca0d2fd0": "Συντόμευση του HyperSearch",
+- "4178ef6a": "Συντόμευση για αποσύνδεση της μονάδας USB"
++ "4178ef6a": "Συντόμευση για αποσύνδεση της μονάδας USB",
++ "5d3f4ec4": "Απόκρυψη του Dock κατά την πληκτρολόγηση",
++ "0985e251": "Μόλις αρχίσετε να πληκτρολογείτε στο πληκτρολόγιο, το Dock γλιστρά μακριά. Επιστρέφει όταν ο δείκτης φτάσει στο άκρο της οθόνης ή όταν ανοίξει ένα πλαίσιο του Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/en-GB.json b/crates/rf-app/locales/en-GB.json
+index 9b64ad4c..8582aa25 100644
+--- a/crates/rf-app/locales/en-GB.json
++++ b/crates/rf-app/locales/en-GB.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Right-click on the sound button opens a menu",
+  "162cfb07": "A right-click on the Dock's sound button opens a menu like the network button's: sound settings, volume mixer, hide this icon, Dock settings. Off, a right-click opens the output devices at once, as it does today. The left click is the same either way.",
+  "ca0d2fd0": "HyperSearch shortcut",
+- "4178ef6a": "Shortcut to stop the USB drive"
++ "4178ef6a": "Shortcut to stop the USB drive",
++ "5d3f4ec4": "Hide the dock while typing",
++ "0985e251": "When you start typing on the keyboard, the dock slides away. It comes back when the pointer reaches the edge of the screen or a dock panel opens."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/es-419.json b/crates/rf-app/locales/es-419.json
+index 0a540e7d..f82282d7 100644
+--- a/crates/rf-app/locales/es-419.json
++++ b/crates/rf-app/locales/es-419.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Clic derecho en el botón de sonido abre un menú",
+  "162cfb07": "Un clic derecho en el botón de sonido del dock abre un menú como el del botón de red: configuración de sonido, mezclador de volumen, ocultar este ícono, configuración del dock. Desactivado, un clic derecho abre de inmediato los dispositivos de salida, como hoy. El clic izquierdo es igual en ambos casos.",
+  "ca0d2fd0": "Atajo de HyperSearch",
+- "4178ef6a": "Atajo para expulsar la unidad USB"
++ "4178ef6a": "Atajo para expulsar la unidad USB",
++ "5d3f4ec4": "Ocultar el Dock al escribir",
++ "0985e251": "Cuando empiezas a escribir en el teclado, el Dock se desliza fuera de la vista. Vuelve cuando el puntero llega al borde de la pantalla o se abre un panel del Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/es-ES.json b/crates/rf-app/locales/es-ES.json
+index 5d5675b4..badf8832 100644
+--- a/crates/rf-app/locales/es-ES.json
++++ b/crates/rf-app/locales/es-ES.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "El clic derecho en el botón de sonido abre un menú",
+  "162cfb07": "Un clic derecho en el botón de sonido del Dock abre un menú como el del botón de red: configuración de sonido, mezclador de volumen, ocultar este icono y configuración del Dock. Si está desactivado, un clic derecho abre de inmediato los dispositivos de salida, como ocurre hoy. El clic izquierdo es el mismo en ambos casos.",
+  "ca0d2fd0": "Acceso directo de HyperSearch",
+- "4178ef6a": "Acceso directo para expulsar la unidad USB"
++ "4178ef6a": "Acceso directo para expulsar la unidad USB",
++ "5d3f4ec4": "Ocultar el Dock al escribir",
++ "0985e251": "Cuando empieza a escribir en el teclado, el Dock se desliza fuera de la vista. Vuelve cuando el puntero llega al borde de la pantalla o se abre un panel del Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/fa-IR.json b/crates/rf-app/locales/fa-IR.json
+index e7595b1e..1806dbe6 100644
+--- a/crates/rf-app/locales/fa-IR.json
++++ b/crates/rf-app/locales/fa-IR.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "کلیک راست روی دکمه صدا منو باز می‌کند",
+  "162cfb07": "کلیک راست روی دکمه صدای Dock، منویی مانند دکمۀ شبکه باز می‌کند: تنظیمات صدا، میکسر صدا، پنهان کردن این نماد، تنظیمات Dock. وقتی خاموش باشد، کلیک راست مانند امروز بی‌درنگ دستگاه‌های خروجی را باز می‌کند. کلیک چپ در هر دو حالت یکسان است.",
+  "ca0d2fd0": "میان‌بر HyperSearch",
+- "4178ef6a": "میان‌بر توقف درایو USB"
++ "4178ef6a": "میان‌بر توقف درایو USB",
++ "5d3f4ec4": "پنهان کردن Dock هنگام تایپ",
++ "0985e251": "وقتی شروع به تایپ روی صفحه‌کلید می‌کنید، Dock از دید خارج می‌شود. وقتی نشانگر به لبهٔ صفحه می‌رسد یا پنلی از Dock باز می‌شود، بازمی‌گردد."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/fi-FI.json b/crates/rf-app/locales/fi-FI.json
+index f7cd3ecd..70e86d6b 100644
+--- a/crates/rf-app/locales/fi-FI.json
++++ b/crates/rf-app/locales/fi-FI.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Äänipainikkeen hiiren oikea painike avaa valikon",
+  "162cfb07": "Telakan äänipainikkeen hiiren oikea painike avaa valikon kuten verkkopainikkeen: äänen asetukset, äänenvoimakkuuden sekoitin, piilota tämä kuvake, telakan asetukset. Kun tämä on pois päältä, oikea painike avaa heti ulostulolaitteet, kuten nyt. Vasen painike toimii aina samoin.",
+  "ca0d2fd0": "HyperSearch-pikanäppäin",
+- "4178ef6a": "Pikanäppäin USB-aseman turvalliseen poistoon"
++ "4178ef6a": "Pikanäppäin USB-aseman turvalliseen poistoon",
++ "5d3f4ec4": "Piilota Dock kirjoittaessa",
++ "0985e251": "Kun alat kirjoittaa näppäimistöllä, Dock liukuu sivuun. Se palaa, kun osoitin saavuttaa näytön reunan tai Dock-paneeli avautuu."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/fil-PH.json b/crates/rf-app/locales/fil-PH.json
+index 3ca93a2a..31f028f3 100644
+--- a/crates/rf-app/locales/fil-PH.json
++++ b/crates/rf-app/locales/fil-PH.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Ang right click sa button ng tunog ay nagbubukas ng menu",
+  "162cfb07": "Ang right click sa button ng tunog sa dock ay nagbubukas ng menu tulad ng sa button ng network: mga setting ng tunog, volume mixer, itago ang icon na ito, mga setting ng dock. Kapag naka-off, agad na bubuksan ng right click ang mga output device, gaya ng ginagawa ngayon. Pareho ang left click sa alinmang kaso.",
+  "ca0d2fd0": "Shortcut ng HyperSearch",
+- "4178ef6a": "Shortcut para ihinto ang USB drive"
++ "4178ef6a": "Shortcut para ihinto ang USB drive",
++ "5d3f4ec4": "Itago ang dock habang nagta-type",
++ "0985e251": "Kapag nagsimula kang mag-type sa keyboard, dumadausdos palayo ang Dock. Babalik ito kapag umabot ang pointer sa gilid ng screen o may bumukas na panel ng Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/fr-FR.json b/crates/rf-app/locales/fr-FR.json
+index 80800818..758853e9 100644
+--- a/crates/rf-app/locales/fr-FR.json
++++ b/crates/rf-app/locales/fr-FR.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Un clic droit sur le bouton du son ouvre un menu",
+  "162cfb07": "Un clic droit sur le bouton du son du Dock ouvre un menu comme celui du bouton réseau : paramètres du son, mélangeur de volume, masquer cette icône, paramètres du Dock. Désactivé, un clic droit ouvre aussitôt les périphériques de sortie, comme aujourd'hui. Le clic gauche est le même dans les deux cas.",
+  "ca0d2fd0": "Raccourci HyperSearch",
+- "4178ef6a": "Raccourci pour éjecter la clé USB"
++ "4178ef6a": "Raccourci pour éjecter la clé USB",
++ "5d3f4ec4": "Masquer le Dock pendant la saisie",
++ "0985e251": "Lorsque vous commencez à taper sur le clavier, le Dock glisse hors de vue. Il revient lorsque le pointeur atteint le bord de l'écran ou qu'un panneau du Dock s'ouvre."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/he-IL.json b/crates/rf-app/locales/he-IL.json
+index f1295bf5..8e754a4b 100644
+--- a/crates/rf-app/locales/he-IL.json
++++ b/crates/rf-app/locales/he-IL.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "לחיצה ימנית על לחצן הקול פותחת תפריט",
+  "162cfb07": "לחיצה ימנית על לחצן הקול ב-Dock פותחת תפריט כמו לחצן הרשת: הגדרות קול, מיקסר עוצמת הקול, הסתרת סמל זה והגדרות Dock. כשהאפשרות כבויה, לחיצה ימנית פותחת מיד את התקני הפלט, כמו היום. הלחיצה השמאלית זהה בשני המקרים.",
+  "ca0d2fd0": "קיצור דרך ל-HyperSearch",
+- "4178ef6a": "קיצור דרך להוצאת כונן ה-USB"
++ "4178ef6a": "קיצור דרך להוצאת כונן ה-USB",
++ "5d3f4ec4": "הסתר את ה-Dock בעת הקלדה",
++ "0985e251": "כשמתחילים להקליד במקלדת, ה-Dock מחליק הצידה. הוא חוזר כשהסמן מגיע לקצה המסך או כשנפתח לוח של ה-Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/hi-IN.json b/crates/rf-app/locales/hi-IN.json
+index 60fd74d6..289a419f 100644
+--- a/crates/rf-app/locales/hi-IN.json
++++ b/crates/rf-app/locales/hi-IN.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "ध्वनि बटन पर राइट-क्लिक से मेनू खुलता है",
+  "162cfb07": "Dock के ध्वनि बटन पर राइट-क्लिक नेटवर्क बटन जैसा मेनू खोलता है: ध्वनि सेटिंग्स, वॉल्यूम मिक्सर, यह आइकन छिपाएँ, Dock सेटिंग्स। बंद होने पर राइट-क्लिक तुरंत आउटपुट डिवाइस खोलता है, जैसा अभी होता है। बायाँ क्लिक दोनों स्थितियों में एक ही है।",
+  "ca0d2fd0": "HyperSearch शॉर्टकट",
+- "4178ef6a": "USB ड्राइव बाहर निकालने का शॉर्टकट"
++ "4178ef6a": "USB ड्राइव बाहर निकालने का शॉर्टकट",
++ "5d3f4ec4": "टाइप करते समय डॉक छिपाएँ",
++ "0985e251": "जब आप कीबोर्ड पर टाइप करना शुरू करते हैं, डॉक खिसककर दूर हो जाता है। जब पॉइंटर स्क्रीन के किनारे पर पहुँचता है या डॉक का कोई पैनल खुलता है, तो वह वापस आ जाता है।"
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/hr-HR.json b/crates/rf-app/locales/hr-HR.json
+index 0ac68226..4066c269 100644
+--- a/crates/rf-app/locales/hr-HR.json
++++ b/crates/rf-app/locales/hr-HR.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Desni klik na gumb zvuka otvara izbornik",
+  "162cfb07": "Desni klik na gumb zvuka u Docku otvara izbornik kao i gumb mreže: postavke zvuka, miješalica glasnoće, sakrij ovu ikonu, postavke Docka. Kad je isključeno, desni klik odmah otvara izlazne uređaje, kao što radi danas. Lijevi klik je isti u oba slučaja.",
+  "ca0d2fd0": "Prečac za HyperSearch",
+- "4178ef6a": "Prečac za zaustavljanje USB pogona"
++ "4178ef6a": "Prečac za zaustavljanje USB pogona",
++ "5d3f4ec4": "Sakrij dock tijekom tipkanja",
++ "0985e251": "Kada počnete tipkati na tipkovnici, dock se odmiče. Vraća se kad pokazivač dođe do ruba zaslona ili kad se otvori ploča Docka."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/hu-HU.json b/crates/rf-app/locales/hu-HU.json
+index 4a11a561..6482bd86 100644
+--- a/crates/rf-app/locales/hu-HU.json
++++ b/crates/rf-app/locales/hu-HU.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "A hanggomb jobb kattintása menüt nyit",
+  "162cfb07": "A Dock hangkezelő gombjára való jobb kattintás a hálózati gombhoz hasonló menüt nyit: hangbeállítások, hangerőkeverő, ez az ikon elrejtése, Dock-beállítások. Kikapcsolt állapotban a jobb kattintás azonnal a kimeneti eszközöket nyitja meg, ahogy ma is. A bal kattintás mindkét esetben ugyanaz.",
+  "ca0d2fd0": "HyperSearch billentyűparancs",
+- "4178ef6a": "Parancsikon az USB-meghajtó eltávolításához"
++ "4178ef6a": "Parancsikon az USB-meghajtó eltávolításához",
++ "5d3f4ec4": "Dock elrejtése gépelés közben",
++ "0985e251": "Amikor elkezd gépelni a billentyűzeten, a Dock elcsúszik. Visszatér, amikor a mutató eléri a képernyő szélét, vagy megnyílik a Dock egyik panelje."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/hy-AM.json b/crates/rf-app/locales/hy-AM.json
+index c75ee5c1..df19ddd8 100644
+--- a/crates/rf-app/locales/hy-AM.json
++++ b/crates/rf-app/locales/hy-AM.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Ձայնի կոճակի վրա աջ սեղմումը բացում է մենյու",
+  "162cfb07": "Dock-ի ձայնի կոճակի վրա աջ սեղմումը բացում է մենյու, ինչպես ցանցի կոճակինը՝ ձայնի կարգավորումներ, ձայնի խառնիչ, այս պատկերակը թաքցնել, Dock-ի կարգավորումներ։ Անջատված ժամանակ աջ սեղմումը անմիջապես բացում է ելքային սարքերը, ինչպես հիմա է։ Ձախ սեղմումը նույնն է երկու դեպքում։",
+  "ca0d2fd0": "HyperSearch-ի դյուրանցում",
+- "4178ef6a": "USB սկավառակը անջատելու դյուրանցում"
++ "4178ef6a": "USB սկավառակը անջատելու դյուրանցում",
++ "5d3f4ec4": "Թաքցնել Dock-ը մուտքագրելիս",
++ "0985e251": "Երբ սկսում եք մուտքագրել ստեղնաշարով, Dock-ը սահում է մի կողմ։ Այն վերադառնում է, երբ ցուցիչը հասնում է էկրանի եզրին կամ բացվում է Dock-ի վահանակ։"
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/id-ID.json b/crates/rf-app/locales/id-ID.json
+index 916f38f9..69f54536 100644
+--- a/crates/rf-app/locales/id-ID.json
++++ b/crates/rf-app/locales/id-ID.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Klik kanan pada tombol suara membuka menu",
+  "162cfb07": "Klik kanan pada tombol suara di Dock membuka menu seperti tombol jaringan: pengaturan suara, pengaduk volume, sembunyikan ikon ini, pengaturan Dock. Jika nonaktif, klik kanan langsung membuka perangkat output seperti sekarang. Klik kiri sama dalam kedua kasus.",
+  "ca0d2fd0": "Pintasan HyperSearch",
+- "4178ef6a": "Pintasan untuk menghentikan drive USB"
++ "4178ef6a": "Pintasan untuk menghentikan drive USB",
++ "5d3f4ec4": "Sembunyikan Dock saat mengetik",
++ "0985e251": "Saat Anda mulai mengetik di keyboard, Dock bergeser menjauh. Dock kembali saat penunjuk mencapai tepi layar atau saat panel Dock terbuka."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/it-IT.json b/crates/rf-app/locales/it-IT.json
+index 2e77dda7..d2ecccab 100644
+--- a/crates/rf-app/locales/it-IT.json
++++ b/crates/rf-app/locales/it-IT.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Il clic destro sul pulsante audio apre un menu",
+  "162cfb07": "Un clic destro sul pulsante audio del Dock apre un menu come quello del pulsante di rete: impostazioni audio, mixer del volume, nascondi questa icona, impostazioni del Dock. Se disattivato, un clic destro apre subito i dispositivi di uscita, come succede oggi. Il clic sinistro è lo stesso in entrambi i casi.",
+  "ca0d2fd0": "Scorciatoia di HyperSearch",
+- "4178ef6a": "Scorciatoia per espellere l'unità USB"
++ "4178ef6a": "Scorciatoia per espellere l'unità USB",
++ "5d3f4ec4": "Nascondi il Dock durante la digitazione",
++ "0985e251": "Quando inizi a digitare sulla tastiera, il Dock scorre via. Torna quando il puntatore raggiunge il bordo dello schermo o si apre un pannello del Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ja-JP.json b/crates/rf-app/locales/ja-JP.json
+index 57df8476..67f6ffcf 100644
+--- a/crates/rf-app/locales/ja-JP.json
++++ b/crates/rf-app/locales/ja-JP.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "サウンド ボタンの右クリックでメニューを開く",
+  "162cfb07": "Dock のサウンド ボタンを右クリックすると、ネットワーク ボタンと同様のメニューが開きます: サウンドの設定、ボリューム ミキサー、このアイコンを隠す、Dock の設定。オフの場合、右クリックで出力デバイスがすぐに開きます (現在の動作)。左クリックはどちらの場合も同じです。",
+  "ca0d2fd0": "HyperSearch のショートカット",
+- "4178ef6a": "USB ドライブを取り出すショートカット"
++ "4178ef6a": "USB ドライブを取り出すショートカット",
++ "5d3f4ec4": "入力中に Dock を隠す",
++ "0985e251": "キーボードで入力を始めると、Dock は画面の外へスライドします。ポインターが画面の端に到達するか、Dock のパネルが開くと戻ります。"
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ka.json b/crates/rf-app/locales/ka.json
+index 847c0714..c9e0ed2f 100644
+--- a/crates/rf-app/locales/ka.json
++++ b/crates/rf-app/locales/ka.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "ხმის ღილაკზე მარჯვენა დაწკაპუნება მენიუს ხსნის",
+  "162cfb07": "Dock-ის ხმის ღილაკზე მარჯვენა დაწკაპუნება ქსელის ღილაკის მსგავს მენიუს ხსნის: ხმის პარამეტრები, ხმის მიქსერი, ამ ხატულის დამალვა, Dock-ის პარამეტრები. გამორთულზე მარჯვენა დაწკაპუნება, როგორც დღეს, მაშინვე ხსნის გამოსასვლელ მოწყობილობებს. მარცხენა დაწკაპუნება ორივე შემთხვევაში ერთნაირია.",
+  "ca0d2fd0": "HyperSearch-ის მალსახმობი",
+- "4178ef6a": "USB დისკის გამოსაგდებად მალსახმობი"
++ "4178ef6a": "USB დისკის გამოსაგდებად მალსახმობი",
++ "5d3f4ec4": "Dock-ის დამალვა აკრეფისას",
++ "0985e251": "როცა კლავიატურაზე აკრეფას იწყებთ, Dock გვერდზე სრიალდება. ის უბრუნდება, როცა მაჩვენებელი ეკრანის კიდეს მიაღწევს ან Dock-ის პანელი გაიხსნება."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/km-KH.json b/crates/rf-app/locales/km-KH.json
+index 828ea7eb..c1f0a854 100644
+--- a/crates/rf-app/locales/km-KH.json
++++ b/crates/rf-app/locales/km-KH.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "ចុចស្ដាំលើប៊ូតុងសំឡេងបើកម៉ឺនុយ",
+  "162cfb07": "ការចុចស្ដាំលើប៊ូតុងសំឡេងនៃ Dock បើកម៉ឺនុយដូចប៊ូតុងបណ្ដាញ: ការកំណត់សំឡេង កិច្ចលាយសំឡេង លាក់រូបតំណាងនេះ ការកំណត់ Dock។ បិទ ការចុចស្ដាំបើកឧបករណ៍បញ្ចេញសំឡេងភ្លាមៗ ដូចសព្វថ្ងៃ។ ការចុចឆ្វេងដូចគ្នាទាំងពីរករណី។",
+  "ca0d2fd0": "ផ្លូវកាត់ HyperSearch",
+- "4178ef6a": "ផ្លូវកាត់ដើម្បីបញ្ឈប់ឌីស USB"
++ "4178ef6a": "ផ្លូវកាត់ដើម្បីបញ្ឈប់ឌីស USB",
++ "5d3f4ec4": "លាក់ឌុកពេលវាយអក្សរ",
++ "0985e251": "ពេលអ្នកចាប់ផ្តើមវាយអក្សរនៅលើក្តារចុច ឌុករអិលចេញ។ វាត្រឡប់មកវិញនៅពេលទស្សន៍ទ្រនិចដល់គែមអេក្រង់ ឬពេលផ្ទាំងមួយរបស់ឌុកបើក។"
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ko-KR.json b/crates/rf-app/locales/ko-KR.json
+index 2cb87c0b..79695034 100644
+--- a/crates/rf-app/locales/ko-KR.json
++++ b/crates/rf-app/locales/ko-KR.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "소리 단추를 우클릭하면 메뉴 열기",
+  "162cfb07": "Dock의 소리 단추를 우클릭하면 네트워크 단추와 같은 메뉴가 열립니다: 소리 설정, 볼륨 믹서, 이 아이콘 숨기기, Dock 설정. 끄면 우클릭 시 지금처럼 바로 출력 장치 목록이 열립니다. 왼쪽 클릭은 어느 쪽이든 같습니다.",
+  "ca0d2fd0": "HyperSearch 바로 가기",
+- "4178ef6a": "USB 드라이브 꺼내기 바로 가기"
++ "4178ef6a": "USB 드라이브 꺼내기 바로 가기",
++ "5d3f4ec4": "입력할 때 Dock 숨기기",
++ "0985e251": "키보드로 입력을 시작하면 Dock이 슬라이드되어 숨겨집니다. 포인터가 화면 가장자리에 닿거나 Dock 패널이 열리면 다시 나타납니다."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/lt-LT.json b/crates/rf-app/locales/lt-LT.json
+index 4e056eff..6d89103d 100644
+--- a/crates/rf-app/locales/lt-LT.json
++++ b/crates/rf-app/locales/lt-LT.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Dešinysis spustelėjimas garso mygtuko atveria meniu",
+  "162cfb07": "Dešinysis spustelėjimas doko garso mygtuko atveria meniu, kaip tinklo mygtuko: garso parametrai, garso mikseris, šios piktogramos slėpimas, doko parametrai. Išjungus dešinysis spustelėjimas iš karto atveria išvesties įrenginius, kaip dabar. Kairysis spustelėjimas abiem atvejais tas pats.",
+  "ca0d2fd0": "HyperSearch spartusis klavišas",
+- "4178ef6a": "Spartusis klavišas USB diskui saugiai išimti"
++ "4178ef6a": "Spartusis klavišas USB diskui saugiai išimti",
++ "5d3f4ec4": "Slėpti doką rašant",
++ "0985e251": "Pradėjus rašyti klaviatūra, Dock pasislenka į šoną. Jis grįžta, kai žymeklis pasiekia ekrano kraštą arba atsidaro Dock skydelis."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/lv-LV.json b/crates/rf-app/locales/lv-LV.json
+index 5917763b..99122d47 100644
+--- a/crates/rf-app/locales/lv-LV.json
++++ b/crates/rf-app/locales/lv-LV.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Labais klikšķis uz skaņas pogas atver izvēlni",
+  "162cfb07": "Labais klikšķis uz Doka skaņas pogas atver izvēlni, līdzīgi kā tīkla pogai: skaņas iestatījumi, skaļuma miksers, šīs ikonas slēpšana, Doka iestatījumi. Ja izslēgts, labais klikšķis uzreiz atver izvades ierīces, kā tas notiek šobrīd. Kreisais klikšķis ir vienāds abos gadījumos.",
+  "ca0d2fd0": "HyperSearch saīsne",
+- "4178ef6a": "Saīsne USB diska drošai izņemšanai"
++ "4178ef6a": "Saīsne USB diska drošai izņemšanai",
++ "5d3f4ec4": "Slēpt Dock rakstot",
++ "0985e251": "Kad sākat rakstīt ar tastatūru, Dock noslīd malā. Tas atgriežas, kad rādītājs sasniedz ekrāna malu vai tiek atvērts Dock panelis."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ms-MY.json b/crates/rf-app/locales/ms-MY.json
+index 71ebd853..415b19da 100644
+--- a/crates/rf-app/locales/ms-MY.json
++++ b/crates/rf-app/locales/ms-MY.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Klik kanan pada butang bunyi membuka menu",
+  "162cfb07": "Klik kanan pada butang bunyi Dock membuka menu seperti butang rangkaian: tetapan bunyi, pengadun kelantangan, sembunyikan ikon ini, tetapan Dock. Apabila dimatikan, klik kanan membuka peranti output serta-merta, seperti sekarang. Klik kiri sama dalam kedua-dua keadaan.",
+  "ca0d2fd0": "Pintasan HyperSearch",
+- "4178ef6a": "Pintasan untuk menghentikan pemacu USB"
++ "4178ef6a": "Pintasan untuk menghentikan pemacu USB",
++ "5d3f4ec4": "Sembunyikan Dock semasa menaip",
++ "0985e251": "Apabila anda mula menaip pada papan kekunci, Dock menggelongsor keluar. Ia kembali apabila penunjuk sampai ke tepi skrin atau panel Dock dibuka."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/nb-NO.json b/crates/rf-app/locales/nb-NO.json
+index 3d68795a..a09dbdd3 100644
+--- a/crates/rf-app/locales/nb-NO.json
++++ b/crates/rf-app/locales/nb-NO.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Høyreklikk på lydknappen åpner en meny",
+  "162cfb07": "Et høyreklikk på lydknappen i docken åpner en meny som den for nettverk: lydinnstillinger, volumblander, skjul dette ikonet og Dock-innstillinger. Når dette er av, åpnes utgangsenhetene med en gang ved høyreklikk, slik det gjøres i dag. Venstreklikk er likt i begge tilfeller.",
+  "ca0d2fd0": "Snarvei for HyperSearch",
+- "4178ef6a": "Snarvei for å stoppe USB-stasjonen"
++ "4178ef6a": "Snarvei for å stoppe USB-stasjonen",
++ "5d3f4ec4": "Skjul docken mens du skriver",
++ "0985e251": "Når du begynner å skrive på tastaturet, glir docken vekk. Den kommer tilbake når pekeren når skjermkanten, eller et Dock-panel åpnes."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/nl-NL.json b/crates/rf-app/locales/nl-NL.json
+index 615413d5..2d132aea 100644
+--- a/crates/rf-app/locales/nl-NL.json
++++ b/crates/rf-app/locales/nl-NL.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Rechtsklikken op de geluidsknop opent een menu",
+  "162cfb07": "Met een rechtsklik op de geluidsknop van het Dock opent zich een menu zoals bij de netwerkknop: geluidsinstellingen, volumemixer, dit pictogram verbergen, Dock-instellingen. Uit: een rechtsklik opent meteen de uitvoerapparaten, zoals nu. De linkerklik is in beide gevallen hetzelfde.",
+  "ca0d2fd0": "Sneltoets HyperSearch",
+- "4178ef6a": "Sneltoets om het USB-station uit te werpen"
++ "4178ef6a": "Sneltoets om het USB-station uit te werpen",
++ "5d3f4ec4": "Dock verbergen tijdens typen",
++ "0985e251": "Wanneer u op het toetsenbord begint te typen, schuift het Dock weg. Het komt terug wanneer de aanwijzer de schermrand bereikt of er een dockpaneel opengaat."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/pl-PL.json b/crates/rf-app/locales/pl-PL.json
+index 186bc048..9cc99316 100644
+--- a/crates/rf-app/locales/pl-PL.json
++++ b/crates/rf-app/locales/pl-PL.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Kliknięcie prawym przyciskiem przycisku dźwięku otwiera menu",
+  "162cfb07": "Kliknięcie prawym przyciskiem przycisku dźwięku w Docku otwiera menu jak przycisk sieci: ustawienia dźwięku, mikser głośności, ukryj tę ikonę, ustawienia Docka. Gdy opcja jest wyłączona, prawy przycisk od razu otwiera urządzenia wyjściowe, jak dotąd. Lewe kliknięcie jest takie samo w obu przypadkach.",
+  "ca0d2fd0": "Skrót HyperSearch",
+- "4178ef6a": "Skrót do bezpiecznego usunięcia dysku USB"
++ "4178ef6a": "Skrót do bezpiecznego usunięcia dysku USB",
++ "5d3f4ec4": "Ukrywaj Dock podczas pisania",
++ "0985e251": "Gdy zaczniesz pisać na klawiaturze, Dock odsuwa się. Wraca, gdy wskaźnik dotrze do krawędzi ekranu lub otworzy się panel Docku."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/pt-BR.json b/crates/rf-app/locales/pt-BR.json
+index 9bb23c6e..62e059d2 100644
+--- a/crates/rf-app/locales/pt-BR.json
++++ b/crates/rf-app/locales/pt-BR.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Clicar com o botão direito no botão de som abre um menu",
+  "162cfb07": "Um clique com o botão direito no botão de som do Dock abre um menu como o do botão de rede: configurações de som, mixer de volume, ocultar este ícone, configurações do Dock. Desativado, um clique com o botão direito abre logo os dispositivos de saída, como hoje. O clique com o botão esquerdo é o mesmo nos dois casos.",
+  "ca0d2fd0": "Atalho do HyperSearch",
+- "4178ef6a": "Atalho para ejetar a unidade USB"
++ "4178ef6a": "Atalho para ejetar a unidade USB",
++ "5d3f4ec4": "Ocultar o Dock ao digitar",
++ "0985e251": "Quando você começa a digitar no teclado, o Dock desliza para fora. Ele volta quando o ponteiro chega à borda da tela ou um painel do Dock se abre."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/pt-PT.json b/crates/rf-app/locales/pt-PT.json
+index ccb7e7ab..c2d84b35 100644
+--- a/crates/rf-app/locales/pt-PT.json
++++ b/crates/rf-app/locales/pt-PT.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Clicar com o botão direito no botão de som abre um menu",
+  "162cfb07": "Um clique com o botão direito no botão de som do Dock abre um menu como o do botão de rede: definições de som, misturador de volume, ocultar este ícone, definições do Dock. Desativado, um clique com o botão direito abre de imediato os dispositivos de saída, como acontece hoje. O clique com o botão esquerdo é igual nos dois casos.",
+  "ca0d2fd0": "Atalho do HyperSearch",
+- "4178ef6a": "Atalho para parar a unidade USB"
++ "4178ef6a": "Atalho para parar a unidade USB",
++ "5d3f4ec4": "Ocultar o Dock ao escrever",
++ "0985e251": "Quando começa a escrever no teclado, o Dock desliza para fora. Volta quando o ponteiro chega à margem do ecrã ou se abre um painel do Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ro-RO.json b/crates/rf-app/locales/ro-RO.json
+index e19507ba..c6dcaf8e 100644
+--- a/crates/rf-app/locales/ro-RO.json
++++ b/crates/rf-app/locales/ro-RO.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Clic dreapta pe butonul de sunet deschide un meniu",
+  "162cfb07": "Un clic dreapta pe butonul de sunet din Dock deschide un meniu ca cel al butonului de rețea: setările de sunet, mixerul de volum, ascunderea acestei pictograme, setările Dock-ului. Dezactivat, un clic dreapta deschide imediat dispozitivele de ieșire, ca până acum. Clicul stânga este același în ambele cazuri.",
+  "ca0d2fd0": "Scurtătura HyperSearch",
+- "4178ef6a": "Scurtătură pentru oprirea unității USB"
++ "4178ef6a": "Scurtătură pentru oprirea unității USB",
++ "5d3f4ec4": "Ascunde docul în timp ce tastezi",
++ "0985e251": "Când începi să tastezi la tastatură, docul alunecă într-o parte. Revine când indicatorul ajunge la marginea ecranului sau se deschide un panou al docului."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ru-RU.json b/crates/rf-app/locales/ru-RU.json
+index 82d6ba06..297d6486 100644
+--- a/crates/rf-app/locales/ru-RU.json
++++ b/crates/rf-app/locales/ru-RU.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Правый щелчок по кнопке звука открывает меню",
+  "162cfb07": "Правый щелчок по кнопке звука в Dock открывает меню, как у кнопки сети: параметры звука, микшер громкости, скрыть этот значок, параметры Dock. Когда выключено, правый щелчок сразу открывает устройства вывода, как и сейчас. Левый щелчок работает одинаково в обоих случаях.",
+  "ca0d2fd0": "Сочетание клавиш HyperSearch",
+- "4178ef6a": "Сочетание клавиш для извлечения USB-диска"
++ "4178ef6a": "Сочетание клавиш для извлечения USB-диска",
++ "5d3f4ec4": "Скрывать Dock при наборе текста",
++ "0985e251": "Когда вы начинаете печатать на клавиатуре, Dock уезжает в сторону. Он возвращается, когда указатель достигает края экрана или открывается панель Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/sk-SK.json b/crates/rf-app/locales/sk-SK.json
+index 616599f5..468486dd 100644
+--- a/crates/rf-app/locales/sk-SK.json
++++ b/crates/rf-app/locales/sk-SK.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Pravé kliknutie na tlačidlo zvuku otvorí ponuku",
+  "162cfb07": "Pravé kliknutie na tlačidlo zvuku v Docku otvorí ponuku ako pri tlačidle siete: nastavenia zvuku, mixér hlasitosti, skrytie tejto ikony, nastavenia Docku. Keď je vypnuté, pravé kliknutie hneď otvorí výstupné zariadenia, ako doteraz. Ľavé kliknutie je v oboch prípadoch rovnaké.",
+  "ca0d2fd0": "Skratka HyperSearch",
+- "4178ef6a": "Skratka na bezpečné odpojenie USB jednotky"
++ "4178ef6a": "Skratka na bezpečné odpojenie USB jednotky",
++ "5d3f4ec4": "Skryť dok počas písania",
++ "0985e251": "Keď začnete písať na klávesnici, dok sa odsunie nabok. Vráti sa, keď ukazovateľ dosiahne okraj obrazovky alebo sa otvorí panel doku."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/sq-AL.json b/crates/rf-app/locales/sq-AL.json
+index efb98a7d..81af7021 100644
+--- a/crates/rf-app/locales/sq-AL.json
++++ b/crates/rf-app/locales/sq-AL.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Klikimi i djathtë te butoni i zërit hap një meny",
+  "162cfb07": "Një klikim i djathtë te butoni i zërit të Dock-ut hap një meny si ajo e butonit të rrjetit: cilësimet e zërit, përzierësi i volumit, fshih këtë ikonë, cilësimet e Dock-ut. Kur është joaktiv, klikimi i djathtë hap menjëherë pajisjet e daljes, siç bën sot. Klikimi i majtë është i njëjtë në të dyja rastet.",
+  "ca0d2fd0": "Shkurtorja e HyperSearch",
+- "4178ef6a": "Shkurtorja për të ndaluar diskun USB"
++ "4178ef6a": "Shkurtorja për të ndaluar diskun USB",
++ "5d3f4ec4": "Fshih Dock-un gjatë shtypjes",
++ "0985e251": "Kur filloni të shtypni në tastierë, Dock-u rrëshqet mënjanë. Ai kthehet kur treguesi arrin te skaji i ekranit ose hapet një panel i Dock-ut."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/sr-Cyrl.json b/crates/rf-app/locales/sr-Cyrl.json
+index 88bb6344..b1810c08 100644
+--- a/crates/rf-app/locales/sr-Cyrl.json
++++ b/crates/rf-app/locales/sr-Cyrl.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Десни клик на дугме звука отвара мени",
+  "162cfb07": "Десни клик на дугме звука на Dock-у отвара мени као дугме мреже: подешавања звука, миксер јачине звука, сакриј ову иконицу, подешавања Dock-а. Када је искључено, десни клик одмах отвара излазне уређаје, као и данас. Леви клик је исти у оба случаја.",
+  "ca0d2fd0": "Пречица за HyperSearch",
+- "4178ef6a": "Пречица за безбедно уклањање USB диска"
++ "4178ef6a": "Пречица за безбедно уклањање USB диска",
++ "5d3f4ec4": "Сакриј Dock током куцања",
++ "0985e251": "Када почнете да куцате на тастатури, Dock се склања. Враћа се када показивач стигне до ивице екрана или се отвори панел Dock-а."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/sv-SE.json b/crates/rf-app/locales/sv-SE.json
+index 25f8007c..b5b3fad2 100644
+--- a/crates/rf-app/locales/sv-SE.json
++++ b/crates/rf-app/locales/sv-SE.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Högerklick på ljudknappen öppnar en meny",
+  "162cfb07": "Ett högerklick på dockans ljudknapp öppnar en meny likt nätverksknappens: ljudinställningar, volymmixern, dölj den här ikonen, dockinställningar. När det är av öppnar ett högerklick direkt utgångsenheterna, som idag. Vänsterklicket är detsamma i båda fallen.",
+  "ca0d2fd0": "Genväg till HyperSearch",
+- "4178ef6a": "Genväg för att mata ut USB-enheten"
++ "4178ef6a": "Genväg för att mata ut USB-enheten",
++ "5d3f4ec4": "Dölj Dock medan du skriver",
++ "0985e251": "När du börjar skriva på tangentbordet glider Dock undan. Den kommer tillbaka när pekaren når skärmkanten eller en Dock-panel öppnas."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/ta.json b/crates/rf-app/locales/ta.json
+index 1e800d55..210bfbb3 100644
+--- a/crates/rf-app/locales/ta.json
++++ b/crates/rf-app/locales/ta.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "ஒலி பொத்தானில் வலது-சொடுக்கு பட்டியலைத் திறக்கும்",
+  "162cfb07": "Dock-இன் ஒலி பொத்தானில் வலது-சொடுக்கு, பிணைய பொத்தானைப் போல ஒரு பட்டியலைத் திறக்கும்: ஒலி அமைப்புகள், ஒலி கலவைப்பான், இந்த ஐகானை மறை, Dock அமைப்புகள். முடக்கப்பட்டிருந்தால், வலது-சொடுக்கு இன்று போலவே உடனே வெளியீட்டுச் சாதனங்களைத் திறக்கும். இடது-சொடுக்கு இரண்டிலும் ஒன்றே.",
+  "ca0d2fd0": "HyperSearch குறுக்குவழி",
+- "4178ef6a": "USB இயக்ககத்தை நிறுத்தும் குறுக்குவழி"
++ "4178ef6a": "USB இயக்ககத்தை நிறுத்தும் குறுக்குவழி",
++ "5d3f4ec4": "தட்டச்சு செய்யும்போது டாக்கை மறை",
++ "0985e251": "விசைப்பலகையில் தட்டச்சு செய்யத் தொடங்கும்போது Dock விலகிச் செல்கிறது. சுட்டி திரையின் விளிம்பை அடையும்போது அல்லது Dock பேனல் திறக்கும்போது அது திரும்பி வருகிறது."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/th-TH.json b/crates/rf-app/locales/th-TH.json
+index 3f56b4b5..f8fa2ad9 100644
+--- a/crates/rf-app/locales/th-TH.json
++++ b/crates/rf-app/locales/th-TH.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "คลิกขวาที่ปุ่มเสียงเพื่อเปิดเมนู",
+  "162cfb07": "การคลิกขวาที่ปุ่มเสียงของ Dock จะเปิดเมนูเหมือนปุ่มเครือข่าย ได้แก่ การตั้งค่าเสียง ตัวปรับระดับเสียง ซ่อนไอคอนนี้ และการตั้งค่า Dock เมื่อปิด การคลิกขวาจะเปิดรายการอุปกรณ์เอาต์พุตทันที เหมือนที่เป็นอยู่ การคลิกซ้ายเหมือนกันทั้งสองกรณี",
+  "ca0d2fd0": "แป้นลัด HyperSearch",
+- "4178ef6a": "แป้นลัดสำหรับหยุดไดรฟ์ USB"
++ "4178ef6a": "แป้นลัดสำหรับหยุดไดรฟ์ USB",
++ "5d3f4ec4": "ซ่อน Dock ขณะพิมพ์",
++ "0985e251": "เมื่อคุณเริ่มพิมพ์บนแป้นพิมพ์ Dock จะเลื่อนหลบออกไป จะกลับมาเมื่อตัวชี้ไปถึงขอบหน้าจอหรือเมื่อมีแผงของ Dock เปิดขึ้น"
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/uk-UA.json b/crates/rf-app/locales/uk-UA.json
+index 805946bf..c78a1655 100644
+--- a/crates/rf-app/locales/uk-UA.json
++++ b/crates/rf-app/locales/uk-UA.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Клацання правою кнопкою на кнопці звуку відкриває меню",
+  "162cfb07": "Клацання правою кнопкою на кнопці звуку в Dock відкриває меню, як кнопка мережі: параметри звуку, мікшер гучності, приховати цей значок, параметри Dock. Коли вимкнено, клацання правою кнопкою одразу відкриває пристрої виведення, як це є зараз. Клацання лівою кнопкою в обох випадках однакове.",
+  "ca0d2fd0": "Комбінація клавіш HyperSearch",
+- "4178ef6a": "Комбінація клавіш для безпечного витягування USB-диска"
++ "4178ef6a": "Комбінація клавіш для безпечного витягування USB-диска",
++ "5d3f4ec4": "Приховувати Dock під час набору тексту",
++ "0985e251": "Коли ви починаєте друкувати на клавіатурі, Dock з'їжджає вбік. Він повертається, коли вказівник досягає краю екрана або відкривається панель Dock."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/vi.json b/crates/rf-app/locales/vi.json
+index 0e2cf258..3fa1e3c0 100644
+--- a/crates/rf-app/locales/vi.json
++++ b/crates/rf-app/locales/vi.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "Nhấp chuột phải vào nút âm thanh mở menu",
+  "162cfb07": "Nhấp chuột phải vào nút âm thanh trên Dock sẽ mở menu giống như nút mạng: cài đặt âm thanh, bộ trộn âm lượng, ẩn biểu tượng này, cài đặt Dock. Khi tắt, nhấp chuột phải sẽ mở ngay danh sách thiết bị đầu ra như hiện nay. Nhấp chuột trái luôn giống nhau.",
+  "ca0d2fd0": "Phím tắt HyperSearch",
+- "4178ef6a": "Phím tắt dừng ổ USB"
++ "4178ef6a": "Phím tắt dừng ổ USB",
++ "5d3f4ec4": "Ẩn Dock khi gõ phím",
++ "0985e251": "Khi bạn bắt đầu gõ trên bàn phím, Dock trượt ra ngoài. Nó quay trở lại khi con trỏ chạm mép màn hình hoặc một bảng của Dock mở ra."
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/zh-Hans.json b/crates/rf-app/locales/zh-Hans.json
+index bf3872c1..e1dcc006 100644
+--- a/crates/rf-app/locales/zh-Hans.json
++++ b/crates/rf-app/locales/zh-Hans.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "右键单击声音按钮打开菜单",
+  "162cfb07": "在 Dock 的声音按钮上右键单击，将打开与网络按钮类似的菜单：声音设置、音量合成器、隐藏此图标、Dock 设置。关闭时，右键单击将直接打开输出设备，与当前相同。左键单击无论何种设置都相同。",
+  "ca0d2fd0": "HyperSearch 快捷键",
+- "4178ef6a": "停止 USB 驱动器的快捷键"
++ "4178ef6a": "停止 USB 驱动器的快捷键",
++ "5d3f4ec4": "输入时隐藏 Dock",
++ "0985e251": "开始在键盘上打字时，Dock 会滑到一边。当指针到达屏幕边缘或 Dock 面板打开时，它会回来。"
+ }
+\ No newline at end of file
+diff --git a/crates/rf-app/locales/zh-Hant.json b/crates/rf-app/locales/zh-Hant.json
+index 3e193bf7..6531b3b7 100644
+--- a/crates/rf-app/locales/zh-Hant.json
++++ b/crates/rf-app/locales/zh-Hant.json
+@@ -3541,5 +3541,7 @@
+  "9274a8e9": "右鍵點按音量按鈕會開啟功能表",
+  "162cfb07": "在 Dock 的音量按鈕上按右鍵會開啟一個功能表，與網路按鈕的功能表相似：音效設定、音量混頻器、隱藏此圖示、Dock 設定。關閉時，右鍵會像現在一樣直接開啟輸出裝置。左鍵的行為不變。",
+  "ca0d2fd0": "HyperSearch 快速鍵",
+- "4178ef6a": "停止 USB 磁碟機的快速鍵"
++ "4178ef6a": "停止 USB 磁碟機的快速鍵",
++ "5d3f4ec4": "輸入時隱藏 Dock",
++ "0985e251": "開始在鍵盤上打字時，Dock 會滑到一邊。當指標到達螢幕邊緣或 Dock 面板開啟時，它會回來。"
+ }
+\ No newline at end of file
 diff --git a/crates/rf-app/src/dock/host.rs b/crates/rf-app/src/dock/host.rs
 index fc608a3c..709c1640 100644
 --- a/crates/rf-app/src/dock/host.rs
