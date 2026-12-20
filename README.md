@@ -1,35 +1,34 @@
-# RustyFiles: Dock скрывается при наборе текста
+# RustyFiles: hide the Dock while typing
 
-Дополнение к [RustyFiles](https://github.com/gelenmedya/rustyfiles) **1.3.1** (Windows x64): когда вы начинаете печатать на клавиатуре в любой программе, Dock плавно уезжает за край экрана. Он возвращается, когда курсор доходит до края экрана или открывается панель Dock (Win, меню, поиск и т. д.).
+Add-on for [RustyFiles](https://github.com/gelenmedya/rustyfiles) **1.3.1** (Windows x64): when you start typing on the keyboard in any app, the Dock smoothly tucks away off the edge of the screen. It comes back when the pointer reaches the screen edge or a Dock panel opens (Start, menus, search, etc.).
 
-Это патч исходников `v1.3.1` и собранный из них `rustyfiles.exe`. Лицензия — MIT (см. `LICENSE`).
+This is a source patch against `v1.3.1` plus `rustyfiles.exe` built from it. MIT licence (see `LICENSE`).
 
-## Что делает
+## What it does
 
-- Новая настройка `dock_hide_on_typing` (**включена по умолчанию**; действует, когда включён Dock): **Settings → Dock → General → Yazarken Dock'u gizle / Hide the Dock while typing**.
-- Название и описание настройки переведены на все языки интерфейса RustyFiles: 47 файлов локалей, плюс исходные турецкий и английский.
-- Печать в любой программе (буквы, цифры, пунктуация, цифровой блок, Space, Tab, Enter, Backspace, Delete, Insert) скрывает Dock в процессе Dock. Работает глобально, пока включён Dock.
-- Клавиши никогда не перехватываются и не блокируются: набираемый текст идёт в активное окно как обычно.
-- Shift разрешён (заглавные буквы и символы — тоже набор). Сочетания с Ctrl, Alt или Win, а также автоповтор зажатой клавиши не считаются набором. Синтетический ввод (экранная клавиатура, макросы) игнорируется.
-- Пока открыта панель, меню или предпросмотр Dock, набор его не прячет.
-- Возврат Dock: курсор касается края экрана (с учётом задержки показа `dock_reveal_delay`) или открывается панель Dock. Наведение на полосу Dock, окна и время сами по себе его не возвращают. Если курсор уже стоял на краю в момент набора, его нужно сначала увести с края.
-- Не требует включённого «Автоматически скрывать Dock»; если автоскрытие включено, работает вместе с ним.
-- Полностью отключено при выключенной настройке и не создаёт хук клавиатуры, если не включено ничего другого из быстрых клавиш.
+- New setting `dock_hide_on_typing` (**on by default**; applies while the Dock is on): **Settings → Dock → General → Hide the Dock while typing / Yazarken Dock'u gizle**. The label and description are translated into all 47 RustyFiles locales, plus the Turkish and English sources.
+- Typing in any app (letters, digits, punctuation, numpad, Space, Tab, Enter, Backspace, Delete, Insert) hides the Dock in the Dock process. Works globally while the Dock is on.
+- Keys are never intercepted or blocked: typed text reaches the focused window as usual.
+- Shift is allowed (capitals and symbols count as typing). Ctrl/Alt/Win shortcuts and key auto-repeat are not typing. Injected input (On-Screen Keyboard, macros) is ignored.
+- While a Dock panel, menu or preview is open, typing does not hide the Dock.
+- Bringing it back: the pointer touches the screen edge (respecting the `dock_reveal_delay` delay) or a Dock panel opens. Hovering over the Dock strip, windows or the clock alone does not bring it back. If the pointer was already at the edge when typing started, move it away from the edge first.
+- Does not require auto-hide; works together with it when auto-hide is on.
+- Completely disabled when the setting is off, and adds no keyboard hook if no other key feature is enabled.
 
-## Установка готовой сборки
+## Installing the prebuilt build
 
-1. Скачайте `rustyfiles.exe` из раздела **Releases** (тег `v1.3.1-dock-hide-on-typing.2`) и при желании сверьте SHA-256 с `SHA256SUMS.txt`.
-2. Закройте RustyFiles — и обычный процесс, и `rustyfiles-shellguard.exe`, если используется режим замены оболочки (Dock вместо панели задач). Убедитесь, что процессов `rustyfiles.exe` не осталось.
-3. В папке установки сохраните текущий `current\rustyfiles.exe` как `current\rustyfiles.orig.exe`, затем положите на его место скачанный `rustyfiles.exe`.
-4. Запустите RustyFiles (в режиме оболочки — снова с `--shell --mode shell` или через `rustyfiles-shellguard.exe`). Настройка уже включена по умолчанию — просто начните печатать в любом окне. При желании её можно выключить в **Settings → Dock → General → Hide the Dock while typing** (или строкой `dock_hide_on_typing = false` в `settings.toml`).
+1. Download `rustyfiles.exe` from **Releases** (tag `v1.3.1-dock-hide-on-typing.2`) and optionally verify its SHA-256 against `SHA256SUMS.txt`.
+2. Close RustyFiles — both the regular process and `rustyfiles-shellguard.exe` if you use shell replacement mode (Dock instead of the taskbar). Make sure no `rustyfiles.exe` processes remain.
+3. In the install folder, save the current `current\rustyfiles.exe` as `current\rustyfiles.orig.exe`, then put the downloaded `rustyfiles.exe` in its place.
+4. Start RustyFiles (in shell mode, start with `--shell --mode shell` again or via `rustyfiles-shellguard.exe`). The setting is already on by default — just start typing in any window. To turn it off, use **Settings → Dock → General → Hide the Dock while typing** (or set `dock_hide_on_typing = false` in `settings.toml`).
 
-Сборка не подписана, поэтому SmartScreen может предупредить: «Подробнее → Выполнить в любом случае». Заменяйте `rustyfiles.exe` только в установке **1.3.1** — с другой версией бинарник может не подойти.
+The build is unsigned, so SmartScreen may warn: "More info → Run anyway". Replace `rustyfiles.exe` only in a **1.3.1** install — the binary may not work with another version.
 
-## Удаление
+## Uninstall
 
-Верните сохранённый `rustyfiles.orig.exe` на место `rustyfiles.exe` (и перезапустите RustyFiles). Строку `dock_hide_on_typing` из `settings.toml` можно убрать.
+Restore the saved `rustyfiles.orig.exe` as `rustyfiles.exe` (and restart RustyFiles). You can remove the `dock_hide_on_typing` line from `settings.toml`.
 
-## Сборка из исходников
+## Building from source
 
 ```powershell
 git clone --branch v1.3.1 https://github.com/gelenmedya/rustyfiles.git
@@ -38,9 +37,9 @@ git apply ..\dock-hide-on-typing.patch
 cargo build --release -p rf-app --locked --bin rustyfiles
 ```
 
-Готовый файл: `target\release\rustyfiles.exe`.
+Resulting file: `target\release\rustyfiles.exe`.
 
-Проверка тестами:
+Verification:
 
 ```powershell
 cargo test -p rf-win --locked --lib winkey::
@@ -53,26 +52,18 @@ cargo test -p rf-app --locked --lib i18n::
 cargo test -p rf-core --locked --lib
 ```
 
-## Что проверено, а что нет
+## What was checked — and what was not
 
-- Тесты `rf-win` (`winkey::`, 192), `rf-app` (`shell::keylayer`, `dock::`, `dock::host`, `dock_page`, `settings_reset`, `settings::tests`, `i18n::tests`, `settings_view` — всё зелёное) и `rf-core` (616 passed, 1 ignored).
-- Переводы: `python scripts/i18n_check.py` — все 47 локалей `ok`; тесты `i18n::` — 4/4.
-- Release-сборка запускалась изолированной копией с `RUSTYFILES_CONFIG_DIR=<temp>` и `RUSTYFILES_MULTI_INSTANCE=1`: Dock стартует, в логе `keys: layer on (windows key: off, switcher: off, typing: on, log only: off)` и `keys: ready - typing hides the Dock`.
-- **Не проверялось на реальном окне:** фактическое нажатие клавиши живым пользователем (синтетический ввод хук намеренно игнорирует). Проверьте после установки; если что-то ведёт себя не так — откройте issue.
+- Tests: `rf-win` (`winkey::`, 192), `rf-app` (`shell::keylayer`, `dock::`, `dock::host`, `dock_page`, `settings_reset`, `settings::tests`, `i18n::tests`, `settings_view` — all green) and `rf-core` (616 passed, 1 ignored).
+- Translations: `python scripts/i18n_check.py` — all 47 locales `ok`; `i18n::` tests — 4/4.
+- The release build was launched from an isolated copy with `RUSTYFILES_CONFIG_DIR=<temp>` and `RUSTYFILES_MULTI_INSTANCE=1`: the Dock starts, and the log shows `keys: layer on (windows key: off, switcher: off, typing: on, log only: off)` and `keys: ready - typing hides the Dock`.
+- **Not verified on a live window:** actual physical key presses by a person (synthetic input is ignored by design). Please test after installing; if anything misbehaves, open an issue.
 
-## Файлы
+## Files
 
-- `dock-hide-on-typing.patch` — патч к `gelenmedya/rustyfiles` тега `v1.3.1` (59 файлов: 11 файлов функции — `rf-win/winkey`, `shell/keylayer.rs`, `dock/host.rs`, настройки и английский текст — и 48 файлов локалей `locales/*.json`).
+- `dock-hide-on-typing.patch` — patch for `gelenmedya/rustyfiles` tag `v1.3.1` (59 files: 11 feature files — `rf-win/winkey`, `shell/keylayer.rs`, `dock/host.rs`, settings and English text — and 48 locale files under `locales/*.json`).
 - Releases: `rustyfiles.exe`, `dock-hide-on-typing.patch`, `SHA256SUMS.txt`.
 
-## Лицензия
+## Licence
 
-MIT. Оригинальный copyright © 2026 Ozer Guzel (gelenmedya) — см. `LICENSE`. Изменения распространяются на тех же условиях.
-
----
-
-## English (short)
-
-RustyFiles **1.3.1** (Windows x64) patch and prebuilt `rustyfiles.exe`: typing on the keyboard tucks the Dock away; it comes back when the pointer reaches the screen edge or a Dock panel opens. New setting `dock_hide_on_typing` (on by default; applies while the Dock is on): **Settings → Dock → General → Hide the Dock while typing**. The setting's label and description are translated into all 47 RustyFiles locales (plus the Turkish and English sources). Keys are never swallowed; Ctrl/Alt/Win shortcuts, auto-repeat and injected input are not typing, Shift is allowed.
-
-To use the build, back up `current\rustyfiles.exe` from a 1.3.1 install, replace it with the release `rustyfiles.exe`, and restart RustyFiles (including the shell host/guard in shell mode). The setting is already on by default; you can turn it off in Settings → Dock → General. To build from source, apply `dock-hide-on-typing.patch` to tag `v1.3.1` and run `cargo build --release -p rf-app --locked --bin rustyfiles`. Uninstall by restoring the original exe. MIT licence (original © 2026 Ozer Guzel / gelenmedya).
+MIT. Original copyright © 2026 Ozer Guzel (gelenmedya) — see `LICENSE`. Changes are distributed under the same terms.
