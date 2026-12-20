@@ -6,7 +6,7 @@
 
 ## Что делает
 
-- Новая настройка `dock_hide_on_typing` (по умолчанию **выключена**): **Settings → Dock → General → Yazarken Dock'u gizle / Hide the Dock while typing**.
+- Новая настройка `dock_hide_on_typing` (**включена по умолчанию**; действует, когда включён Dock): **Settings → Dock → General → Yazarken Dock'u gizle / Hide the Dock while typing**.
 - Печать в любой программе (буквы, цифры, пунктуация, цифровой блок, Space, Tab, Enter, Backspace, Delete, Insert) скрывает Dock в процессе Dock. Работает глобально, пока включён Dock.
 - Клавиши никогда не перехватываются и не блокируются: набираемый текст идёт в активное окно как обычно.
 - Shift разрешён (заглавные буквы и символы — тоже набор). Сочетания с Ctrl, Alt или Win, а также автоповтор зажатой клавиши не считаются набором. Синтетический ввод (экранная клавиатура, макросы) игнорируется.
@@ -20,7 +20,7 @@
 1. Скачайте `rustyfiles.exe` из раздела **Releases** (тег `v1.3.1-dock-hide-on-typing`) и при желании сверьте SHA-256 с `SHA256SUMS.txt`.
 2. Закройте RustyFiles — и обычный процесс, и `rustyfiles-shellguard.exe`, если используется режим замены оболочки (Dock вместо панели задач). Убедитесь, что процессов `rustyfiles.exe` не осталось.
 3. В папке установки сохраните текущий `current\rustyfiles.exe` как `current\rustyfiles.orig.exe`, затем положите на его место скачанный `rustyfiles.exe`.
-4. Запустите RustyFiles (в режиме оболочки — снова с `--shell --mode shell` или через `rustyfiles-shellguard.exe`) и включите переключатель **Settings → Dock → General → Hide the Dock while typing**. Либо добавьте строку `dock_hide_on_typing = true` в `settings.toml` рядом с остальными настройками `dock_*`.
+4. Запустите RustyFiles (в режиме оболочки — снова с `--shell --mode shell` или через `rustyfiles-shellguard.exe`). Настройка уже включена по умолчанию — просто начните печатать в любом окне. При желании её можно выключить в **Settings → Dock → General → Hide the Dock while typing** (или строкой `dock_hide_on_typing = false` в `settings.toml`).
 
 Сборка не подписана, поэтому SmartScreen может предупредить: «Подробнее → Выполнить в любом случае». Заменяйте `rustyfiles.exe` только в установке **1.3.1** — с другой версией бинарник может не подойти.
 
@@ -71,6 +71,6 @@ MIT. Оригинальный copyright © 2026 Ozer Guzel (gelenmedya) — см
 
 ## English (short)
 
-RustyFiles **1.3.1** (Windows x64) patch and prebuilt `rustyfiles.exe`: typing on the keyboard tucks the Dock away; it comes back when the pointer reaches the screen edge or a Dock panel opens. New setting `dock_hide_on_typing` (off by default): **Settings → Dock → General → Hide the Dock while typing**. Keys are never swallowed; Ctrl/Alt/Win shortcuts, auto-repeat and injected input are not typing, Shift is allowed.
+RustyFiles **1.3.1** (Windows x64) patch and prebuilt `rustyfiles.exe`: typing on the keyboard tucks the Dock away; it comes back when the pointer reaches the screen edge or a Dock panel opens. New setting `dock_hide_on_typing` (on by default; applies while the Dock is on): **Settings → Dock → General → Hide the Dock while typing**. Keys are never swallowed; Ctrl/Alt/Win shortcuts, auto-repeat and injected input are not typing, Shift is allowed.
 
-To use the build, back up `current\rustyfiles.exe` from a 1.3.1 install, replace it with the release `rustyfiles.exe`, restart RustyFiles (including the shell host/guard in shell mode) and turn the setting on. To build from source, apply `dock-hide-on-typing.patch` to tag `v1.3.1` and run `cargo build --release -p rf-app --locked --bin rustyfiles`. Uninstall by restoring the original exe. MIT licence (original © 2026 Ozer Guzel / gelenmedya).
+To use the build, back up `current\rustyfiles.exe` from a 1.3.1 install, replace it with the release `rustyfiles.exe`, and restart RustyFiles (including the shell host/guard in shell mode). The setting is already on by default; you can turn it off in Settings → Dock → General. To build from source, apply `dock-hide-on-typing.patch` to tag `v1.3.1` and run `cargo build --release -p rf-app --locked --bin rustyfiles`. Uninstall by restoring the original exe. MIT licence (original © 2026 Ozer Guzel / gelenmedya).

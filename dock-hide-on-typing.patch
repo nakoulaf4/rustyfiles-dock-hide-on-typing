@@ -1,5 +1,5 @@
 diff --git a/crates/rf-app/src/dock/host.rs b/crates/rf-app/src/dock/host.rs
-index fc608a3c..5ddeb205 100644
+index fc608a3c..709c1640 100644
 --- a/crates/rf-app/src/dock/host.rs
 +++ b/crates/rf-app/src/dock/host.rs
 @@ -122,6 +122,9 @@ pub struct Prefs {
@@ -350,12 +350,17 @@ index fc608a3c..5ddeb205 100644
      #[test]
      fn auto_hide_waits_for_the_pointer_to_stay_at_the_edge() {
          use super::edge_held;
-@@ -3303,14 +3440,16 @@ mod tests {
+@@ -3299,18 +3436,20 @@ mod tests {
+     #[test]
+     fn preferences_come_from_the_settings_trimmed() {
+         let s = Settings { dock_reserve: false, dock_weather_city: "  Erzincan ".into(), ..Default::default() };
+-        assert_eq!(Prefs::of(&s), prefs(false, "Erzincan"));
++        assert_eq!(Prefs::of(&s), Prefs { hide_on_typing: true, ..prefs(false, "Erzincan") });
          let d = Prefs::of(&Settings::default());
          assert!(d.reserve);
          assert!(d.city.is_empty());
-+        assert!(!d.hide_on_typing, "off by default");
-+        assert!(Prefs::of(&Settings { dock_hide_on_typing: true, ..Default::default() }).hide_on_typing);
++        assert!(d.hide_on_typing, "on by default");
++        assert!(!Prefs::of(&Settings { dock_hide_on_typing: false, ..Default::default() }).hide_on_typing);
      }
  
      #[test]
@@ -485,7 +490,7 @@ index f65a12ea..2296f2ee 100644
  ];
  
 diff --git a/crates/rf-app/src/settings.rs b/crates/rf-app/src/settings.rs
-index f7dd4fd1..9fee8fd5 100644
+index f7dd4fd1..32768828 100644
 --- a/crates/rf-app/src/settings.rs
 +++ b/crates/rf-app/src/settings.rs
 @@ -1891,6 +1891,9 @@ pub struct Settings {
@@ -493,7 +498,7 @@ index f7dd4fd1..9fee8fd5 100644
      /// Pa.One1 on Discord, 2026-12-05: "Transitions (slide down) in autohide".
      pub dock_autohide_slide: bool,
 +    /// Typing on the keyboard hides the dock: when a key that types text is pressed (in any program), the dock slides away until the
-+    /// pointer reaches the screen's edge or a Dock panel opens (off; works without `dock_autohide` and needs `dock_enabled`).
++    /// pointer reaches the screen's edge or a Dock panel opens (on by default; works without `dock_autohide` and needs `dock_enabled`).
 +    pub dock_hide_on_typing: bool,
      /// With a dock on every monitor: the Start button is on the main screen's dock only, and Start (its button, the Windows key, the
      /// corner, a search) always opens there (off; issue 907, as Windows' taskbar can be set).
@@ -502,7 +507,7 @@ index f7dd4fd1..9fee8fd5 100644
              dock_autohide_windows: false,
              dock_autohide_delay: 9,
              dock_autohide_slide: false,
-+            dock_hide_on_typing: false,
++            dock_hide_on_typing: true,
              dock_start_main_only: false,
              dock_calendar_url: String::new(),
              dock_reveal_delay: 0,
@@ -529,10 +534,15 @@ index cf8f454f..3e0ff415 100644
      (Sub::DockMiddle, &["dock_app_badges", "dock_app_menu", "dock_apps_where", "dock_compact_when_thin", "dock_hide_downloads", "dock_hide_recycle_bin", "dock_hover_previews", "dock_ignored_apps", "dock_pins_main_only", "dock_preview_middle_close", "dock_recent_apps", "dock_running_divider", "dock_thin_when_maximized", "dock_window_title_size"]),
      (Sub::DockRight, &["dock_battery_level", "dock_calendar_url", "dock_cc_hidden", "dock_clock_hide_date", "dock_clock_seconds", "dock_own_calendar", "dock_own_control_centre", "dock_own_notifications", "dock_status_hidden", "dock_status_order", "dock_volume_preview_sound", "dock_volume_right_click_menu"]),
 diff --git a/crates/rf-app/src/shell/keylayer.rs b/crates/rf-app/src/shell/keylayer.rs
-index 24e7c710..0c3921c2 100644
+index 24e7c710..17c09a8a 100644
 --- a/crates/rf-app/src/shell/keylayer.rs
 +++ b/crates/rf-app/src/shell/keylayer.rs
-@@ -5,10 +5,12 @@
+@@ -1,14 +1,16 @@
+ //! The shell host's opt-in keyboard layer, the app's side (shell plan increment B7; the rules and the design are in
+ //! `docs/design/shell-keys.md`, the hook and its callback are `rf_win::winkey`).
+ //!
+-//! Two settings, both OFF by default, each one switch on the dock's Settings page:
++//! Settings, each one switch on the dock's Settings page:
  //! * `shell_win_key`: a tap of the Windows key alone toggles OUR Start panel (`dock::toggle_start`) instead of Windows' Start;
  //! * `shell_own_switcher`: Alt+Tab opens OUR switcher (`shell::switcher::open` with `hooked: true`) and the chord's effects drive it
  //!   (`apply_effect`); `on_closed` tells the chord when the switcher closes by itself.
