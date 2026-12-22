@@ -1,8 +1,8 @@
 # RustyFiles: hide the Dock while typing
 
-Add-on for [RustyFiles](https://github.com/gelenmedya/rustyfiles) **1.3.1** (Windows x64): when you start typing on the keyboard in any app, the Dock smoothly tucks away off the edge of the screen. It comes back when the pointer reaches the screen edge or a Dock panel opens (Start, menus, search, etc.).
+Add-on for [RustyFiles](https://github.com/gelenmedya/rustyfiles) **1.3.3** (Windows x64): when you start typing on the keyboard in any app, the Dock smoothly tucks away off the edge of the screen. It comes back when the pointer reaches the screen edge or a Dock panel opens (Start, menus, search, etc.).
 
-This is a source patch against `v1.3.1` plus `rustyfiles.exe` built from it. MIT licence (see `LICENSE`).
+This is a source patch against `v1.3.3` plus `rustyfiles.exe` built from it. MIT licence (see `LICENSE`).
 
 ## What it does
 
@@ -17,21 +17,22 @@ This is a source patch against `v1.3.1` plus `rustyfiles.exe` built from it. MIT
 
 ## Installing the prebuilt build
 
-1. Download `rustyfiles.exe` from **Releases** (tag `v1.3.1-dock-hide-on-typing.2`) and optionally verify its SHA-256 against `SHA256SUMS.txt`.
-2. Close RustyFiles — both the regular process and `rustyfiles-shellguard.exe` if you use shell replacement mode (Dock instead of the taskbar). Make sure no `rustyfiles.exe` processes remain.
-3. In the install folder, save the current `current\rustyfiles.exe` as `current\rustyfiles.orig.exe`, then put the downloaded `rustyfiles.exe` in its place.
-4. Start RustyFiles (in shell mode, start with `--shell --mode shell` again or via `rustyfiles-shellguard.exe`). The setting is already on by default — just start typing in any window. To turn it off, use **Settings → Dock → General → Hide the Dock while typing** (or set `dock_hide_on_typing = false` in `settings.toml`).
+1. Download `rustyfiles.exe` from **Releases** (tag `v1.3.3-dock-hide-on-typing`) and optionally verify its SHA-256 against `SHA256SUMS.txt`.
+2. Turn off automatic updates first, or RustyFiles will download an official update and replace the patched `rustyfiles.exe` on a later start: switch off **"Download updates automatically"** in Settings (this writes `auto_update = false` in `settings.toml`), or set `auto_update = false` in `settings.toml` directly.
+3. Close RustyFiles — both the regular process and `rustyfiles-shellguard.exe` if you use shell replacement mode (Dock instead of the taskbar). Make sure no `rustyfiles.exe` processes remain.
+4. In the install folder, save the current `current\rustyfiles.exe` as `current\rustyfiles.orig.exe`, then put the downloaded `rustyfiles.exe` in its place.
+5. Start RustyFiles (in shell mode, start with `--shell --mode shell` again or via `rustyfiles-shellguard.exe`). The setting is already on by default — just start typing in any window. To turn it off, use **Settings → Dock → General → Hide the Dock while typing** (or set `dock_hide_on_typing = false` in `settings.toml`).
 
-The build is unsigned, so SmartScreen may warn: "More info → Run anyway". Replace `rustyfiles.exe` only in a **1.3.1** install — the binary may not work with another version.
+The build is unsigned, so SmartScreen may warn: "More info → Run anyway". Replace `rustyfiles.exe` only in a **1.3.3** install — the binary may not work with another version.
 
 ## Uninstall
 
-Restore the saved `rustyfiles.orig.exe` as `rustyfiles.exe` (and restart RustyFiles). You can remove the `dock_hide_on_typing` line from `settings.toml`.
+Restore the saved `rustyfiles.orig.exe` as `rustyfiles.exe` and restart RustyFiles (and turn automatic updates back on if you want them). You can remove the `dock_hide_on_typing` line from `settings.toml`.
 
 ## Building from source
 
 ```powershell
-git clone --branch v1.3.1 https://github.com/gelenmedya/rustyfiles.git
+git clone --branch v1.3.3 https://github.com/gelenmedya/rustyfiles.git
 cd rustyfiles
 git apply ..\dock-hide-on-typing.patch
 cargo build --release -p rf-app --locked --bin rustyfiles
@@ -42,26 +43,29 @@ Resulting file: `target\release\rustyfiles.exe`.
 Verification:
 
 ```powershell
+cargo test -p rf-i18n --locked
+cargo test -p rf-settings --locked
 cargo test -p rf-win --locked --lib winkey::
 cargo test -p rf-app --locked --lib shell::keylayer
+cargo test -p rf-app --locked --lib dock::host
 cargo test -p rf-app --locked --lib dock::
 cargo test -p rf-app --locked --lib dock_page
 cargo test -p rf-app --locked --lib settings_reset
 cargo test -p rf-app --locked --lib settings::tests
-cargo test -p rf-app --locked --lib i18n::
-cargo test -p rf-core --locked --lib
 ```
 
 ## What was checked — and what was not
 
-- Tests: `rf-win` (`winkey::`, 192), `rf-app` (`shell::keylayer`, `dock::`, `dock::host`, `dock_page`, `settings_reset`, `settings::tests`, `i18n::tests`, `settings_view` — all green) and `rf-core` (616 passed, 1 ignored).
-- Translations: `python scripts/i18n_check.py` — all 47 locales `ok`; `i18n::` tests — 4/4.
-- The release build was launched from an isolated copy with `RUSTYFILES_CONFIG_DIR=<temp>` and `RUSTYFILES_MULTI_INSTANCE=1`: the Dock starts, and the log shows `keys: layer on (windows key: off, switcher: off, typing: on, log only: off)` and `keys: ready - typing hides the Dock`.
-- **Not verified on a live window:** actual physical key presses by a person (synthetic input is ignored by design). Please test after installing; if anything misbehaves, open an issue.
+- Tests on the add-on branch (1.3.3): `rf-i18n` 5 passed; `rf-settings` 24 passed; `rf-win --lib -- winkey::` 201 passed; `rf-app` — `shell::keylayer` 32 passed, `dock::host` 31 passed, `dock::` 523 passed (2 ignored), `dock_page` 18 passed, `settings_reset` 4 passed, `settings::tests` 30 passed — all with 0 failed.
+- Translations: `python scripts/i18n_check.py` — all 47 locales `ok`.
+- Release build: `cargo build --release -p rf-app --locked --bin rustyfiles` on the add-on branch finished and produced the `rustyfiles.exe` in Releases.
+- Live install: on this machine the new `rustyfiles.exe` replaced the stock 1.3.3 binary (`rustyfiles.orig.exe` kept as backup) and was started in shell mode. The log shows `keys: layer on (windows key: on, switcher: on, typing: on, log only: off)`, `keys: hook installed` and `keys: ready - ... typing hides the Dock`.
+- **Not verified automatically:** actual physical key presses by a person (the low-level hook ignores synthetic input by design). Please test after installing; if anything misbehaves, open an issue.
+- Full `rf-win` / `rf-app` suites and `rf-core` were not run for this add-on build; only the filters above were.
 
 ## Files
 
-- `dock-hide-on-typing.patch` — patch for `gelenmedya/rustyfiles` tag `v1.3.1` (59 files: 11 feature files — `rf-win/winkey`, `shell/keylayer.rs`, `dock/host.rs`, settings and English text — and 48 locale files under `locales/*.json`).
+- `dock-hide-on-typing.patch` — patch for `gelenmedya/rustyfiles` tag `v1.3.3` (59 files: 11 feature files — `rf-win/winkey/{layer,queue,service,shared}.rs`, `shell/keylayer.rs`, `dock/{host,mod}.rs`, `dock_page.rs`, `i18n_en.rs`, `settings_reset.rs`, `rf-settings/src/lib.rs` — and 48 locale files under `crates/rf-app/locales/`: `_source.json` plus 47 locale JSON files).
 - Releases: `rustyfiles.exe`, `dock-hide-on-typing.patch`, `SHA256SUMS.txt`.
 
 ## Licence

@@ -1,11 +1,11 @@
 diff --git a/crates/rf-app/locales/_source.json b/crates/rf-app/locales/_source.json
-index a17e0cf0..fa58ad13 100644
+index 018fd089..69ff9610 100644
 --- a/crates/rf-app/locales/_source.json
 +++ b/crates/rf-app/locales/_source.json
-@@ -21519,5 +21519,17 @@
-   "key": "USB sürücüsünü durdurma kısayolu",
-   "tr": "USB sürücüsünü durdurma kısayolu",
-   "en": "Shortcut to stop the USB drive"
+@@ -21683,5 +21683,17 @@
+   "key": "Yeni bir dosya ya da klasör oluşturulunca adı seçili olarak hemen düzenlemeye açılır. Kapalıyken yeni öğe yalnızca seçilir.",
+   "tr": "Yeni bir dosya ya da klasör oluşturulunca adı seçili olarak hemen düzenlemeye açılır. Kapalıyken yeni öğe yalnızca seçilir.",
+   "en": "After creating a new file or folder, open its name for editing at once with the name selected. Off: the new item is only selected."
 + },
 + {
 +  "id": "5d3f4ec4",
@@ -22,668 +22,668 @@ index a17e0cf0..fa58ad13 100644
  ]
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/af.json b/crates/rf-app/locales/af.json
-index 95123406..38c1dde1 100644
+index 0bdabbff..f7b70f74 100644
 --- a/crates/rf-app/locales/af.json
 +++ b/crates/rf-app/locales/af.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Regsklik op die klankknoppie maak 'n spyskaart oop",
-  "162cfb07": "'n Regsklik op die dock se klankknoppie maak 'n spyskaart oop soos die netwerkknoppie s'n: klankinstellings, volumemenger, versteek hierdie ikoon, dock-instellings. Af, maak 'n regsklik die uitvoertoestelle dadelik oop, soos dit vandag doen. Die linksklik is altyd dieselfde.",
-  "ca0d2fd0": "HyperSearch-kortpad",
-- "4178ef6a": "Kortpad om die USB-skyf te stop"
-+ "4178ef6a": "Kortpad om die USB-skyf te stop",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Meld nou af?",
+  "ee713f98": "rustyfiles word die Windows-skil wanneer jy afmeld en weer aanmeld. Stoor eers jou oop werk.",
+  "bbecf93b": "Hernoem 'n nuwe item dadelik",
+- "11bab896": "Na die skep van 'n nuwe lêer of gids, maak die naam dadelik oop vir redigering met die naam gekies. Af: die nuwe item word net gekies."
++ "11bab896": "Na die skep van 'n nuwe lêer of gids, maak die naam dadelik oop vir redigering met die naam gekies. Af: die nuwe item word net gekies.",
 + "5d3f4ec4": "Versteek die Dock terwyl jy tik",
 + "0985e251": "Wanneer jy op die sleutelbord begin tik, gly die Dock weg. Dit kom terug wanneer die aanwyser die skermrand bereik of 'n Dock-paneel oopmaak."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ar.json b/crates/rf-app/locales/ar.json
-index 83ec1047..d394595e 100644
+index cd111fe3..edd178b6 100644
 --- a/crates/rf-app/locales/ar.json
 +++ b/crates/rf-app/locales/ar.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "النقر بزر الفأرة الأيمن على زر الصوت يفتح قائمة",
-  "162cfb07": "النقر بزر الفأرة الأيمن على زر الصوت في الـ Dock يفتح قائمة مثل قائمة زر الشبكة: إعدادات الصوت، ومزج الصوت، وإخفاء هذه الأيقونة، وإعدادات الـ Dock. عند الإيقاف يفتح النقر بالزر الأيمن أجهزة الإخراج فورًا كما هو اليوم. النقر بالزر الأيسر واحد في الحالتين.",
-  "ca0d2fd0": "اختصار HyperSearch",
-- "4178ef6a": "اختصار لإيقاف محرك USB"
-+ "4178ef6a": "اختصار لإيقاف محرك USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "هل تريد تسجيل الخروج الآن؟",
+  "ee713f98": "سيصبح rustyfiles واجهة Windows عند تسجيل الخروج ثم الدخول مجددًا. احفظ عملك المفتوح أولًا.",
+  "bbecf93b": "إعادة تسمية العنصر الجديد فورًا",
+- "11bab896": "بعد إنشاء ملف أو مجلد جديد، يُفتح اسمه للتحرير فورًا مع تحديده. عند الإيقاف: يُحدَّد العنصر الجديد فقط."
++ "11bab896": "بعد إنشاء ملف أو مجلد جديد، يُفتح اسمه للتحرير فورًا مع تحديده. عند الإيقاف: يُحدَّد العنصر الجديد فقط.",
 + "5d3f4ec4": "إخفاء Dock أثناء الكتابة",
 + "0985e251": "عندما تبدأ في الكتابة على لوحة المفاتيح، ينزلق Dock بعيدًا. يعود عندما يصل المؤشر إلى حافة الشاشة أو عند فتح لوحة Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/be-BY.json b/crates/rf-app/locales/be-BY.json
-index d7dd83f4..050cdc2e 100644
+index b97b4f87..bf441d62 100644
 --- a/crates/rf-app/locales/be-BY.json
 +++ b/crates/rf-app/locales/be-BY.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Правая кнопка на кнопцы гуку адкрывае меню",
-  "162cfb07": "Правая кнопка мышы на кнопцы гуку ў Dock адкрывае меню, як у кнопкі сеткі: налады гуку, мікшар гучнасці, схаваць гэты значок, налады Dock. Калі выключана, правы клік адразу адкрывае прылады вываду, як і цяпер. Левы клік у абодвух выпадках той самы.",
-  "ca0d2fd0": "Спалучэнне клавіш HyperSearch",
-- "4178ef6a": "Спалучэнне клавіш для бяспечнага выдалення USB-дыска"
-+ "4178ef6a": "Спалучэнне клавіш для бяспечнага выдалення USB-дыска",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Выйсці з сістэмы зараз?",
+  "ee713f98": "rustyfiles стане абалонкай Windows пры выхадзе з сістэмы і новым уваходзе. Спачатку захавайце адкрытую працу.",
+  "bbecf93b": "Перайменоўваць новы элемент адразу",
+- "11bab896": "Пасля стварэння новага файла або папкі яго назва адразу адкрываецца для рэдагавання з выдзеленнем. Выключана: новы элемент толькі выдзяляецца."
++ "11bab896": "Пасля стварэння новага файла або папкі яго назва адразу адкрываецца для рэдагавання з выдзеленнем. Выключана: новы элемент толькі выдзяляецца.",
 + "5d3f4ec4": "Хаваць Dock падчас набору",
 + "0985e251": "Калі вы пачынаеце друкаваць на клавіятуры, Dock з'язджае ўбок. Ён вяртаецца, калі паказальнік дасягае краю экрана або адкрываецца панэль Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/bg.json b/crates/rf-app/locales/bg.json
-index f8125be9..bf100eea 100644
+index cba57572..525b1913 100644
 --- a/crates/rf-app/locales/bg.json
 +++ b/crates/rf-app/locales/bg.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Десен клик върху бутона за звук отваря меню",
-  "162cfb07": "Десният клик върху бутона за звук в dock отваря меню, както бутонът за мрежата: настройки на звука, миксер за силата на звука, скриване на тази икона, настройки на dock. Когато е изключено, десният клик веднага отваря изходните устройства, както става днес. Левият клик е същият и в двата случая.",
-  "ca0d2fd0": "Пряк път за HyperSearch",
-- "4178ef6a": "Пряк път за спиране на USB устройството"
-+ "4178ef6a": "Пряк път за спиране на USB устройството",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Излизане от профила сега?",
+  "ee713f98": "rustyfiles става системна обвивка на Windows, когато излезете и влезете отново. Първо запазете отворената си работа.",
+  "bbecf93b": "Преименуване на новия елемент веднага",
+- "11bab896": "След създаване на нов файл или папка името му се отваря веднага за редактиране с избрано име. Изключено: новият елемент само се маркира."
++ "11bab896": "След създаване на нов файл или папка името му се отваря веднага за редактиране с избрано име. Изключено: новият елемент само се маркира.",
 + "5d3f4ec4": "Скриване на дока при писане",
 + "0985e251": "Когато започнете да пишете на клавиатурата, докът се плъзга встрани. Връща се, когато показалецът достигне ръба на екрана или се отвори панел на дока."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ca.json b/crates/rf-app/locales/ca.json
-index 574e5104..6e3afb68 100644
+index c57641dc..4860a3fc 100644
 --- a/crates/rf-app/locales/ca.json
 +++ b/crates/rf-app/locales/ca.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Clic dret al botó de so obre un menú",
-  "162cfb07": "Un clic dret al botó de so del Dock obre un menú com el del botó de xarxa: configuració de so, mesclador de volum, amaga aquesta icona, configuració del Dock. Desactivat, un clic dret obre de seguida els dispositius de sortida, com fa ara. El clic esquerre és el mateix en tots dos casos.",
-  "ca0d2fd0": "Drecera de HyperSearch",
-- "4178ef6a": "Drecera per expulsar la unitat USB"
-+ "4178ef6a": "Drecera per expulsar la unitat USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Voleu tancar la sessió ara?",
+  "ee713f98": "rustyfiles passa a ser l'intèrpret de shell de Windows quan tanqueu la sessió i la torneu a iniciar. Deseu primer el treball obert.",
+  "bbecf93b": "Canvia el nom d'un element nou tot seguit",
+- "11bab896": "Després de crear un fitxer o una carpeta nova, obre'n el nom per editar-lo de seguida amb el nom seleccionat. Desactivat: el nou element només se selecciona."
++ "11bab896": "Després de crear un fitxer o una carpeta nova, obre'n el nom per editar-lo de seguida amb el nom seleccionat. Desactivat: el nou element només se selecciona.",
 + "5d3f4ec4": "Amaga el Dock en escriure",
 + "0985e251": "Quan comences a escriure al teclat, el Dock llisca cap enfora. Torna quan el punter arriba a la vora de la pantalla o s'obre un tauler del Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/cs-CZ.json b/crates/rf-app/locales/cs-CZ.json
-index 84a53ef0..2ec5962d 100644
+index c3dc0c4e..8063c44c 100644
 --- a/crates/rf-app/locales/cs-CZ.json
 +++ b/crates/rf-app/locales/cs-CZ.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Pravé tlačítko na tlačítku zvuku otevře nabídku",
-  "162cfb07": "Pravé kliknutí na tlačítko zvuku v Docku otevře nabídku jako tlačítko sítě: nastavení zvuku, mixér hlasitosti, skrýt tuto ikonu, nastavení Docku. Když je vypnuto, pravé kliknutí hned otevře výstupní zařízení, jako dosud. Levé kliknutí je v obou případech stejné.",
-  "ca0d2fd0": "Zkratka HyperSearch",
-- "4178ef6a": "Zkratka pro bezpečné odebrání USB disku"
-+ "4178ef6a": "Zkratka pro bezpečné odebrání USB disku",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Odhlásit se teď?",
+  "ee713f98": "Až se odhlásíte a znovu přihlásíte, rustyfiles se stane shellem Windows. Nejprve uložte rozpracovanou práci.",
+  "bbecf93b": "Přejmenovat novou položku hned",
+- "11bab896": "Po vytvoření nového souboru nebo složky se jeho název hned otevře k úpravě a bude vybraný. Vypnuto: nová položka se jen vybere."
++ "11bab896": "Po vytvoření nového souboru nebo složky se jeho název hned otevře k úpravě a bude vybraný. Vypnuto: nová položka se jen vybere.",
 + "5d3f4ec4": "Skrývat Dock při psaní",
 + "0985e251": "Když začnete psát na klávesnici, Dock odjede stranou. Vrátí se, až ukazatel dosáhne okraje obrazovky nebo se otevře panel Docku."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/da.json b/crates/rf-app/locales/da.json
-index 0ab6ea42..b77701be 100644
+index 912ed457..2d27c232 100644
 --- a/crates/rf-app/locales/da.json
 +++ b/crates/rf-app/locales/da.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Højreklik på lydknappen åbner en menu",
-  "162cfb07": "Et højreklik på Docks lydknap åbner en menu ligesom netværksknappens: lydindstillinger, lydstyrkeblander, skjul dette ikon, Dock-indstillinger. Når det er fra, åbner et højreklik straks outputenhederne, som i dag. Venstreklik er ens i begge tilfælde.",
-  "ca0d2fd0": "HyperSearch-genvej",
-- "4178ef6a": "Genvej til at skubbe USB-drevet ud"
-+ "4178ef6a": "Genvej til at skubbe USB-drevet ud",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Log af nu?",
+  "ee713f98": "rustyfiles bliver Windows-skallen, når du logger af og ind igen. Gem dit åbne arbejde først.",
+  "bbecf93b": "Omdøb et nyt element med det samme",
+- "11bab896": "Efter en ny fil eller mappe er oprettet, åbnes dens navn straks til redigering med navnet markeret. Fra: det nye element bliver kun markeret."
++ "11bab896": "Efter en ny fil eller mappe er oprettet, åbnes dens navn straks til redigering med navnet markeret. Fra: det nye element bliver kun markeret.",
 + "5d3f4ec4": "Skjul docken, mens du skriver",
 + "0985e251": "Når du begynder at skrive på tastaturet, glider docken væk. Den vender tilbage, når markøren når skærmkanten, eller et dockpanel åbnes."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/de-DE.json b/crates/rf-app/locales/de-DE.json
-index 6fa065ec..1aa0084c 100644
+index 39b225bd..6f00027a 100644
 --- a/crates/rf-app/locales/de-DE.json
 +++ b/crates/rf-app/locales/de-DE.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Rechtsklick auf die Lautstärke-Schaltfläche öffnet ein Menü",
-  "162cfb07": "Ein Rechtsklick auf die Ton-Schaltfläche des Docks öffnet ein Menü wie bei der Netzwerk-Schaltfläche: Toneinstellungen, Lautstärkemixer, dieses Symbol ausblenden, Dock-Einstellungen. Ist die Option aus, öffnet ein Rechtsklick sofort die Ausgabegeräte, wie es bisher geschieht. Der Linksklick ist in beiden Fällen gleich.",
-  "ca0d2fd0": "Tastenkürzel HyperSearch",
-- "4178ef6a": "Tastenkürzel zum Auswerfen des USB-Sticks"
-+ "4178ef6a": "Tastenkürzel zum Auswerfen des USB-Sticks",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Jetzt abmelden?",
+  "ee713f98": "rustyfiles wird beim Abmelden und erneuten Anmelden zur Windows-Shell. Vorher offene Arbeit speichern.",
+  "bbecf93b": "Neues Element sofort umbenennen",
+- "11bab896": "Nach dem Erstellen einer neuen Datei oder eines neuen Ordners wird sein Name sofort mit markiertem Namen zum Bearbeiten geöffnet. Aus: Das neue Element wird nur markiert."
++ "11bab896": "Nach dem Erstellen einer neuen Datei oder eines neuen Ordners wird sein Name sofort mit markiertem Namen zum Bearbeiten geöffnet. Aus: Das neue Element wird nur markiert.",
 + "5d3f4ec4": "Dock beim Tippen ausblenden",
 + "0985e251": "Sobald Sie anfangen, auf der Tastatur zu tippen, gleitet das Dock weg. Es kommt zurück, wenn der Zeiger den Bildschirmrand erreicht oder ein Dock-Panel geöffnet wird."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/el.json b/crates/rf-app/locales/el.json
-index 63cb6c0f..f49de7cf 100644
+index 69e8f38d..cbe9f2c6 100644
 --- a/crates/rf-app/locales/el.json
 +++ b/crates/rf-app/locales/el.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Το δεξί κλικ στο κουμπί ήχου ανοίγει μενού",
-  "162cfb07": "Με δεξί κλικ στο κουμπί ήχου του Dock ανοίγει μενού όπως του κουμπιού δικτύου: ρυθμίσεις ήχου, μίκτης έντασης, απόκρυψη αυτού του εικονιδίου, ρυθμίσεις Dock. Όταν είναι ανενεργό, το δεξί κλικ ανοίγει αμέσως τις συσκευές εξόδου, όπως σήμερα. Το αριστερό κλικ είναι το ίδιο και στις δύο περιπτώσεις.",
-  "ca0d2fd0": "Συντόμευση του HyperSearch",
-- "4178ef6a": "Συντόμευση για αποσύνδεση της μονάδας USB"
-+ "4178ef6a": "Συντόμευση για αποσύνδεση της μονάδας USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Αποσύνδεση τώρα;",
+  "ee713f98": "Το rustyfiles γίνεται το κέλυφος των Windows όταν αποσυνδεθείτε και συνδεθείτε ξανά. Αποθηκεύστε πρώτα την εργασία σας.",
+  "bbecf93b": "Μετονομασία νέου στοιχείου αμέσως",
+- "11bab896": "Μετά τη δημιουργία νέου αρχείου ή φακέλου, το όνομά του ανοίγει αμέσως για επεξεργασία με επιλεγμένο το όνομα. Όταν είναι απενεργοποιημένο, το νέο στοιχείο απλώς επιλέγεται."
++ "11bab896": "Μετά τη δημιουργία νέου αρχείου ή φακέλου, το όνομά του ανοίγει αμέσως για επεξεργασία με επιλεγμένο το όνομα. Όταν είναι απενεργοποιημένο, το νέο στοιχείο απλώς επιλέγεται.",
 + "5d3f4ec4": "Απόκρυψη του Dock κατά την πληκτρολόγηση",
 + "0985e251": "Μόλις αρχίσετε να πληκτρολογείτε στο πληκτρολόγιο, το Dock γλιστρά μακριά. Επιστρέφει όταν ο δείκτης φτάσει στο άκρο της οθόνης ή όταν ανοίξει ένα πλαίσιο του Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/en-GB.json b/crates/rf-app/locales/en-GB.json
-index 9b64ad4c..8582aa25 100644
+index 5b12c8a4..a310fb1e 100644
 --- a/crates/rf-app/locales/en-GB.json
 +++ b/crates/rf-app/locales/en-GB.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Right-click on the sound button opens a menu",
-  "162cfb07": "A right-click on the Dock's sound button opens a menu like the network button's: sound settings, volume mixer, hide this icon, Dock settings. Off, a right-click opens the output devices at once, as it does today. The left click is the same either way.",
-  "ca0d2fd0": "HyperSearch shortcut",
-- "4178ef6a": "Shortcut to stop the USB drive"
-+ "4178ef6a": "Shortcut to stop the USB drive",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Sign out now?",
+  "ee713f98": "rustyfiles becomes the Windows shell when you sign out and sign in again. Save your open work first.",
+  "bbecf93b": "Rename a new item right away",
+- "11bab896": "After creating a new file or folder, open its name for editing at once with the name selected. Off: the new item is only selected."
++ "11bab896": "After creating a new file or folder, open its name for editing at once with the name selected. Off: the new item is only selected.",
 + "5d3f4ec4": "Hide the dock while typing",
 + "0985e251": "When you start typing on the keyboard, the dock slides away. It comes back when the pointer reaches the edge of the screen or a dock panel opens."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/es-419.json b/crates/rf-app/locales/es-419.json
-index 0a540e7d..f82282d7 100644
+index d978c262..e332df01 100644
 --- a/crates/rf-app/locales/es-419.json
 +++ b/crates/rf-app/locales/es-419.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Clic derecho en el botón de sonido abre un menú",
-  "162cfb07": "Un clic derecho en el botón de sonido del dock abre un menú como el del botón de red: configuración de sonido, mezclador de volumen, ocultar este ícono, configuración del dock. Desactivado, un clic derecho abre de inmediato los dispositivos de salida, como hoy. El clic izquierdo es igual en ambos casos.",
-  "ca0d2fd0": "Atajo de HyperSearch",
-- "4178ef6a": "Atajo para expulsar la unidad USB"
-+ "4178ef6a": "Atajo para expulsar la unidad USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "¿Cerrar sesión ahora?",
+  "ee713f98": "rustyfiles pasa a ser el shell de Windows al cerrar sesión e iniciarla de nuevo. Guarde antes su trabajo abierto.",
+  "bbecf93b": "Cambiar el nombre de un elemento nuevo de inmediato",
+- "11bab896": "Después de crear un archivo o una carpeta nuevos, abra de inmediato su nombre para editarlo, con el nombre seleccionado. Desactivado: el elemento nuevo solo queda seleccionado."
++ "11bab896": "Después de crear un archivo o una carpeta nuevos, abra de inmediato su nombre para editarlo, con el nombre seleccionado. Desactivado: el elemento nuevo solo queda seleccionado.",
 + "5d3f4ec4": "Ocultar el Dock al escribir",
 + "0985e251": "Cuando empiezas a escribir en el teclado, el Dock se desliza fuera de la vista. Vuelve cuando el puntero llega al borde de la pantalla o se abre un panel del Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/es-ES.json b/crates/rf-app/locales/es-ES.json
-index 5d5675b4..badf8832 100644
+index a6667a4f..0c145e56 100644
 --- a/crates/rf-app/locales/es-ES.json
 +++ b/crates/rf-app/locales/es-ES.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "El clic derecho en el botón de sonido abre un menú",
-  "162cfb07": "Un clic derecho en el botón de sonido del Dock abre un menú como el del botón de red: configuración de sonido, mezclador de volumen, ocultar este icono y configuración del Dock. Si está desactivado, un clic derecho abre de inmediato los dispositivos de salida, como ocurre hoy. El clic izquierdo es el mismo en ambos casos.",
-  "ca0d2fd0": "Acceso directo de HyperSearch",
-- "4178ef6a": "Acceso directo para expulsar la unidad USB"
-+ "4178ef6a": "Acceso directo para expulsar la unidad USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "¿Cerrar la sesión ahora?",
+  "ee713f98": "rustyfiles pasa a ser el shell de Windows al cerrar la sesión y volver a iniciarla. Guarde antes su trabajo abierto.",
+  "bbecf93b": "Cambiar el nombre de un elemento nuevo al instante",
+- "11bab896": "Tras crear un archivo o una carpeta, abre su nombre para editarlo al momento con el nombre seleccionado. Desactivado: el elemento nuevo solo se selecciona."
++ "11bab896": "Tras crear un archivo o una carpeta, abre su nombre para editarlo al momento con el nombre seleccionado. Desactivado: el elemento nuevo solo se selecciona.",
 + "5d3f4ec4": "Ocultar el Dock al escribir",
 + "0985e251": "Cuando empieza a escribir en el teclado, el Dock se desliza fuera de la vista. Vuelve cuando el puntero llega al borde de la pantalla o se abre un panel del Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/fa-IR.json b/crates/rf-app/locales/fa-IR.json
-index e7595b1e..1806dbe6 100644
+index 70999e0a..23fd64c4 100644
 --- a/crates/rf-app/locales/fa-IR.json
 +++ b/crates/rf-app/locales/fa-IR.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "کلیک راست روی دکمه صدا منو باز می‌کند",
-  "162cfb07": "کلیک راست روی دکمه صدای Dock، منویی مانند دکمۀ شبکه باز می‌کند: تنظیمات صدا، میکسر صدا، پنهان کردن این نماد، تنظیمات Dock. وقتی خاموش باشد، کلیک راست مانند امروز بی‌درنگ دستگاه‌های خروجی را باز می‌کند. کلیک چپ در هر دو حالت یکسان است.",
-  "ca0d2fd0": "میان‌بر HyperSearch",
-- "4178ef6a": "میان‌بر توقف درایو USB"
-+ "4178ef6a": "میان‌بر توقف درایو USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "اکنون از حساب کاربری خارج شوید؟",
+  "ee713f98": "هنگام خروج از حساب و ورود دوباره، rustyfiles پوستهٔ ویندوز می‌شود. ابتدا کارهای باز خود را ذخیره کنید.",
+  "bbecf93b": "تغییر نام مورد جدید بلافاصله",
+- "11bab896": "پس از ایجاد پرونده یا پوشهٔ جدید، نام آن بلافاصله با انتخاب کل نام برای ویرایش باز شود. خاموش: مورد جدید فقط انتخاب می‌شود."
++ "11bab896": "پس از ایجاد پرونده یا پوشهٔ جدید، نام آن بلافاصله با انتخاب کل نام برای ویرایش باز شود. خاموش: مورد جدید فقط انتخاب می‌شود.",
 + "5d3f4ec4": "پنهان کردن Dock هنگام تایپ",
 + "0985e251": "وقتی شروع به تایپ روی صفحه‌کلید می‌کنید، Dock از دید خارج می‌شود. وقتی نشانگر به لبهٔ صفحه می‌رسد یا پنلی از Dock باز می‌شود، بازمی‌گردد."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/fi-FI.json b/crates/rf-app/locales/fi-FI.json
-index f7cd3ecd..70e86d6b 100644
+index 5f9437c0..1624a7b4 100644
 --- a/crates/rf-app/locales/fi-FI.json
 +++ b/crates/rf-app/locales/fi-FI.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Äänipainikkeen hiiren oikea painike avaa valikon",
-  "162cfb07": "Telakan äänipainikkeen hiiren oikea painike avaa valikon kuten verkkopainikkeen: äänen asetukset, äänenvoimakkuuden sekoitin, piilota tämä kuvake, telakan asetukset. Kun tämä on pois päältä, oikea painike avaa heti ulostulolaitteet, kuten nyt. Vasen painike toimii aina samoin.",
-  "ca0d2fd0": "HyperSearch-pikanäppäin",
-- "4178ef6a": "Pikanäppäin USB-aseman turvalliseen poistoon"
-+ "4178ef6a": "Pikanäppäin USB-aseman turvalliseen poistoon",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Kirjaudutaanko ulos nyt?",
+  "ee713f98": "rustyfilesistä tulee Windowsin kuori, kun kirjaudut ulos ja sisään uudelleen. Tallenna avoimet työsi ensin.",
+  "bbecf93b": "Nimeä uusi kohde heti",
+- "11bab896": "Uuden tiedoston tai kansion luomisen jälkeen sen nimi avataan heti muokattavaksi ja nimi valitaan. Pois päältä: uusi kohde vain valitaan."
++ "11bab896": "Uuden tiedoston tai kansion luomisen jälkeen sen nimi avataan heti muokattavaksi ja nimi valitaan. Pois päältä: uusi kohde vain valitaan.",
 + "5d3f4ec4": "Piilota Dock kirjoittaessa",
 + "0985e251": "Kun alat kirjoittaa näppäimistöllä, Dock liukuu sivuun. Se palaa, kun osoitin saavuttaa näytön reunan tai Dock-paneeli avautuu."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/fil-PH.json b/crates/rf-app/locales/fil-PH.json
-index 3ca93a2a..31f028f3 100644
+index 5592f900..1cf2f10b 100644
 --- a/crates/rf-app/locales/fil-PH.json
 +++ b/crates/rf-app/locales/fil-PH.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Ang right click sa button ng tunog ay nagbubukas ng menu",
-  "162cfb07": "Ang right click sa button ng tunog sa dock ay nagbubukas ng menu tulad ng sa button ng network: mga setting ng tunog, volume mixer, itago ang icon na ito, mga setting ng dock. Kapag naka-off, agad na bubuksan ng right click ang mga output device, gaya ng ginagawa ngayon. Pareho ang left click sa alinmang kaso.",
-  "ca0d2fd0": "Shortcut ng HyperSearch",
-- "4178ef6a": "Shortcut para ihinto ang USB drive"
-+ "4178ef6a": "Shortcut para ihinto ang USB drive",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Mag-sign out na ngayon?",
+  "ee713f98": "Magiging shell ng Windows ang rustyfiles kapag nag-sign out at nag-sign in ka muli. I-save muna ang mga bukas mong gawain.",
+  "bbecf93b": "Palitan agad ang pangalan ng bagong item",
+- "11bab896": "Pagkatapos gumawa ng bagong file o folder, bubuksan agad ang pangalan nito para i-edit na nakapili ang pangalan. Naka-off: pipiliin lang ang bagong item."
++ "11bab896": "Pagkatapos gumawa ng bagong file o folder, bubuksan agad ang pangalan nito para i-edit na nakapili ang pangalan. Naka-off: pipiliin lang ang bagong item.",
 + "5d3f4ec4": "Itago ang dock habang nagta-type",
 + "0985e251": "Kapag nagsimula kang mag-type sa keyboard, dumadausdos palayo ang Dock. Babalik ito kapag umabot ang pointer sa gilid ng screen o may bumukas na panel ng Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/fr-FR.json b/crates/rf-app/locales/fr-FR.json
-index 80800818..758853e9 100644
+index 38877380..eb5b25d3 100644
 --- a/crates/rf-app/locales/fr-FR.json
 +++ b/crates/rf-app/locales/fr-FR.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Un clic droit sur le bouton du son ouvre un menu",
-  "162cfb07": "Un clic droit sur le bouton du son du Dock ouvre un menu comme celui du bouton réseau : paramètres du son, mélangeur de volume, masquer cette icône, paramètres du Dock. Désactivé, un clic droit ouvre aussitôt les périphériques de sortie, comme aujourd'hui. Le clic gauche est le même dans les deux cas.",
-  "ca0d2fd0": "Raccourci HyperSearch",
-- "4178ef6a": "Raccourci pour éjecter la clé USB"
-+ "4178ef6a": "Raccourci pour éjecter la clé USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Fermer la session maintenant ?",
+  "ee713f98": "rustyfiles devient le shell Windows à la fermeture puis à la réouverture de votre session. Enregistrez d'abord votre travail en cours.",
+  "bbecf93b": "Renommer immédiatement un nouvel élément",
+- "11bab896": "Après la création d'un fichier ou d'un dossier, ouvrir aussitôt son nom en modification, avec le nom sélectionné. Désactivé : le nouvel élément est seulement sélectionné."
++ "11bab896": "Après la création d'un fichier ou d'un dossier, ouvrir aussitôt son nom en modification, avec le nom sélectionné. Désactivé : le nouvel élément est seulement sélectionné.",
 + "5d3f4ec4": "Masquer le Dock pendant la saisie",
 + "0985e251": "Lorsque vous commencez à taper sur le clavier, le Dock glisse hors de vue. Il revient lorsque le pointeur atteint le bord de l'écran ou qu'un panneau du Dock s'ouvre."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/he-IL.json b/crates/rf-app/locales/he-IL.json
-index f1295bf5..8e754a4b 100644
+index b19b1a82..927f15fd 100644
 --- a/crates/rf-app/locales/he-IL.json
 +++ b/crates/rf-app/locales/he-IL.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "לחיצה ימנית על לחצן הקול פותחת תפריט",
-  "162cfb07": "לחיצה ימנית על לחצן הקול ב-Dock פותחת תפריט כמו לחצן הרשת: הגדרות קול, מיקסר עוצמת הקול, הסתרת סמל זה והגדרות Dock. כשהאפשרות כבויה, לחיצה ימנית פותחת מיד את התקני הפלט, כמו היום. הלחיצה השמאלית זהה בשני המקרים.",
-  "ca0d2fd0": "קיצור דרך ל-HyperSearch",
-- "4178ef6a": "קיצור דרך להוצאת כונן ה-USB"
-+ "4178ef6a": "קיצור דרך להוצאת כונן ה-USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "לצאת מהחשבון עכשיו?",
+  "ee713f98": "rustyfiles יהפוך למעטפת של Windows כשתצא מהחשבון ותיכנס שוב. שמור תחילה את העבודה הפתוחה.",
+  "bbecf93b": "שינוי שם מיידי לפריט חדש",
+- "11bab896": "לאחר יצירת קובץ או תיקייה חדשים, שמם נפתח לעריכה מיד עם הבחירה בשם. כבוי: הפריט החדש רק מסומן."
++ "11bab896": "לאחר יצירת קובץ או תיקייה חדשים, שמם נפתח לעריכה מיד עם הבחירה בשם. כבוי: הפריט החדש רק מסומן.",
 + "5d3f4ec4": "הסתר את ה-Dock בעת הקלדה",
 + "0985e251": "כשמתחילים להקליד במקלדת, ה-Dock מחליק הצידה. הוא חוזר כשהסמן מגיע לקצה המסך או כשנפתח לוח של ה-Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/hi-IN.json b/crates/rf-app/locales/hi-IN.json
-index 60fd74d6..289a419f 100644
+index 8b4d1962..cc8fda94 100644
 --- a/crates/rf-app/locales/hi-IN.json
 +++ b/crates/rf-app/locales/hi-IN.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "ध्वनि बटन पर राइट-क्लिक से मेनू खुलता है",
-  "162cfb07": "Dock के ध्वनि बटन पर राइट-क्लिक नेटवर्क बटन जैसा मेनू खोलता है: ध्वनि सेटिंग्स, वॉल्यूम मिक्सर, यह आइकन छिपाएँ, Dock सेटिंग्स। बंद होने पर राइट-क्लिक तुरंत आउटपुट डिवाइस खोलता है, जैसा अभी होता है। बायाँ क्लिक दोनों स्थितियों में एक ही है।",
-  "ca0d2fd0": "HyperSearch शॉर्टकट",
-- "4178ef6a": "USB ड्राइव बाहर निकालने का शॉर्टकट"
-+ "4178ef6a": "USB ड्राइव बाहर निकालने का शॉर्टकट",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "अभी साइन आउट करें?",
+  "ee713f98": "साइन आउट करके फिर से साइन इन करने पर rustyfiles Windows शेल बन जाता है। पहले अपना खुला काम सहेज लें।",
+  "bbecf93b": "नया आइटम तुरंत नाम बदलें",
+- "11bab896": "नई फ़ाइल या फ़ोल्डर बनाने के बाद उसका नाम तुरंत चयनित अवस्था में संपादन के लिए खुलता है। बंद: नया आइटम केवल चुना जाता है।"
++ "11bab896": "नई फ़ाइल या फ़ोल्डर बनाने के बाद उसका नाम तुरंत चयनित अवस्था में संपादन के लिए खुलता है। बंद: नया आइटम केवल चुना जाता है।",
 + "5d3f4ec4": "टाइप करते समय डॉक छिपाएँ",
 + "0985e251": "जब आप कीबोर्ड पर टाइप करना शुरू करते हैं, डॉक खिसककर दूर हो जाता है। जब पॉइंटर स्क्रीन के किनारे पर पहुँचता है या डॉक का कोई पैनल खुलता है, तो वह वापस आ जाता है।"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/hr-HR.json b/crates/rf-app/locales/hr-HR.json
-index 0ac68226..4066c269 100644
+index dada678d..9e073b1f 100644
 --- a/crates/rf-app/locales/hr-HR.json
 +++ b/crates/rf-app/locales/hr-HR.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Desni klik na gumb zvuka otvara izbornik",
-  "162cfb07": "Desni klik na gumb zvuka u Docku otvara izbornik kao i gumb mreže: postavke zvuka, miješalica glasnoće, sakrij ovu ikonu, postavke Docka. Kad je isključeno, desni klik odmah otvara izlazne uređaje, kao što radi danas. Lijevi klik je isti u oba slučaja.",
-  "ca0d2fd0": "Prečac za HyperSearch",
-- "4178ef6a": "Prečac za zaustavljanje USB pogona"
-+ "4178ef6a": "Prečac za zaustavljanje USB pogona",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Odjaviti se sada?",
+  "ee713f98": "rustyfiles postaje Windows ljuska kad se odjavite i ponovno prijavite. Prije toga spremite otvorene radove.",
+  "bbecf93b": "Odmah preimenuj novu stavku",
+- "11bab896": "Nakon stvaranja nove datoteke ili mape odmah otvori njezin naziv za uređivanje s odabranim nazivom. Isključeno: nova stavka se samo odabere."
++ "11bab896": "Nakon stvaranja nove datoteke ili mape odmah otvori njezin naziv za uređivanje s odabranim nazivom. Isključeno: nova stavka se samo odabere.",
 + "5d3f4ec4": "Sakrij dock tijekom tipkanja",
 + "0985e251": "Kada počnete tipkati na tipkovnici, dock se odmiče. Vraća se kad pokazivač dođe do ruba zaslona ili kad se otvori ploča Docka."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/hu-HU.json b/crates/rf-app/locales/hu-HU.json
-index 4a11a561..6482bd86 100644
+index a993af72..4e72bb33 100644
 --- a/crates/rf-app/locales/hu-HU.json
 +++ b/crates/rf-app/locales/hu-HU.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "A hanggomb jobb kattintása menüt nyit",
-  "162cfb07": "A Dock hangkezelő gombjára való jobb kattintás a hálózati gombhoz hasonló menüt nyit: hangbeállítások, hangerőkeverő, ez az ikon elrejtése, Dock-beállítások. Kikapcsolt állapotban a jobb kattintás azonnal a kimeneti eszközöket nyitja meg, ahogy ma is. A bal kattintás mindkét esetben ugyanaz.",
-  "ca0d2fd0": "HyperSearch billentyűparancs",
-- "4178ef6a": "Parancsikon az USB-meghajtó eltávolításához"
-+ "4178ef6a": "Parancsikon az USB-meghajtó eltávolításához",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Kijelentkezik most?",
+  "ee713f98": "A rustyfiles a kijelentkezés és az újbóli bejelentkezés után veszi át a Windows felületének szerepét. Mentse előbb a nyitott munkáit.",
+  "bbecf93b": "Új elem nevének azonnali szerkesztése",
+- "11bab896": "Új fájl vagy mappa létrehozása után a neve azonnal szerkeszthetővé válik, a név kijelölve. Ki: az új elem csak ki lesz jelölve."
++ "11bab896": "Új fájl vagy mappa létrehozása után a neve azonnal szerkeszthetővé válik, a név kijelölve. Ki: az új elem csak ki lesz jelölve.",
 + "5d3f4ec4": "Dock elrejtése gépelés közben",
 + "0985e251": "Amikor elkezd gépelni a billentyűzeten, a Dock elcsúszik. Visszatér, amikor a mutató eléri a képernyő szélét, vagy megnyílik a Dock egyik panelje."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/hy-AM.json b/crates/rf-app/locales/hy-AM.json
-index c75ee5c1..df19ddd8 100644
+index 1b478f09..4e73f929 100644
 --- a/crates/rf-app/locales/hy-AM.json
 +++ b/crates/rf-app/locales/hy-AM.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Ձայնի կոճակի վրա աջ սեղմումը բացում է մենյու",
-  "162cfb07": "Dock-ի ձայնի կոճակի վրա աջ սեղմումը բացում է մենյու, ինչպես ցանցի կոճակինը՝ ձայնի կարգավորումներ, ձայնի խառնիչ, այս պատկերակը թաքցնել, Dock-ի կարգավորումներ։ Անջատված ժամանակ աջ սեղմումը անմիջապես բացում է ելքային սարքերը, ինչպես հիմա է։ Ձախ սեղմումը նույնն է երկու դեպքում։",
-  "ca0d2fd0": "HyperSearch-ի դյուրանցում",
-- "4178ef6a": "USB սկավառակը անջատելու դյուրանցում"
-+ "4178ef6a": "USB սկավառակը անջատելու դյուրանցում",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Հիմա դուրս գալ՞",
+  "ee713f98": "rustyfiles-ը դառնում է Windows-ի թաղանթը, երբ դուրս գաք և նորից մտնեք։ Նախ պահեք ձեր բաց աշխատանքը։",
+  "bbecf93b": "Նոր տարրն անմիջապես վերանվանել",
+- "11bab896": "Նոր ֆայլ կամ թղթապանակ ստեղծելուց հետո դրա անունը անմիջապես բացվում է խմբագրման՝ ընտրված վիճակում։ Անջատված՝ նոր տարրը միայն ընտրվում է։"
++ "11bab896": "Նոր ֆայլ կամ թղթապանակ ստեղծելուց հետո դրա անունը անմիջապես բացվում է խմբագրման՝ ընտրված վիճակում։ Անջատված՝ նոր տարրը միայն ընտրվում է։",
 + "5d3f4ec4": "Թաքցնել Dock-ը մուտքագրելիս",
 + "0985e251": "Երբ սկսում եք մուտքագրել ստեղնաշարով, Dock-ը սահում է մի կողմ։ Այն վերադառնում է, երբ ցուցիչը հասնում է էկրանի եզրին կամ բացվում է Dock-ի վահանակ։"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/id-ID.json b/crates/rf-app/locales/id-ID.json
-index 916f38f9..69f54536 100644
+index 0a56aa6a..2740817c 100644
 --- a/crates/rf-app/locales/id-ID.json
 +++ b/crates/rf-app/locales/id-ID.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Klik kanan pada tombol suara membuka menu",
-  "162cfb07": "Klik kanan pada tombol suara di Dock membuka menu seperti tombol jaringan: pengaturan suara, pengaduk volume, sembunyikan ikon ini, pengaturan Dock. Jika nonaktif, klik kanan langsung membuka perangkat output seperti sekarang. Klik kiri sama dalam kedua kasus.",
-  "ca0d2fd0": "Pintasan HyperSearch",
-- "4178ef6a": "Pintasan untuk menghentikan drive USB"
-+ "4178ef6a": "Pintasan untuk menghentikan drive USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Keluar sekarang?",
+  "ee713f98": "rustyfiles menjadi shell Windows saat Anda keluar lalu masuk lagi. Simpan pekerjaan yang sedang terbuka terlebih dahulu.",
+  "bbecf93b": "Ganti nama item baru segera",
+- "11bab896": "Setelah membuat file atau folder baru, namanya langsung dibuka untuk diubah dengan nama terpilih. Nonaktif: item baru hanya dipilih."
++ "11bab896": "Setelah membuat file atau folder baru, namanya langsung dibuka untuk diubah dengan nama terpilih. Nonaktif: item baru hanya dipilih.",
 + "5d3f4ec4": "Sembunyikan Dock saat mengetik",
 + "0985e251": "Saat Anda mulai mengetik di keyboard, Dock bergeser menjauh. Dock kembali saat penunjuk mencapai tepi layar atau saat panel Dock terbuka."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/it-IT.json b/crates/rf-app/locales/it-IT.json
-index 2e77dda7..d2ecccab 100644
+index 2132cf79..12b194a6 100644
 --- a/crates/rf-app/locales/it-IT.json
 +++ b/crates/rf-app/locales/it-IT.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Il clic destro sul pulsante audio apre un menu",
-  "162cfb07": "Un clic destro sul pulsante audio del Dock apre un menu come quello del pulsante di rete: impostazioni audio, mixer del volume, nascondi questa icona, impostazioni del Dock. Se disattivato, un clic destro apre subito i dispositivi di uscita, come succede oggi. Il clic sinistro è lo stesso in entrambi i casi.",
-  "ca0d2fd0": "Scorciatoia di HyperSearch",
-- "4178ef6a": "Scorciatoia per espellere l'unità USB"
-+ "4178ef6a": "Scorciatoia per espellere l'unità USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Disconnettere ora?",
+  "ee713f98": "rustyfiles diventa la shell di Windows quando ti disconnetti e accedi di nuovo. Salva prima il lavoro aperto.",
+  "bbecf93b": "Rinomina subito un nuovo elemento",
+- "11bab896": "Dopo aver creato un nuovo file o una nuova cartella, apri subito il suo nome per modificarlo, con il nome selezionato. Disattivato: il nuovo elemento viene solo selezionato."
++ "11bab896": "Dopo aver creato un nuovo file o una nuova cartella, apri subito il suo nome per modificarlo, con il nome selezionato. Disattivato: il nuovo elemento viene solo selezionato.",
 + "5d3f4ec4": "Nascondi il Dock durante la digitazione",
 + "0985e251": "Quando inizi a digitare sulla tastiera, il Dock scorre via. Torna quando il puntatore raggiunge il bordo dello schermo o si apre un pannello del Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ja-JP.json b/crates/rf-app/locales/ja-JP.json
-index 57df8476..67f6ffcf 100644
+index 4e1c4ddb..d3d574b3 100644
 --- a/crates/rf-app/locales/ja-JP.json
 +++ b/crates/rf-app/locales/ja-JP.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "サウンド ボタンの右クリックでメニューを開く",
-  "162cfb07": "Dock のサウンド ボタンを右クリックすると、ネットワーク ボタンと同様のメニューが開きます: サウンドの設定、ボリューム ミキサー、このアイコンを隠す、Dock の設定。オフの場合、右クリックで出力デバイスがすぐに開きます (現在の動作)。左クリックはどちらの場合も同じです。",
-  "ca0d2fd0": "HyperSearch のショートカット",
-- "4178ef6a": "USB ドライブを取り出すショートカット"
-+ "4178ef6a": "USB ドライブを取り出すショートカット",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "今すぐサインアウトしますか?",
+  "ee713f98": "サインアウトして再度サインインすると、rustyfiles が Windows のシェルになります。先に作業中の内容を保存してください。",
+  "bbecf93b": "新しい項目の名前をすぐに変更する",
+- "11bab896": "新しいファイルまたはフォルダーを作成した後、名前を選択した状態ですぐに編集できるようにします。オフの場合、新しい項目は選択されるだけです。"
++ "11bab896": "新しいファイルまたはフォルダーを作成した後、名前を選択した状態ですぐに編集できるようにします。オフの場合、新しい項目は選択されるだけです。",
 + "5d3f4ec4": "入力中に Dock を隠す",
 + "0985e251": "キーボードで入力を始めると、Dock は画面の外へスライドします。ポインターが画面の端に到達するか、Dock のパネルが開くと戻ります。"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ka.json b/crates/rf-app/locales/ka.json
-index 847c0714..c9e0ed2f 100644
+index c3c9946c..d7ce8bb7 100644
 --- a/crates/rf-app/locales/ka.json
 +++ b/crates/rf-app/locales/ka.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "ხმის ღილაკზე მარჯვენა დაწკაპუნება მენიუს ხსნის",
-  "162cfb07": "Dock-ის ხმის ღილაკზე მარჯვენა დაწკაპუნება ქსელის ღილაკის მსგავს მენიუს ხსნის: ხმის პარამეტრები, ხმის მიქსერი, ამ ხატულის დამალვა, Dock-ის პარამეტრები. გამორთულზე მარჯვენა დაწკაპუნება, როგორც დღეს, მაშინვე ხსნის გამოსასვლელ მოწყობილობებს. მარცხენა დაწკაპუნება ორივე შემთხვევაში ერთნაირია.",
-  "ca0d2fd0": "HyperSearch-ის მალსახმობი",
-- "4178ef6a": "USB დისკის გამოსაგდებად მალსახმობი"
-+ "4178ef6a": "USB დისკის გამოსაგდებად მალსახმობი",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "გახვიდეთ სისტემიდან ახლა?",
+  "ee713f98": "სისტემიდან გასვლისა და ხელახლა შესვლისას rustyfiles გახდება Windows-ის გარსი. ჯერ შეინახეთ ღია სამუშაო.",
+  "bbecf93b": "ახალი ელემენტის სახელის მაშინვე შეცვლა",
+- "11bab896": "ახალი ფაილის ან საქაღალდის შექმნის შემდეგ მისი სახელი მაშინვე გახდება რედაქტირებადი და მონიშნული იქნება. გამორთულია: ახალი ელემენტი მხოლოდ მონიშნება."
++ "11bab896": "ახალი ფაილის ან საქაღალდის შექმნის შემდეგ მისი სახელი მაშინვე გახდება რედაქტირებადი და მონიშნული იქნება. გამორთულია: ახალი ელემენტი მხოლოდ მონიშნება.",
 + "5d3f4ec4": "Dock-ის დამალვა აკრეფისას",
 + "0985e251": "როცა კლავიატურაზე აკრეფას იწყებთ, Dock გვერდზე სრიალდება. ის უბრუნდება, როცა მაჩვენებელი ეკრანის კიდეს მიაღწევს ან Dock-ის პანელი გაიხსნება."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/km-KH.json b/crates/rf-app/locales/km-KH.json
-index 828ea7eb..c1f0a854 100644
+index 186c74ab..f6ab5a5d 100644
 --- a/crates/rf-app/locales/km-KH.json
 +++ b/crates/rf-app/locales/km-KH.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "ចុចស្ដាំលើប៊ូតុងសំឡេងបើកម៉ឺនុយ",
-  "162cfb07": "ការចុចស្ដាំលើប៊ូតុងសំឡេងនៃ Dock បើកម៉ឺនុយដូចប៊ូតុងបណ្ដាញ: ការកំណត់សំឡេង កិច្ចលាយសំឡេង លាក់រូបតំណាងនេះ ការកំណត់ Dock។ បិទ ការចុចស្ដាំបើកឧបករណ៍បញ្ចេញសំឡេងភ្លាមៗ ដូចសព្វថ្ងៃ។ ការចុចឆ្វេងដូចគ្នាទាំងពីរករណី។",
-  "ca0d2fd0": "ផ្លូវកាត់ HyperSearch",
-- "4178ef6a": "ផ្លូវកាត់ដើម្បីបញ្ឈប់ឌីស USB"
-+ "4178ef6a": "ផ្លូវកាត់ដើម្បីបញ្ឈប់ឌីស USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "ចេញពីគណនីឥឡូវនេះ?",
+  "ee713f98": "rustyfiles នឹងក្លាយជា Windows shell នៅពេលអ្នកចេញពីគណនី ហើយចូលម្ដងទៀត។ សូមរក្សាទុកការងារដែលបើកចោលជាមុនសិន។",
+  "bbecf93b": "ប្ដូរឈ្មោះធាតុថ្មីភ្លាមៗ",
+- "11bab896": "បន្ទាប់ពីបង្កើតឯកសារ ឬថតថ្មី ឈ្មោះរបស់វាបើកសម្រាប់កែសម្រួលភ្លាមៗ ដោយជ្រើសឈ្មោះទាំងមូល។ បិទ៖ ធាតុថ្មីគ្រាន់តែត្រូវបានជ្រើសប៉ុណ្ណោះ។"
++ "11bab896": "បន្ទាប់ពីបង្កើតឯកសារ ឬថតថ្មី ឈ្មោះរបស់វាបើកសម្រាប់កែសម្រួលភ្លាមៗ ដោយជ្រើសឈ្មោះទាំងមូល។ បិទ៖ ធាតុថ្មីគ្រាន់តែត្រូវបានជ្រើសប៉ុណ្ណោះ។",
 + "5d3f4ec4": "លាក់ឌុកពេលវាយអក្សរ",
 + "0985e251": "ពេលអ្នកចាប់ផ្តើមវាយអក្សរនៅលើក្តារចុច ឌុករអិលចេញ។ វាត្រឡប់មកវិញនៅពេលទស្សន៍ទ្រនិចដល់គែមអេក្រង់ ឬពេលផ្ទាំងមួយរបស់ឌុកបើក។"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ko-KR.json b/crates/rf-app/locales/ko-KR.json
-index 2cb87c0b..79695034 100644
+index 2e6f08b9..5a9de9de 100644
 --- a/crates/rf-app/locales/ko-KR.json
 +++ b/crates/rf-app/locales/ko-KR.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "소리 단추를 우클릭하면 메뉴 열기",
-  "162cfb07": "Dock의 소리 단추를 우클릭하면 네트워크 단추와 같은 메뉴가 열립니다: 소리 설정, 볼륨 믹서, 이 아이콘 숨기기, Dock 설정. 끄면 우클릭 시 지금처럼 바로 출력 장치 목록이 열립니다. 왼쪽 클릭은 어느 쪽이든 같습니다.",
-  "ca0d2fd0": "HyperSearch 바로 가기",
-- "4178ef6a": "USB 드라이브 꺼내기 바로 가기"
-+ "4178ef6a": "USB 드라이브 꺼내기 바로 가기",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "지금 로그아웃할까요?",
+  "ee713f98": "로그아웃했다가 다시 로그인하면 rustyfiles가 Windows 셸이 됩니다. 먼저 작업 중인 내용을 저장하세요.",
+  "bbecf93b": "새 항목의 이름을 바로 바꾸기",
+- "11bab896": "새 파일이나 폴더를 만들면 이름이 선택된 상태로 바로 편집할 수 있습니다. 끄면 새 항목은 선택되기만 합니다."
++ "11bab896": "새 파일이나 폴더를 만들면 이름이 선택된 상태로 바로 편집할 수 있습니다. 끄면 새 항목은 선택되기만 합니다.",
 + "5d3f4ec4": "입력할 때 Dock 숨기기",
 + "0985e251": "키보드로 입력을 시작하면 Dock이 슬라이드되어 숨겨집니다. 포인터가 화면 가장자리에 닿거나 Dock 패널이 열리면 다시 나타납니다."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/lt-LT.json b/crates/rf-app/locales/lt-LT.json
-index 4e056eff..6d89103d 100644
+index 3dd010ca..40b72b8f 100644
 --- a/crates/rf-app/locales/lt-LT.json
 +++ b/crates/rf-app/locales/lt-LT.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Dešinysis spustelėjimas garso mygtuko atveria meniu",
-  "162cfb07": "Dešinysis spustelėjimas doko garso mygtuko atveria meniu, kaip tinklo mygtuko: garso parametrai, garso mikseris, šios piktogramos slėpimas, doko parametrai. Išjungus dešinysis spustelėjimas iš karto atveria išvesties įrenginius, kaip dabar. Kairysis spustelėjimas abiem atvejais tas pats.",
-  "ca0d2fd0": "HyperSearch spartusis klavišas",
-- "4178ef6a": "Spartusis klavišas USB diskui saugiai išimti"
-+ "4178ef6a": "Spartusis klavišas USB diskui saugiai išimti",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Atsijungti dabar?",
+  "ee713f98": "Atsijungus ir vėl prisijungus rustyfiles tampa Windows apvalkalu. Pirmiausia išsaugokite atidarytą darbą.",
+  "bbecf93b": "Iš karto pervardyti naują elementą",
+- "11bab896": "Sukūrus naują failą ar aplanką, jo pavadinimas iš karto atidaromas redaguoti su pažymėtu pavadinimu. Išjungta: naujas elementas tiesiog pažymimas."
++ "11bab896": "Sukūrus naują failą ar aplanką, jo pavadinimas iš karto atidaromas redaguoti su pažymėtu pavadinimu. Išjungta: naujas elementas tiesiog pažymimas.",
 + "5d3f4ec4": "Slėpti doką rašant",
 + "0985e251": "Pradėjus rašyti klaviatūra, Dock pasislenka į šoną. Jis grįžta, kai žymeklis pasiekia ekrano kraštą arba atsidaro Dock skydelis."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/lv-LV.json b/crates/rf-app/locales/lv-LV.json
-index 5917763b..99122d47 100644
+index 30c84e5f..6cc19646 100644
 --- a/crates/rf-app/locales/lv-LV.json
 +++ b/crates/rf-app/locales/lv-LV.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Labais klikšķis uz skaņas pogas atver izvēlni",
-  "162cfb07": "Labais klikšķis uz Doka skaņas pogas atver izvēlni, līdzīgi kā tīkla pogai: skaņas iestatījumi, skaļuma miksers, šīs ikonas slēpšana, Doka iestatījumi. Ja izslēgts, labais klikšķis uzreiz atver izvades ierīces, kā tas notiek šobrīd. Kreisais klikšķis ir vienāds abos gadījumos.",
-  "ca0d2fd0": "HyperSearch saīsne",
-- "4178ef6a": "Saīsne USB diska drošai izņemšanai"
-+ "4178ef6a": "Saīsne USB diska drošai izņemšanai",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Izrakstīties tagad?",
+  "ee713f98": "rustyfiles kļūs par Windows čaulu, kad izrakstīsieties un pierakstīsieties vēlreiz. Vispirms saglabājiet atvērto darbu.",
+  "bbecf93b": "Uzreiz pārdēvēt jaunu vienumu",
+- "11bab896": "Pēc jauna faila vai mapes izveides tās nosaukums uzreiz tiek atvērts rediģēšanai ar atlasītu nosaukumu. Izslēgts: jaunais vienums tiek tikai atlasīts."
++ "11bab896": "Pēc jauna faila vai mapes izveides tās nosaukums uzreiz tiek atvērts rediģēšanai ar atlasītu nosaukumu. Izslēgts: jaunais vienums tiek tikai atlasīts.",
 + "5d3f4ec4": "Slēpt Dock rakstot",
 + "0985e251": "Kad sākat rakstīt ar tastatūru, Dock noslīd malā. Tas atgriežas, kad rādītājs sasniedz ekrāna malu vai tiek atvērts Dock panelis."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ms-MY.json b/crates/rf-app/locales/ms-MY.json
-index 71ebd853..415b19da 100644
+index bb04ab18..c8e7ba5e 100644
 --- a/crates/rf-app/locales/ms-MY.json
 +++ b/crates/rf-app/locales/ms-MY.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Klik kanan pada butang bunyi membuka menu",
-  "162cfb07": "Klik kanan pada butang bunyi Dock membuka menu seperti butang rangkaian: tetapan bunyi, pengadun kelantangan, sembunyikan ikon ini, tetapan Dock. Apabila dimatikan, klik kanan membuka peranti output serta-merta, seperti sekarang. Klik kiri sama dalam kedua-dua keadaan.",
-  "ca0d2fd0": "Pintasan HyperSearch",
-- "4178ef6a": "Pintasan untuk menghentikan pemacu USB"
-+ "4178ef6a": "Pintasan untuk menghentikan pemacu USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Log keluar sekarang?",
+  "ee713f98": "rustyfiles menjadi shell Windows apabila anda log keluar dan log masuk semula. Simpan kerja yang sedang dibuka dahulu.",
+  "bbecf93b": "Namakan item baharu serta-merta",
+- "11bab896": "Selepas mencipta fail atau folder baharu, buka namanya untuk disunting serta-merta dengan nama dipilih. Mati: item baharu hanya dipilih."
++ "11bab896": "Selepas mencipta fail atau folder baharu, buka namanya untuk disunting serta-merta dengan nama dipilih. Mati: item baharu hanya dipilih.",
 + "5d3f4ec4": "Sembunyikan Dock semasa menaip",
 + "0985e251": "Apabila anda mula menaip pada papan kekunci, Dock menggelongsor keluar. Ia kembali apabila penunjuk sampai ke tepi skrin atau panel Dock dibuka."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/nb-NO.json b/crates/rf-app/locales/nb-NO.json
-index 3d68795a..a09dbdd3 100644
+index 480cd3e9..9c598b30 100644
 --- a/crates/rf-app/locales/nb-NO.json
 +++ b/crates/rf-app/locales/nb-NO.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Høyreklikk på lydknappen åpner en meny",
-  "162cfb07": "Et høyreklikk på lydknappen i docken åpner en meny som den for nettverk: lydinnstillinger, volumblander, skjul dette ikonet og Dock-innstillinger. Når dette er av, åpnes utgangsenhetene med en gang ved høyreklikk, slik det gjøres i dag. Venstreklikk er likt i begge tilfeller.",
-  "ca0d2fd0": "Snarvei for HyperSearch",
-- "4178ef6a": "Snarvei for å stoppe USB-stasjonen"
-+ "4178ef6a": "Snarvei for å stoppe USB-stasjonen",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Logge av nå?",
+  "ee713f98": "rustyfiles blir Windows-skallet når du logger av og logger på igjen. Lagre åpent arbeid først.",
+  "bbecf93b": "Gi et nytt element navn med en gang",
+- "11bab896": "Etter at en ny fil eller mappe er opprettet, åpnes navnet for redigering med en gang, med navnet valgt. Av: det nye elementet blir bare valgt."
++ "11bab896": "Etter at en ny fil eller mappe er opprettet, åpnes navnet for redigering med en gang, med navnet valgt. Av: det nye elementet blir bare valgt.",
 + "5d3f4ec4": "Skjul docken mens du skriver",
 + "0985e251": "Når du begynner å skrive på tastaturet, glir docken vekk. Den kommer tilbake når pekeren når skjermkanten, eller et Dock-panel åpnes."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/nl-NL.json b/crates/rf-app/locales/nl-NL.json
-index 615413d5..2d132aea 100644
+index 5e23943e..ce161af4 100644
 --- a/crates/rf-app/locales/nl-NL.json
 +++ b/crates/rf-app/locales/nl-NL.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Rechtsklikken op de geluidsknop opent een menu",
-  "162cfb07": "Met een rechtsklik op de geluidsknop van het Dock opent zich een menu zoals bij de netwerkknop: geluidsinstellingen, volumemixer, dit pictogram verbergen, Dock-instellingen. Uit: een rechtsklik opent meteen de uitvoerapparaten, zoals nu. De linkerklik is in beide gevallen hetzelfde.",
-  "ca0d2fd0": "Sneltoets HyperSearch",
-- "4178ef6a": "Sneltoets om het USB-station uit te werpen"
-+ "4178ef6a": "Sneltoets om het USB-station uit te werpen",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Nu afmelden?",
+  "ee713f98": "rustyfiles wordt de Windows-shell wanneer u zich afmeldt en daarna weer aanmeldt. Sla eerst uw openstaande werk op.",
+  "bbecf93b": "Een nieuw item meteen hernoemen",
+- "11bab896": "Na het maken van een nieuw bestand of nieuwe map wordt de naam meteen bewerkbaar met de naam geselecteerd. Uit: het nieuwe item wordt alleen geselecteerd."
++ "11bab896": "Na het maken van een nieuw bestand of nieuwe map wordt de naam meteen bewerkbaar met de naam geselecteerd. Uit: het nieuwe item wordt alleen geselecteerd.",
 + "5d3f4ec4": "Dock verbergen tijdens typen",
 + "0985e251": "Wanneer u op het toetsenbord begint te typen, schuift het Dock weg. Het komt terug wanneer de aanwijzer de schermrand bereikt of er een dockpaneel opengaat."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/pl-PL.json b/crates/rf-app/locales/pl-PL.json
-index 186bc048..9cc99316 100644
+index 4f8f0072..65ca4559 100644
 --- a/crates/rf-app/locales/pl-PL.json
 +++ b/crates/rf-app/locales/pl-PL.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Kliknięcie prawym przyciskiem przycisku dźwięku otwiera menu",
-  "162cfb07": "Kliknięcie prawym przyciskiem przycisku dźwięku w Docku otwiera menu jak przycisk sieci: ustawienia dźwięku, mikser głośności, ukryj tę ikonę, ustawienia Docka. Gdy opcja jest wyłączona, prawy przycisk od razu otwiera urządzenia wyjściowe, jak dotąd. Lewe kliknięcie jest takie samo w obu przypadkach.",
-  "ca0d2fd0": "Skrót HyperSearch",
-- "4178ef6a": "Skrót do bezpiecznego usunięcia dysku USB"
-+ "4178ef6a": "Skrót do bezpiecznego usunięcia dysku USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Wylogować teraz?",
+  "ee713f98": "rustyfiles stanie się powłoką Windows po wylogowaniu i ponownym zalogowaniu. Najpierw zapisz otwarte prace.",
+  "bbecf93b": "Od razu zmieniaj nazwę nowej pozycji",
+- "11bab896": "Po utworzeniu nowego pliku lub folderu jego nazwa od razu otwiera się do edycji z zaznaczonym tekstem. Wyłączone: nowa pozycja jest tylko zaznaczana."
++ "11bab896": "Po utworzeniu nowego pliku lub folderu jego nazwa od razu otwiera się do edycji z zaznaczonym tekstem. Wyłączone: nowa pozycja jest tylko zaznaczana.",
 + "5d3f4ec4": "Ukrywaj Dock podczas pisania",
 + "0985e251": "Gdy zaczniesz pisać na klawiaturze, Dock odsuwa się. Wraca, gdy wskaźnik dotrze do krawędzi ekranu lub otworzy się panel Docku."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/pt-BR.json b/crates/rf-app/locales/pt-BR.json
-index 9bb23c6e..62e059d2 100644
+index 329ba1ac..bc132908 100644
 --- a/crates/rf-app/locales/pt-BR.json
 +++ b/crates/rf-app/locales/pt-BR.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Clicar com o botão direito no botão de som abre um menu",
-  "162cfb07": "Um clique com o botão direito no botão de som do Dock abre um menu como o do botão de rede: configurações de som, mixer de volume, ocultar este ícone, configurações do Dock. Desativado, um clique com o botão direito abre logo os dispositivos de saída, como hoje. O clique com o botão esquerdo é o mesmo nos dois casos.",
-  "ca0d2fd0": "Atalho do HyperSearch",
-- "4178ef6a": "Atalho para ejetar a unidade USB"
-+ "4178ef6a": "Atalho para ejetar a unidade USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Encerrar a sessão agora?",
+  "ee713f98": "O rustyfiles se torna o shell do Windows quando você encerra a sessão e entra novamente. Salve antes o seu trabalho aberto.",
+  "bbecf93b": "Renomear um item novo imediatamente",
+- "11bab896": "Depois de criar um novo arquivo ou pasta, abrir o nome para edição na hora, com o nome selecionado. Desativado: o item novo só fica selecionado."
++ "11bab896": "Depois de criar um novo arquivo ou pasta, abrir o nome para edição na hora, com o nome selecionado. Desativado: o item novo só fica selecionado.",
 + "5d3f4ec4": "Ocultar o Dock ao digitar",
 + "0985e251": "Quando você começa a digitar no teclado, o Dock desliza para fora. Ele volta quando o ponteiro chega à borda da tela ou um painel do Dock se abre."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/pt-PT.json b/crates/rf-app/locales/pt-PT.json
-index ccb7e7ab..c2d84b35 100644
+index 698bad19..eaea46d1 100644
 --- a/crates/rf-app/locales/pt-PT.json
 +++ b/crates/rf-app/locales/pt-PT.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Clicar com o botão direito no botão de som abre um menu",
-  "162cfb07": "Um clique com o botão direito no botão de som do Dock abre um menu como o do botão de rede: definições de som, misturador de volume, ocultar este ícone, definições do Dock. Desativado, um clique com o botão direito abre de imediato os dispositivos de saída, como acontece hoje. O clique com o botão esquerdo é igual nos dois casos.",
-  "ca0d2fd0": "Atalho do HyperSearch",
-- "4178ef6a": "Atalho para parar a unidade USB"
-+ "4178ef6a": "Atalho para parar a unidade USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Terminar a sessão agora?",
+  "ee713f98": "O rustyfiles passa a ser o shell do Windows quando terminar a sessão e a iniciar de novo. Guarde primeiro o trabalho que tem aberto.",
+  "bbecf93b": "Mudar o nome de um item novo logo",
+- "11bab896": "Depois de criar um novo ficheiro ou pasta, o nome fica logo em edição, com o nome selecionado. Desativado: o novo item fica apenas selecionado."
++ "11bab896": "Depois de criar um novo ficheiro ou pasta, o nome fica logo em edição, com o nome selecionado. Desativado: o novo item fica apenas selecionado.",
 + "5d3f4ec4": "Ocultar o Dock ao escrever",
 + "0985e251": "Quando começa a escrever no teclado, o Dock desliza para fora. Volta quando o ponteiro chega à margem do ecrã ou se abre um painel do Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ro-RO.json b/crates/rf-app/locales/ro-RO.json
-index e19507ba..c6dcaf8e 100644
+index 04913447..65a8a0b7 100644
 --- a/crates/rf-app/locales/ro-RO.json
 +++ b/crates/rf-app/locales/ro-RO.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Clic dreapta pe butonul de sunet deschide un meniu",
-  "162cfb07": "Un clic dreapta pe butonul de sunet din Dock deschide un meniu ca cel al butonului de rețea: setările de sunet, mixerul de volum, ascunderea acestei pictograme, setările Dock-ului. Dezactivat, un clic dreapta deschide imediat dispozitivele de ieșire, ca până acum. Clicul stânga este același în ambele cazuri.",
-  "ca0d2fd0": "Scurtătura HyperSearch",
-- "4178ef6a": "Scurtătură pentru oprirea unității USB"
-+ "4178ef6a": "Scurtătură pentru oprirea unității USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Vă deconectați acum?",
+  "ee713f98": "rustyfiles devine shell-ul Windows când vă deconectați și vă conectați din nou. Salvați mai întâi lucrările deschise.",
+  "bbecf93b": "Redenumește imediat un element nou",
+- "11bab896": "După crearea unui fișier sau dosar nou, numele său se deschide imediat pentru editare, cu numele selectat. Dezactivat: elementul nou este doar selectat."
++ "11bab896": "După crearea unui fișier sau dosar nou, numele său se deschide imediat pentru editare, cu numele selectat. Dezactivat: elementul nou este doar selectat.",
 + "5d3f4ec4": "Ascunde docul în timp ce tastezi",
 + "0985e251": "Când începi să tastezi la tastatură, docul alunecă într-o parte. Revine când indicatorul ajunge la marginea ecranului sau se deschide un panou al docului."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ru-RU.json b/crates/rf-app/locales/ru-RU.json
-index 82d6ba06..297d6486 100644
+index 6bafe3e3..579d56d9 100644
 --- a/crates/rf-app/locales/ru-RU.json
 +++ b/crates/rf-app/locales/ru-RU.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Правый щелчок по кнопке звука открывает меню",
-  "162cfb07": "Правый щелчок по кнопке звука в Dock открывает меню, как у кнопки сети: параметры звука, микшер громкости, скрыть этот значок, параметры Dock. Когда выключено, правый щелчок сразу открывает устройства вывода, как и сейчас. Левый щелчок работает одинаково в обоих случаях.",
-  "ca0d2fd0": "Сочетание клавиш HyperSearch",
-- "4178ef6a": "Сочетание клавиш для извлечения USB-диска"
-+ "4178ef6a": "Сочетание клавиш для извлечения USB-диска",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Выйти из системы сейчас?",
+  "ee713f98": "rustyfiles станет оболочкой Windows после выхода из системы и повторного входа. Сначала сохраните открытую работу.",
+  "bbecf93b": "Сразу переименовывать новый элемент",
+- "11bab896": "После создания нового файла или папки сразу открыть её имя для редактирования с выделенным именем. Выкл.: новый элемент только выделяется."
++ "11bab896": "После создания нового файла или папки сразу открыть её имя для редактирования с выделенным именем. Выкл.: новый элемент только выделяется.",
 + "5d3f4ec4": "Скрывать Dock при наборе текста",
 + "0985e251": "Когда вы начинаете печатать на клавиатуре, Dock уезжает в сторону. Он возвращается, когда указатель достигает края экрана или открывается панель Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/sk-SK.json b/crates/rf-app/locales/sk-SK.json
-index 616599f5..468486dd 100644
+index 279987c7..111252a3 100644
 --- a/crates/rf-app/locales/sk-SK.json
 +++ b/crates/rf-app/locales/sk-SK.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Pravé kliknutie na tlačidlo zvuku otvorí ponuku",
-  "162cfb07": "Pravé kliknutie na tlačidlo zvuku v Docku otvorí ponuku ako pri tlačidle siete: nastavenia zvuku, mixér hlasitosti, skrytie tejto ikony, nastavenia Docku. Keď je vypnuté, pravé kliknutie hneď otvorí výstupné zariadenia, ako doteraz. Ľavé kliknutie je v oboch prípadoch rovnaké.",
-  "ca0d2fd0": "Skratka HyperSearch",
-- "4178ef6a": "Skratka na bezpečné odpojenie USB jednotky"
-+ "4178ef6a": "Skratka na bezpečné odpojenie USB jednotky",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Odhlásiť sa teraz?",
+  "ee713f98": "rustyfiles sa stane shellom systému Windows po odhlásení a novom prihlásení. Najskôr uložte rozpracovanú prácu.",
+  "bbecf93b": "Hneď premenovať novú položku",
+- "11bab896": "Po vytvorení nového súboru alebo priečinka hneď otvoriť jeho názov na úpravu s vybratým názvom. Vypnuté: nová položka sa iba vyberie."
++ "11bab896": "Po vytvorení nového súboru alebo priečinka hneď otvoriť jeho názov na úpravu s vybratým názvom. Vypnuté: nová položka sa iba vyberie.",
 + "5d3f4ec4": "Skryť dok počas písania",
 + "0985e251": "Keď začnete písať na klávesnici, dok sa odsunie nabok. Vráti sa, keď ukazovateľ dosiahne okraj obrazovky alebo sa otvorí panel doku."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/sq-AL.json b/crates/rf-app/locales/sq-AL.json
-index efb98a7d..81af7021 100644
+index 4152189f..84aea9ed 100644
 --- a/crates/rf-app/locales/sq-AL.json
 +++ b/crates/rf-app/locales/sq-AL.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Klikimi i djathtë te butoni i zërit hap një meny",
-  "162cfb07": "Një klikim i djathtë te butoni i zërit të Dock-ut hap një meny si ajo e butonit të rrjetit: cilësimet e zërit, përzierësi i volumit, fshih këtë ikonë, cilësimet e Dock-ut. Kur është joaktiv, klikimi i djathtë hap menjëherë pajisjet e daljes, siç bën sot. Klikimi i majtë është i njëjtë në të dyja rastet.",
-  "ca0d2fd0": "Shkurtorja e HyperSearch",
-- "4178ef6a": "Shkurtorja për të ndaluar diskun USB"
-+ "4178ef6a": "Shkurtorja për të ndaluar diskun USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Të dilet nga llogaria tani?",
+  "ee713f98": "rustyfiles bëhet guaska e Windows kur dilni dhe hyni përsëri. Ruani fillimisht punën e hapur.",
+  "bbecf93b": "Riemërto menjëherë një element të ri",
+- "11bab896": "Pasi krijohet një skedar ose dosje e re, emri i saj hapet menjëherë për redaktim, me emrin e zgjedhur. Çaktivizuar: elementi i ri thjesht zgjidhet."
++ "11bab896": "Pasi krijohet një skedar ose dosje e re, emri i saj hapet menjëherë për redaktim, me emrin e zgjedhur. Çaktivizuar: elementi i ri thjesht zgjidhet.",
 + "5d3f4ec4": "Fshih Dock-un gjatë shtypjes",
 + "0985e251": "Kur filloni të shtypni në tastierë, Dock-u rrëshqet mënjanë. Ai kthehet kur treguesi arrin te skaji i ekranit ose hapet një panel i Dock-ut."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/sr-Cyrl.json b/crates/rf-app/locales/sr-Cyrl.json
-index 88bb6344..b1810c08 100644
+index 2b0f62d1..a767d635 100644
 --- a/crates/rf-app/locales/sr-Cyrl.json
 +++ b/crates/rf-app/locales/sr-Cyrl.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Десни клик на дугме звука отвара мени",
-  "162cfb07": "Десни клик на дугме звука на Dock-у отвара мени као дугме мреже: подешавања звука, миксер јачине звука, сакриј ову иконицу, подешавања Dock-а. Када је искључено, десни клик одмах отвара излазне уређаје, као и данас. Леви клик је исти у оба случаја.",
-  "ca0d2fd0": "Пречица за HyperSearch",
-- "4178ef6a": "Пречица за безбедно уклањање USB диска"
-+ "4178ef6a": "Пречица за безбедно уклањање USB диска",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Одјавити се сада?",
+  "ee713f98": "rustyfiles постаје Windows-ова шкољка када се одјавите и поново пријавите. Прво сачувајте отворени рад.",
+  "bbecf93b": "Одмах преименуј нову ставку",
+- "11bab896": "Након стварања нове датотеке или фасцикле, њен назив се одмах отвара за уређивање, с изабраним називом. Искључено: нова ставка се само изабере."
++ "11bab896": "Након стварања нове датотеке или фасцикле, њен назив се одмах отвара за уређивање, с изабраним називом. Искључено: нова ставка се само изабере.",
 + "5d3f4ec4": "Сакриј Dock током куцања",
 + "0985e251": "Када почнете да куцате на тастатури, Dock се склања. Враћа се када показивач стигне до ивице екрана или се отвори панел Dock-а."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/sv-SE.json b/crates/rf-app/locales/sv-SE.json
-index 25f8007c..b5b3fad2 100644
+index a7eb0c1a..99f6839b 100644
 --- a/crates/rf-app/locales/sv-SE.json
 +++ b/crates/rf-app/locales/sv-SE.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Högerklick på ljudknappen öppnar en meny",
-  "162cfb07": "Ett högerklick på dockans ljudknapp öppnar en meny likt nätverksknappens: ljudinställningar, volymmixern, dölj den här ikonen, dockinställningar. När det är av öppnar ett högerklick direkt utgångsenheterna, som idag. Vänsterklicket är detsamma i båda fallen.",
-  "ca0d2fd0": "Genväg till HyperSearch",
-- "4178ef6a": "Genväg för att mata ut USB-enheten"
-+ "4178ef6a": "Genväg för att mata ut USB-enheten",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Logga ut nu?",
+  "ee713f98": "rustyfiles blir Windows-skal när du loggar ut och in igen. Spara ditt öppna arbete först.",
+  "bbecf93b": "Byt namn på ett nytt objekt direkt",
+- "11bab896": "Efter att en ny fil eller mapp har skapats öppnas dess namn direkt för redigering med namnet markerat. Av: det nya objektet markeras bara."
++ "11bab896": "Efter att en ny fil eller mapp har skapats öppnas dess namn direkt för redigering med namnet markerat. Av: det nya objektet markeras bara.",
 + "5d3f4ec4": "Dölj Dock medan du skriver",
 + "0985e251": "När du börjar skriva på tangentbordet glider Dock undan. Den kommer tillbaka när pekaren når skärmkanten eller en Dock-panel öppnas."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/ta.json b/crates/rf-app/locales/ta.json
-index 1e800d55..210bfbb3 100644
+index 445bc38b..127e7e10 100644
 --- a/crates/rf-app/locales/ta.json
 +++ b/crates/rf-app/locales/ta.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "ஒலி பொத்தானில் வலது-சொடுக்கு பட்டியலைத் திறக்கும்",
-  "162cfb07": "Dock-இன் ஒலி பொத்தானில் வலது-சொடுக்கு, பிணைய பொத்தானைப் போல ஒரு பட்டியலைத் திறக்கும்: ஒலி அமைப்புகள், ஒலி கலவைப்பான், இந்த ஐகானை மறை, Dock அமைப்புகள். முடக்கப்பட்டிருந்தால், வலது-சொடுக்கு இன்று போலவே உடனே வெளியீட்டுச் சாதனங்களைத் திறக்கும். இடது-சொடுக்கு இரண்டிலும் ஒன்றே.",
-  "ca0d2fd0": "HyperSearch குறுக்குவழி",
-- "4178ef6a": "USB இயக்ககத்தை நிறுத்தும் குறுக்குவழி"
-+ "4178ef6a": "USB இயக்ககத்தை நிறுத்தும் குறுக்குவழி",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "இப்போது வெளியேறவா?",
+  "ee713f98": "வெளியேறி மீண்டும் உள்நுழையும்போது rustyfiles Windows shell ஆகிவிடும். முதலில் திறந்திருக்கும் பணியைச் சேமிக்கவும்.",
+  "bbecf93b": "புதிய உருப்படியின் பெயரை உடனே மாற்று",
+- "11bab896": "புதிய கோப்பு அல்லது கோப்புறையை உருவாக்கிய பிறகு, அதன் பெயரை தேர்ந்தெடுக்கப்பட்ட நிலையில் உடனே திருத்தத் திற. முடக்கத்தில்: புதிய உருப்படி மட்டும் தேர்ந்தெடுக்கப்படும்."
++ "11bab896": "புதிய கோப்பு அல்லது கோப்புறையை உருவாக்கிய பிறகு, அதன் பெயரை தேர்ந்தெடுக்கப்பட்ட நிலையில் உடனே திருத்தத் திற. முடக்கத்தில்: புதிய உருப்படி மட்டும் தேர்ந்தெடுக்கப்படும்.",
 + "5d3f4ec4": "தட்டச்சு செய்யும்போது டாக்கை மறை",
 + "0985e251": "விசைப்பலகையில் தட்டச்சு செய்யத் தொடங்கும்போது Dock விலகிச் செல்கிறது. சுட்டி திரையின் விளிம்பை அடையும்போது அல்லது Dock பேனல் திறக்கும்போது அது திரும்பி வருகிறது."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/th-TH.json b/crates/rf-app/locales/th-TH.json
-index 3f56b4b5..f8fa2ad9 100644
+index dc831229..cac6cd44 100644
 --- a/crates/rf-app/locales/th-TH.json
 +++ b/crates/rf-app/locales/th-TH.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "คลิกขวาที่ปุ่มเสียงเพื่อเปิดเมนู",
-  "162cfb07": "การคลิกขวาที่ปุ่มเสียงของ Dock จะเปิดเมนูเหมือนปุ่มเครือข่าย ได้แก่ การตั้งค่าเสียง ตัวปรับระดับเสียง ซ่อนไอคอนนี้ และการตั้งค่า Dock เมื่อปิด การคลิกขวาจะเปิดรายการอุปกรณ์เอาต์พุตทันที เหมือนที่เป็นอยู่ การคลิกซ้ายเหมือนกันทั้งสองกรณี",
-  "ca0d2fd0": "แป้นลัด HyperSearch",
-- "4178ef6a": "แป้นลัดสำหรับหยุดไดรฟ์ USB"
-+ "4178ef6a": "แป้นลัดสำหรับหยุดไดรฟ์ USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "ลงชื่อออกตอนนี้เลยไหม",
+  "ee713f98": "rustyfiles จะกลายเป็นเชลล์ของ Windows เมื่อคุณลงชื่อออกและลงชื่อเข้าใช้อีกครั้ง บันทึกงานที่เปิดอยู่ก่อน",
+  "bbecf93b": "เปลี่ยนชื่อรายการใหม่ทันที",
+- "11bab896": "หลังสร้างไฟล์หรือโฟลเดอร์ใหม่ จะเปิดช่องชื่อให้แก้ไขทันทีโดยเลือกชื่อไว้ ปิด: รายการใหม่จะถูกเลือกเท่านั้น"
++ "11bab896": "หลังสร้างไฟล์หรือโฟลเดอร์ใหม่ จะเปิดช่องชื่อให้แก้ไขทันทีโดยเลือกชื่อไว้ ปิด: รายการใหม่จะถูกเลือกเท่านั้น",
 + "5d3f4ec4": "ซ่อน Dock ขณะพิมพ์",
 + "0985e251": "เมื่อคุณเริ่มพิมพ์บนแป้นพิมพ์ Dock จะเลื่อนหลบออกไป จะกลับมาเมื่อตัวชี้ไปถึงขอบหน้าจอหรือเมื่อมีแผงของ Dock เปิดขึ้น"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/uk-UA.json b/crates/rf-app/locales/uk-UA.json
-index 805946bf..c78a1655 100644
+index 7ab5c143..265805cf 100644
 --- a/crates/rf-app/locales/uk-UA.json
 +++ b/crates/rf-app/locales/uk-UA.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Клацання правою кнопкою на кнопці звуку відкриває меню",
-  "162cfb07": "Клацання правою кнопкою на кнопці звуку в Dock відкриває меню, як кнопка мережі: параметри звуку, мікшер гучності, приховати цей значок, параметри Dock. Коли вимкнено, клацання правою кнопкою одразу відкриває пристрої виведення, як це є зараз. Клацання лівою кнопкою в обох випадках однакове.",
-  "ca0d2fd0": "Комбінація клавіш HyperSearch",
-- "4178ef6a": "Комбінація клавіш для безпечного витягування USB-диска"
-+ "4178ef6a": "Комбінація клавіш для безпечного витягування USB-диска",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Вийти з системи зараз?",
+  "ee713f98": "rustyfiles стане оболонкою Windows після виходу з системи та повторного входу. Спершу збережіть відкриту роботу.",
+  "bbecf93b": "Одразу перейменовувати новий елемент",
+- "11bab896": "Після створення нового файлу або папки її назва одразу відкривається для редагування з вибраним текстом. Вимкнено: новий елемент лише вибирається."
++ "11bab896": "Після створення нового файлу або папки її назва одразу відкривається для редагування з вибраним текстом. Вимкнено: новий елемент лише вибирається.",
 + "5d3f4ec4": "Приховувати Dock під час набору тексту",
 + "0985e251": "Коли ви починаєте друкувати на клавіатурі, Dock з'їжджає вбік. Він повертається, коли вказівник досягає краю екрана або відкривається панель Dock."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/vi.json b/crates/rf-app/locales/vi.json
-index 0e2cf258..3fa1e3c0 100644
+index 7909cb58..5065a6b0 100644
 --- a/crates/rf-app/locales/vi.json
 +++ b/crates/rf-app/locales/vi.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "Nhấp chuột phải vào nút âm thanh mở menu",
-  "162cfb07": "Nhấp chuột phải vào nút âm thanh trên Dock sẽ mở menu giống như nút mạng: cài đặt âm thanh, bộ trộn âm lượng, ẩn biểu tượng này, cài đặt Dock. Khi tắt, nhấp chuột phải sẽ mở ngay danh sách thiết bị đầu ra như hiện nay. Nhấp chuột trái luôn giống nhau.",
-  "ca0d2fd0": "Phím tắt HyperSearch",
-- "4178ef6a": "Phím tắt dừng ổ USB"
-+ "4178ef6a": "Phím tắt dừng ổ USB",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "Đăng xuất ngay bây giờ?",
+  "ee713f98": "rustyfiles sẽ trở thành shell của Windows khi bạn đăng xuất rồi đăng nhập lại. Hãy lưu công việc đang mở trước.",
+  "bbecf93b": "Đổi tên mục mới ngay",
+- "11bab896": "Sau khi tạo tệp hoặc thư mục mới, tên của nó được mở để sửa ngay với tên đã được chọn sẵn. Tắt: mục mới chỉ được chọn."
++ "11bab896": "Sau khi tạo tệp hoặc thư mục mới, tên của nó được mở để sửa ngay với tên đã được chọn sẵn. Tắt: mục mới chỉ được chọn.",
 + "5d3f4ec4": "Ẩn Dock khi gõ phím",
 + "0985e251": "Khi bạn bắt đầu gõ trên bàn phím, Dock trượt ra ngoài. Nó quay trở lại khi con trỏ chạm mép màn hình hoặc một bảng của Dock mở ra."
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/zh-Hans.json b/crates/rf-app/locales/zh-Hans.json
-index bf3872c1..e1dcc006 100644
+index 79ef903b..a01a23b9 100644
 --- a/crates/rf-app/locales/zh-Hans.json
 +++ b/crates/rf-app/locales/zh-Hans.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "右键单击声音按钮打开菜单",
-  "162cfb07": "在 Dock 的声音按钮上右键单击，将打开与网络按钮类似的菜单：声音设置、音量合成器、隐藏此图标、Dock 设置。关闭时，右键单击将直接打开输出设备，与当前相同。左键单击无论何种设置都相同。",
-  "ca0d2fd0": "HyperSearch 快捷键",
-- "4178ef6a": "停止 USB 驱动器的快捷键"
-+ "4178ef6a": "停止 USB 驱动器的快捷键",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "现在注销吗？",
+  "ee713f98": "注销后重新登录，rustyfiles 将成为 Windows 外壳程序。请先保存您正在进行的工作。",
+  "bbecf93b": "立即重命名新项目",
+- "11bab896": "创建新文件或文件夹后，立即进入名称编辑状态，并选中名称。关闭时，新项目仅被选中。"
++ "11bab896": "创建新文件或文件夹后，立即进入名称编辑状态，并选中名称。关闭时，新项目仅被选中。",
 + "5d3f4ec4": "输入时隐藏 Dock",
 + "0985e251": "开始在键盘上打字时，Dock 会滑到一边。当指针到达屏幕边缘或 Dock 面板打开时，它会回来。"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/locales/zh-Hant.json b/crates/rf-app/locales/zh-Hant.json
-index 3e193bf7..6531b3b7 100644
+index 0c88aac6..288ec1b9 100644
 --- a/crates/rf-app/locales/zh-Hant.json
 +++ b/crates/rf-app/locales/zh-Hant.json
-@@ -3541,5 +3541,7 @@
-  "9274a8e9": "右鍵點按音量按鈕會開啟功能表",
-  "162cfb07": "在 Dock 的音量按鈕上按右鍵會開啟一個功能表，與網路按鈕的功能表相似：音效設定、音量混頻器、隱藏此圖示、Dock 設定。關閉時，右鍵會像現在一樣直接開啟輸出裝置。左鍵的行為不變。",
-  "ca0d2fd0": "HyperSearch 快速鍵",
-- "4178ef6a": "停止 USB 磁碟機的快速鍵"
-+ "4178ef6a": "停止 USB 磁碟機的快速鍵",
+@@ -3568,5 +3568,7 @@
+  "6fe48a88": "要立即登出嗎？",
+  "ee713f98": "重新登入後，rustyfiles 將成為 Windows 殼層。請先儲存您開啟中的工作。",
+  "bbecf93b": "立即重新命名新項目",
+- "11bab896": "建立新檔案或資料夾後，立即開啟其名稱供編輯，並選取名稱。關閉時，新項目只會被選取。"
++ "11bab896": "建立新檔案或資料夾後，立即開啟其名稱供編輯，並選取名稱。關閉時，新項目只會被選取。",
 + "5d3f4ec4": "輸入時隱藏 Dock",
 + "0985e251": "開始在鍵盤上打字時，Dock 會滑到一邊。當指標到達螢幕邊緣或 Dock 面板開啟時，它會回來。"
  }
 \ No newline at end of file
 diff --git a/crates/rf-app/src/dock/host.rs b/crates/rf-app/src/dock/host.rs
-index fc608a3c..709c1640 100644
+index eb524dc4..aafb349c 100644
 --- a/crates/rf-app/src/dock/host.rs
 +++ b/crates/rf-app/src/dock/host.rs
-@@ -122,6 +122,9 @@ pub struct Prefs {
+@@ -123,6 +123,9 @@ pub struct Prefs {
      pub start_main_only: bool,
      /// The dock hides at the bottom edge until the pointer reaches it.
      pub autohide: bool,
@@ -693,7 +693,7 @@ index fc608a3c..709c1640 100644
      /// The islands on a solid fill, without glass.
      pub opaque: bool,
      /// The One bar's task buttons with window titles (`thin::titles_wanted`): the middle islands lay their items out again.
-@@ -173,6 +176,7 @@ impl Prefs {
+@@ -175,6 +178,7 @@ impl Prefs {
              search: s.dock_search,
              start_main_only: s.dock_start_main_only,
              autohide: s.dock_autohide,
@@ -701,7 +701,7 @@ index fc608a3c..709c1640 100644
              opaque: s.dock_opaque || s.dock_performance,
              window_titles: super::thin::titles_wanted(s),
              opacity: s.dock_opacity.map(|v| v.min(100)),
-@@ -220,6 +224,8 @@ pub struct Changes {
+@@ -223,6 +227,8 @@ pub struct Changes {
      /// The left island's search.
      pub search: bool,
      pub autohide: bool,
@@ -710,7 +710,7 @@ index fc608a3c..709c1640 100644
      pub opaque: bool,
      pub magnify: bool,
      pub opacity: bool,
-@@ -238,6 +244,7 @@ pub fn changes(old: &Prefs, new: &Prefs) -> Changes {
+@@ -245,6 +251,7 @@ pub fn changes(old: &Prefs, new: &Prefs) -> Changes {
          status: old.status != new.status || old.position != new.position,
          search: old.search != new.search || old.start_main_only != new.start_main_only || old.position != new.position,
          autohide: old.autohide != new.autohide,
@@ -718,8 +718,8 @@ index fc608a3c..709c1640 100644
          opaque: old.effective_plain() != new.effective_plain(),
          magnify: old.magnify != new.magnify,
          opacity: old.opacity != new.opacity,
-@@ -382,6 +389,12 @@ struct Dock {
-     slide_p: f32,
+@@ -391,6 +398,12 @@ struct Dock {
+     slide_each: Vec<(isize, f32)>,
      /// Auto-hide: since when the pointer has been at the screen's edge without leaving it (`Settings::dock_reveal_delay`).
      edge_since: Option<Instant>,
 +    /// Typing hid the dock (`Settings::dock_hide_on_typing`): it stays away until the pointer reaches the screen's edge or a panel
@@ -731,7 +731,7 @@ index fc608a3c..709c1640 100644
  }
  
  impl Dock {
-@@ -1448,10 +1461,62 @@ pub(super) fn bring_up(mon: MonId, cx: &mut App) {
+@@ -1467,10 +1480,62 @@ pub(super) fn bring_up(mon: MonId, cx: &mut App) {
          return;
      }
      dock.tucked = false;
@@ -794,8 +794,8 @@ index fc608a3c..709c1640 100644
  /// Puts the (re)read system facts where the views and the glass can see them. `scale` is the home monitor's.
  fn publish_env(scale: f32, cx: &mut App) {
      let size = cx.try_global::<Host>().map_or(1.0, |h| h.area().map_or_else(|| h.prefs.size.factor(), |(m, _)| fitted_factor(h.prefs.size, &m, h.prefs.position)));
-@@ -1737,6 +1802,8 @@ fn open_dock(d: &monitors::Display, cx: &mut App) {
-         slide_p: 0.0,
+@@ -1793,6 +1858,8 @@ fn open_dock(d: &monitors::Display, cx: &mut App) {
+         slide_each: Vec::new(),
          inside_at: None,
          edge_since: None,
 +        typing_hidden: false,
@@ -803,7 +803,7 @@ index fc608a3c..709c1640 100644
          region: None,
          side_drop: 0,
          told_bands: Vec::new(),
-@@ -1929,12 +1996,37 @@ const AUTOHIDE_AFTER: Duration = Duration::from_millis(900);
+@@ -1985,12 +2052,37 @@ const AUTOHIDE_AFTER: Duration = Duration::from_millis(900);
  /// Auto-hide: how often the pointer is looked at (only while the setting is on).
  const AUTOHIDE_EVERY: Duration = Duration::from_millis(80);
  
@@ -844,7 +844,7 @@ index fc608a3c..709c1640 100644
          return;
      }
      if !want {
-@@ -1945,6 +2037,8 @@ fn sync_autohide(cx: &mut App) {
+@@ -2001,6 +2093,8 @@ fn sync_autohide(cx: &mut App) {
                  d.tucked = false;
                  d.inside_at = None;
                  d.edge_since = None;
@@ -853,7 +853,7 @@ index fc608a3c..709c1640 100644
              }
          }
          for id in tucked {
-@@ -1971,19 +2065,24 @@ fn sync_autohide(cx: &mut App) {
+@@ -2027,19 +2121,24 @@ fn sync_autohide(cx: &mut App) {
      }
  }
  
@@ -884,8 +884,8 @@ index fc608a3c..709c1640 100644
 +    (autohide && now.duration_since(away_since) >= after).then_some(true)
  }
  
- /// How long auto-hide's slide takes (`Settings::dock_autohide_slide`), and how often its windows move when the display's refresh
-@@ -2167,7 +2266,8 @@ fn cursor_px() -> Option<(i32, i32)> {
+ /// Auto-hide's slide (`Settings::dock_autohide_slide`): how long going away takes, how long the spring that brings the dock up runs
+@@ -2269,7 +2368,8 @@ fn cursor_px() -> Option<(i32, i32)> {
  /// One look at the pointer for auto-hide (see [`autohide_decision`]). False when the watch is to stop.
  fn autohide_step(cx: &mut App) -> bool {
      let Some(host) = cx.try_global::<Host>() else { return false };
@@ -895,19 +895,18 @@ index fc608a3c..709c1640 100644
          return false;
      }
      let Some((x, y)) = cursor_px() else { return true };
-@@ -2207,10 +2307,10 @@ fn autohide_step(cx: &mut App) -> bool {
+@@ -2307,9 +2407,9 @@ fn autohide_step(cx: &mut App) -> bool {
      let now = Instant::now();
      let mut changed = Vec::new();
      let Some(h) = host_mut(cx) else { return false };
 +    let edge = h.prefs.position;
-     for (id, r, band, _covered) in looks {
-         let covered = any_covered;
+     for (id, r, band, covered) in looks {
          let Some(d) = h.docks.iter_mut().find(|d| d.id == id) else { continue };
 -        let edge = h.prefs.position;
          let r = layout::edge_axes(r, edge);
          let (x, y) = if edge == DockEdge::Right { (y, x) } else { (x, y) };
          let in_x = x >= r.left && x < r.right;
-@@ -2218,20 +2318,27 @@ fn autohide_step(cx: &mut App) -> bool {
+@@ -2317,20 +2417,27 @@ fn autohide_step(cx: &mut App) -> bool {
          // `y >= bottom - band` also matches every point of the next monitor below, so the upper
          // dock would think the pointer is at its own edge while the user works underneath it)
          let in_y = y < r.bottom;
@@ -915,7 +914,7 @@ index fc608a3c..709c1640 100644
 +        let (at_edge_now, near, kept) = (
              in_x && in_y && y >= r.bottom - 2,
              in_x && in_y && y >= r.bottom - band - 16,
-             busy && id == active,
+             (busy && id == active) || wanting,
          );
 +        // (typing hid the dock while the pointer was on its edge: the pointer has to leave that place first, or it would bring the
 +        // dock straight back up while the user is still typing)
@@ -939,7 +938,7 @@ index fc608a3c..709c1640 100644
                  d.inside_at = Some(now);
                  changed.push(id);
              }
-@@ -2556,7 +2663,7 @@ fn apply_reloaded(fresh: Option<Settings>, stamp: Option<SystemTime>, cx: &mut A
+@@ -2703,7 +2810,7 @@ fn apply_reloaded(fresh: Option<Settings>, stamp: Option<SystemTime>, cx: &mut A
      if (ch.reserve || ch.autohide) && !ch.size {
          apply_reserve(cx);
      }
@@ -948,8 +947,8 @@ index fc608a3c..709c1640 100644
          sync_autohide(cx);
      }
      if ch.opaque {
-@@ -2897,6 +3004,8 @@ pub fn run(messages: Option<UnboundedReceiver<String>>, cx: &mut App) {
-         slide_p: 0.0,
+@@ -3044,6 +3151,8 @@ pub fn run(messages: Option<UnboundedReceiver<String>>, cx: &mut App) {
+         slide_each: Vec::new(),
          inside_at: None,
          edge_since: None,
 +        typing_hidden: false,
@@ -957,16 +956,16 @@ index fc608a3c..709c1640 100644
          region: None,
          side_drop: 0,
          told_bands: Vec::new(),
-@@ -3212,7 +3321,7 @@ mod tests {
+@@ -3385,7 +3494,7 @@ mod tests {
      }
  
      fn prefs(reserve: bool, city: &str) -> Prefs {
--        Prefs { reserve, maximized_backdrop: Default::default(), backdrop_always: false, hide_maximized: false, position: rf_win::dock::layout::DockEdge::Bottom, city: city.into(), location: false, size: Default::default(), all_monitors: true, apps_where: crate::settings::DockAppsWhere::All, pins_left: false, apps_left: false, left_centre: None, side_tall: false, side_same: true, side_size: 100, status: Default::default(), search: Default::default(), start_main_only: false, autohide: false, opaque: false, window_titles: false, opacity: None, app_theme: false, theme_solid: false, popup_no_glass: false, radius: 24, magnify: crate::settings::DockMagnify::Full, text_color: None, pins_main_only: false }
-+        Prefs { reserve, maximized_backdrop: Default::default(), backdrop_always: false, hide_maximized: false, position: rf_win::dock::layout::DockEdge::Bottom, city: city.into(), location: false, size: Default::default(), all_monitors: true, apps_where: crate::settings::DockAppsWhere::All, pins_left: false, apps_left: false, left_centre: None, side_tall: false, side_same: true, side_size: 100, status: Default::default(), search: Default::default(), start_main_only: false, autohide: false, hide_on_typing: false, opaque: false, window_titles: false, opacity: None, app_theme: false, theme_solid: false, popup_no_glass: false, radius: 24, magnify: crate::settings::DockMagnify::Full, text_color: None, pins_main_only: false }
+-        Prefs { reserve, maximized_backdrop: Default::default(), backdrop_always: false, hide_maximized: false, position: rf_win::dock::layout::DockEdge::Bottom, city: city.into(), location: false, size: Default::default(), all_monitors: true, apps_where: crate::settings::DockAppsWhere::All, pins_left: false, apps_left: false, left_centre: None, side_tall: false, side_same: true, side_size: 100, status: Default::default(), search: Default::default(), start_main_only: false, autohide: false, opaque: false, window_titles: false, opacity: None, app_theme: false, theme_solid: false, popup_no_glass: false, radius: 24, edge_gap: 4, magnify: crate::settings::DockMagnify::Full, text_color: None, pins_main_only: false }
++        Prefs { reserve, maximized_backdrop: Default::default(), backdrop_always: false, hide_maximized: false, position: rf_win::dock::layout::DockEdge::Bottom, city: city.into(), location: false, size: Default::default(), all_monitors: true, apps_where: crate::settings::DockAppsWhere::All, pins_left: false, apps_left: false, left_centre: None, side_tall: false, side_same: true, side_size: 100, status: Default::default(), search: Default::default(), start_main_only: false, autohide: false, hide_on_typing: false, opaque: false, window_titles: false, opacity: None, app_theme: false, theme_solid: false, popup_no_glass: false, radius: 24, edge_gap: 4, magnify: crate::settings::DockMagnify::Full, text_color: None, pins_main_only: false }
      }
  
      #[test]
-@@ -3260,19 +3369,19 @@ mod tests {
+@@ -3463,19 +3572,19 @@ mod tests {
          use std::time::Instant;
          let t0 = Instant::now();
          // away below the edge: the bottom edge or an open panel brings it up, anything else leaves it away
@@ -996,7 +995,7 @@ index fc608a3c..709c1640 100644
          // and with the setting on it reserves no band
          let mut p = prefs(true, "");
          assert!(p.reserves());
-@@ -3280,6 +3389,34 @@ mod tests {
+@@ -3483,6 +3592,34 @@ mod tests {
          assert!(!p.reserves());
      }
  
@@ -1031,7 +1030,7 @@ index fc608a3c..709c1640 100644
      #[test]
      fn auto_hide_waits_for_the_pointer_to_stay_at_the_edge() {
          use super::edge_held;
-@@ -3299,18 +3436,20 @@ mod tests {
+@@ -3502,18 +3639,20 @@ mod tests {
      #[test]
      fn preferences_come_from_the_settings_trimmed() {
          let s = Settings { dock_reserve: false, dock_weather_city: "  Erzincan ".into(), ..Default::default() };
@@ -1048,72 +1047,72 @@ index fc608a3c..709c1640 100644
      fn the_switch_for_the_position_changes_the_weather_source_like_the_city_does() {
          let base = prefs(true, "Ankara");
          let located = Prefs { location: true, ..base.clone() };
--        assert_eq!(changes(&base, &located), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
--        assert_eq!(changes(&located, &located), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &located), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&located, &located), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &located), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
+-        assert_eq!(changes(&located, &located), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &located), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&located, &located), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          // off by default, and the settings carry it through
          assert!(!Prefs::of(&Settings::default()).location);
          assert!(Prefs::of(&Settings { dock_weather_location: true, ..Default::default() }).location);
-@@ -3319,14 +3458,16 @@ mod tests {
+@@ -3522,14 +3661,16 @@ mod tests {
      #[test]
      fn only_what_changed_is_applied() {
          let base = prefs(true, "Ankara");
--        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
--        assert_eq!(changes(&base, &prefs(false, "Ankara")), Changes { reserve: true, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
--        assert_eq!(changes(&base, &prefs(true, "İzmir")), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
--        assert_eq!(changes(&base, &prefs(false, "")), Changes { reserve: true, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &prefs(false, "Ankara")), Changes { reserve: true, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &prefs(true, "İzmir")), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &prefs(false, "")), Changes { reserve: true, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
+-        assert_eq!(changes(&base, &prefs(false, "Ankara")), Changes { reserve: true, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
+-        assert_eq!(changes(&base, &prefs(true, "İzmir")), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
+-        assert_eq!(changes(&base, &prefs(false, "")), Changes { reserve: true, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &prefs(false, "Ankara")), Changes { reserve: true, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &prefs(true, "İzmir")), Changes { reserve: false, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &prefs(false, "")), Changes { reserve: true, city: true, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          let still = Prefs { magnify: crate::settings::DockMagnify::Off, ..base.clone() };
          assert!(changes(&base, &still).magnify, "issue 2431: the running dock redraws the icons when magnification changes");
          let bigger = Prefs { size: crate::dock::size_pref::DockSizePref::from_permille(1200), ..base.clone() };
--        assert_eq!(changes(&base, &bigger), Changes { reserve: false, city: false, size: true, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &bigger), Changes { reserve: false, city: false, size: true, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &bigger), Changes { reserve: false, city: false, size: true, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &bigger), Changes { reserve: false, city: false, size: true, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
 +        let typed = Prefs { hide_on_typing: true, ..base.clone() };
-+        assert_eq!(changes(&base, &typed), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: true, opaque: false, magnify: false, opacity: false });
++        assert_eq!(changes(&base, &typed), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: true, opaque: false, magnify: false, opacity: false, position: false });
      }
  
      /// What a window has before the first layout is the layout's own margins, times the dock's size factor.
-@@ -3357,12 +3498,12 @@ mod tests {
+@@ -3560,12 +3701,12 @@ mod tests {
      fn the_switch_and_the_apps_rule_are_changes_the_running_dock_acts_on() {
          let base = prefs(true, "Ankara");
          let off = Prefs { all_monitors: false, ..base.clone() };
--        assert_eq!(changes(&base, &off), Changes { reserve: false, city: false, size: false, monitors: true, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &off), Changes { reserve: false, city: false, size: false, monitors: true, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &off), Changes { reserve: false, city: false, size: false, monitors: true, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &off), Changes { reserve: false, city: false, size: false, monitors: true, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          let by_window = Prefs { apps_where: crate::settings::DockAppsWhere::Window, ..base.clone() };
--        assert_eq!(changes(&base, &by_window), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &by_window), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &by_window), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &by_window), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          let main_pins = Prefs { pins_main_only: true, ..base.clone() };
--        assert_eq!(changes(&base, &main_pins), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
--        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &main_pins), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &main_pins), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
+-        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &main_pins), Changes { reserve: false, city: false, size: false, monitors: false, apps: true, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &base), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
      }
  
      #[test]
-@@ -3370,11 +3511,11 @@ mod tests {
+@@ -3573,11 +3714,11 @@ mod tests {
          let base = prefs(true, "Ankara");
          assert!(changes(&base, &Prefs { window_titles: true, ..base.clone() }).apps, "task buttons lay the middle island out again");
          let tall = Prefs { side_tall: true, ..base.clone() };
--        assert_eq!(changes(&base, &tall), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: true, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &tall), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: true, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &tall), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: true, side_size: false, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &tall), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: true, side_size: false, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          let bigger_sides = Prefs { side_size: 125, ..base.clone() };
--        assert_eq!(changes(&base, &bigger_sides), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: true, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &bigger_sides), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: true, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &bigger_sides), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: true, status: false, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &bigger_sides), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: true, status: false, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          let reordered = Prefs { status: [vec!["volume".into()], Vec::new()], ..base.clone() };
--        assert_eq!(changes(&base, &reordered), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: true, search: false, autohide: false, opaque: false, magnify: false, opacity: false });
-+        assert_eq!(changes(&base, &reordered), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: true, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false });
+-        assert_eq!(changes(&base, &reordered), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: true, search: false, autohide: false, opaque: false, magnify: false, opacity: false, position: false });
++        assert_eq!(changes(&base, &reordered), Changes { reserve: false, city: false, size: false, monitors: false, apps: false, side: false, side_size: false, status: true, search: false, autohide: false, hide_on_typing: false, opaque: false, magnify: false, opacity: false, position: false });
          let hidden = Prefs { status: [Vec::new(), vec!["security".into()]], ..base.clone() };
          assert!(changes(&base, &hidden).status);
          // off and untouched by default, and the settings carry them through
 diff --git a/crates/rf-app/src/dock/mod.rs b/crates/rf-app/src/dock/mod.rs
-index 92ed5165..223ef2ad 100644
+index 27ad5630..8e98d3da 100644
 --- a/crates/rf-app/src/dock/mod.rs
 +++ b/crates/rf-app/src/dock/mod.rs
-@@ -207,6 +207,13 @@ pub fn is_fullscreen(cx: &App) -> bool {
+@@ -212,6 +212,13 @@ pub fn is_fullscreen(cx: &App) -> bool {
      host::any_fullscreen(cx)
  }
  
@@ -1128,10 +1127,10 @@ index 92ed5165..223ef2ad 100644
  pub(super) fn skip_power_confirmation_for(s: Option<&crate::settings::Settings>) -> bool {
      s.is_some_and(|s| s.dock_power_skip_confirmation)
 diff --git a/crates/rf-app/src/dock_page.rs b/crates/rf-app/src/dock_page.rs
-index 8e81fbff..5022b50d 100644
+index 64a87f40..48cbd99b 100644
 --- a/crates/rf-app/src/dock_page.rs
 +++ b/crates/rf-app/src/dock_page.rs
-@@ -346,6 +346,16 @@ pub(crate) fn entries() -> Vec<Entry> {
+@@ -351,6 +351,16 @@ pub(crate) fn entries() -> Vec<Entry> {
              Some(t!("Otomatik gizleme açıkken Dock bir anda kaybolmak yerine ekranın kenarından aşağı kayar ve yukarı kayarak geri gelir.")),
              Control::Switch(|s| s.dock_autohide_slide, |s, v| s.dock_autohide_slide = v),
          ),
@@ -1148,74 +1147,53 @@ index 8e81fbff..5022b50d 100644
          e(
              "dock-reveal-delay",
              "dock_reveal_delay",
-@@ -1732,7 +1742,7 @@ mod tests {
+@@ -1781,7 +1791,7 @@ mod tests {
          assert_eq!(secs, Section::ALL.to_vec(), "an empty section would be a heading with nothing under it");
          // the sections hold what the page promises
          let ids = |sec: Section| g.iter().find(|(s, _)| *s == sec).map(|(_, v)| v.iter().map(|e| e.field).collect::<Vec<_>>()).unwrap();
--        assert_eq!(ids(Section::General), ["dock_enabled", "dock_reserve", "dock_backdrop_always", "dock_maximized_backdrop", "dock_backdrop_hide_maximized", "dock_bar_app_theme", "shell_taskbar_fully_hidden", "dock_minimize_flight", "dock_position", "dock_size", "dock_side_tall", "dock_autohide", "dock_autohide_windows", "dock_autohide_delay", "dock_autohide_slide", "dock_reveal_delay", "dock_fullscreen_ignored_apps", "dock_opaque", "dock_opacity", "dock_adaptive_tone", "dock_icon_shadow", "dock_performance", "dock_show_desktop", "dock_gap_menu", "dock_hypertask", "dock_tray_compact", "dock_pins_left", "dock_apps_left", "dock_left_centre", "dock_left_centre_space", "dock_labels", "dock_text_color", "dock_tray_two_rows", "dock_tray_all_icons", "dock_all_monitors", "dock_magnify", "dock_lively", "dock_lock_icons", "dock_corner_radius", "dock_preview_size", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_switcher_hover_selects", "dock_switcher_glass", "dock_start_grow"]);
-+        assert_eq!(ids(Section::General), ["dock_enabled", "dock_reserve", "dock_backdrop_always", "dock_maximized_backdrop", "dock_backdrop_hide_maximized", "dock_bar_app_theme", "shell_taskbar_fully_hidden", "dock_minimize_flight", "dock_position", "dock_size", "dock_side_tall", "dock_autohide", "dock_autohide_windows", "dock_autohide_delay", "dock_autohide_slide", "dock_hide_on_typing", "dock_reveal_delay", "dock_fullscreen_ignored_apps", "dock_opaque", "dock_opacity", "dock_adaptive_tone", "dock_icon_shadow", "dock_performance", "dock_show_desktop", "dock_gap_menu", "dock_hypertask", "dock_tray_compact", "dock_pins_left", "dock_apps_left", "dock_left_centre", "dock_left_centre_space", "dock_labels", "dock_text_color", "dock_tray_two_rows", "dock_tray_all_icons", "dock_all_monitors", "dock_magnify", "dock_lively", "dock_lock_icons", "dock_corner_radius", "dock_preview_size", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_switcher_hover_selects", "dock_switcher_glass", "dock_start_grow"]);
+-        assert_eq!(ids(Section::General), ["dock_enabled", "dock_reserve", "dock_backdrop_always", "dock_maximized_backdrop", "dock_backdrop_hide_maximized", "dock_bar_app_theme", "shell_taskbar_fully_hidden", "dock_minimize_flight", "dock_position", "dock_size", "dock_side_tall", "dock_autohide", "dock_autohide_windows", "dock_autohide_delay", "dock_autohide_slide", "dock_reveal_delay", "dock_fullscreen_ignored_apps", "dock_opaque", "dock_opacity", "dock_adaptive_tone", "dock_icon_shadow", "dock_performance", "dock_show_desktop", "dock_gap_menu", "dock_edge_gap", "dock_hypertask", "dock_tray_compact", "dock_pins_left", "dock_apps_left", "dock_left_centre", "dock_left_centre_space", "dock_labels", "dock_text_color", "dock_tray_two_rows", "dock_tray_all_icons", "dock_all_monitors", "dock_magnify", "dock_lively", "dock_lock_icons", "dock_corner_radius", "dock_preview_size", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_switcher_hover_selects", "dock_switcher_leave_grave", "dock_switcher_glass", "dock_start_grow"]);
++        assert_eq!(ids(Section::General), ["dock_enabled", "dock_reserve", "dock_backdrop_always", "dock_maximized_backdrop", "dock_backdrop_hide_maximized", "dock_bar_app_theme", "shell_taskbar_fully_hidden", "dock_minimize_flight", "dock_position", "dock_size", "dock_side_tall", "dock_autohide", "dock_autohide_windows", "dock_autohide_delay", "dock_autohide_slide", "dock_hide_on_typing", "dock_reveal_delay", "dock_fullscreen_ignored_apps", "dock_opaque", "dock_opacity", "dock_adaptive_tone", "dock_icon_shadow", "dock_performance", "dock_show_desktop", "dock_gap_menu", "dock_edge_gap", "dock_hypertask", "dock_tray_compact", "dock_pins_left", "dock_apps_left", "dock_left_centre", "dock_left_centre_space", "dock_labels", "dock_text_color", "dock_tray_two_rows", "dock_tray_all_icons", "dock_all_monitors", "dock_magnify", "dock_lively", "dock_lock_icons", "dock_corner_radius", "dock_preview_size", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_switcher_hover_selects", "dock_switcher_leave_grave", "dock_switcher_glass", "dock_start_grow"]);
          assert_eq!(ids(Section::Left), ["dock_own_start", "dock_start_icon", "dock_start_main_only", "dock_start_app_overview", "dock_start_recommended", "dock_start_size", "dock_power_skip_confirmation", "dock_search", "dock_search_hypersearch", "dock_win_search", "shell_clip_panel", "dock_weather_city"]);
-         assert_eq!(ids(Section::Middle), ["dock_hyperisland", "dock_hover_previews", "dock_preview_middle_close", "dock_app_menu", "dock_thin_when_maximized", "dock_keep_thin_on_hover", "dock_compact_when_thin", "dock_window_titles", "dock_window_title_size", "dock_apps_where", "dock_pins_main_only", "dock_hide_recycle_bin", "dock_hide_downloads", "dock_show_task_manager", "dock_running_divider", "dock_recent_apps", "dock_app_badges", "dock_ignored_apps"]);
+         assert_eq!(ids(Section::Middle), ["dock_hyperisland", "dock_hover_previews", "dock_preview_middle_close", "dock_app_menu", "dock_thin_when_maximized", "dock_middle_low", "dock_keep_thin_on_hover", "dock_compact_when_thin", "dock_window_titles", "dock_window_title_size", "dock_apps_where", "dock_pins_main_only", "dock_hide_recycle_bin", "dock_hide_downloads", "dock_show_task_manager", "dock_running_divider", "dock_recent_apps", "dock_app_badges", "dock_attention_bounce", "dock_ignored_apps"]);
          assert_eq!(ids(Section::Right), ["dock_own_control_centre", "dock_volume_preview_sound", "dock_volume_mixer", "dock_volume_right_click_menu", "dock_own_calendar", "dock_calendar_url", "dock_own_notifications", "dock_battery_level", "dock_clock_seconds", "dock_clock_hide_date", "dock_language_hint"]);
 diff --git a/crates/rf-app/src/i18n_en.rs b/crates/rf-app/src/i18n_en.rs
-index f65a12ea..2296f2ee 100644
+index 7eb0e9e0..f5a35284 100644
 --- a/crates/rf-app/src/i18n_en.rs
 +++ b/crates/rf-app/src/i18n_en.rs
-@@ -3573,5 +3573,8 @@ pub const EN: &[(&str, &str)] = &[
+@@ -3639,6 +3639,9 @@ pub const EN: &[(&str, &str)] = &[
      // Restart and shut down without asking first (issue 3196)
      ("Yeniden başlat ve kapat sormadan çalışsın", "Restart and shut down without asking first"),
      ("Başlat panelinin ya da Dock menüsünün güç menüsünde Yeniden başlat ya da Kapat seçilince onay adımı atlanır", "Skip the confirmation step when choosing Restart or Shut down in the power menu of the Start panel or Dock menu"),
 +    // Typing hides the Dock (dock_hide_on_typing)
 +    ("Yazarken Dock'u gizle", "Hide the Dock while typing"),
 +    ("Klavyeden bir şey yazmaya başladığınızda Dock kayarak gizlenir. İmleci ekranın kenarına getirince ya da Dock'un bir paneli açılınca geri gelir.", "When you start typing on the keyboard, the Dock slides away. It comes back when the pointer reaches the screen edge or a Dock panel opens."),
+     // Opt-in right-to-left languages (issue 2481, discussion 4246)
+     ("Sağdan sola yerleşim yeni: bazı yerler henüz soldan sağa okunabilir.", "The right-to-left layout is new: some places may still read left to right."),
  ];
- 
-diff --git a/crates/rf-app/src/settings.rs b/crates/rf-app/src/settings.rs
-index f7dd4fd1..32768828 100644
---- a/crates/rf-app/src/settings.rs
-+++ b/crates/rf-app/src/settings.rs
-@@ -1891,6 +1891,9 @@ pub struct Settings {
-     /// With auto-hide on: the dock slides down over the screen's edge and back up instead of vanishing and appearing at once (off).
-     /// Pa.One1 on Discord, 2026-12-05: "Transitions (slide down) in autohide".
-     pub dock_autohide_slide: bool,
-+    /// Typing on the keyboard hides the dock: when a key that types text is pressed (in any program), the dock slides away until the
-+    /// pointer reaches the screen's edge or a Dock panel opens (on by default; works without `dock_autohide` and needs `dock_enabled`).
-+    pub dock_hide_on_typing: bool,
-     /// With a dock on every monitor: the Start button is on the main screen's dock only, and Start (its button, the Windows key, the
-     /// corner, a search) always opens there (off; issue 907, as Windows' taskbar can be set).
-     pub dock_start_main_only: bool,
-@@ -2563,6 +2566,7 @@ impl Default for Settings {
-             dock_autohide_windows: false,
-             dock_autohide_delay: 9,
-             dock_autohide_slide: false,
-+            dock_hide_on_typing: true,
-             dock_start_main_only: false,
-             dock_calendar_url: String::new(),
-             dock_reveal_delay: 0,
 diff --git a/crates/rf-app/src/settings_reset.rs b/crates/rf-app/src/settings_reset.rs
-index cf8f454f..3e0ff415 100644
+index dbffa605..f0f51d96 100644
 --- a/crates/rf-app/src/settings_reset.rs
 +++ b/crates/rf-app/src/settings_reset.rs
-@@ -225,7 +225,7 @@ const FIELD_NAMES: &[&str] = &[
+@@ -231,7 +231,7 @@ const FIELD_NAMES: &[&str] = &[
      "dock_volume_preview_sound", "dock_volume_right_click_menu", "dock_cc_hidden", "dock_own_calendar", "dock_own_notifications", 
      "dock_status_order", "dock_status_hidden", "dock_side_tall", "dock_side_same", 
      "dock_side_size", "dock_autohide", "dock_autohide_windows", "dock_autohide_delay", 
 -    "dock_autohide_slide", "dock_start_main_only", "dock_calendar_url", "dock_opaque", 
 +    "dock_autohide_slide", "dock_hide_on_typing", "dock_start_main_only", "dock_calendar_url", "dock_opaque", 
-     "dock_adaptive_tone", "dock_performance", "dock_show_desktop", "dock_hypertask", "hypertask_key", 
+     "dock_adaptive_tone", "dock_performance", "dock_show_desktop", "dock_hypertask", "hypertask_key", "hypersnip_snip", 
      "dock_clock_seconds", "dock_clock_hide_date", "dock_battery_level", "dock_labels", "dock_text_color", "dock_pins_left", "dock_apps_left", 
      "dock_hide_places", "dock_hide_recycle_bin", "dock_hide_downloads", "dock_running_divider", "dock_recent_apps", 
-@@ -280,7 +280,7 @@ const FIELDS_ON: &[(Sub, &[&str])] = &[
+@@ -286,7 +286,7 @@ const FIELDS_ON: &[(Sub, &[&str])] = &[
      (Sub::HyperMouse, &["cursor_blur", "cursor_blur_hide", "cursor_blur_length", "cursor_blur_opacity", "cursor_blur_speed", "cursor_shake"]),
      (Sub::HyperSearch, &["quick_search", "quick_search_bookmarks", "quick_search_file_limit", "quick_search_keys", "quick_search_recent", "web_search"]),
      (Sub::FileSearch, &["index_clouds", "index_drives", "index_excluded", "index_hard_drives", "name_index", "search_index"]),
--    (Sub::DockGeneral, &["dock_adaptive_tone", "dock_all_monitors", "dock_apps_left", "dock_autohide", "dock_autohide_delay", "dock_autohide_slide", "dock_autohide_windows", "dock_backdrop_always", "dock_corner_radius", "dock_enabled", "dock_gap_menu", "dock_hypertask", "dock_labels", "dock_text_color", "dock_lively", "dock_lock_icons", "dock_magnify", "dock_maximized_backdrop", "dock_minimize_flight", "dock_opaque", "dock_performance", "dock_pins_left", "dock_position", "dock_preview_size", "dock_reserve", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_show_desktop", "dock_side_same", "dock_side_size", "dock_side_tall", "dock_size", "dock_start_grow", "dock_switcher_hover_selects", "dock_tray_compact", "dock_tray_two_rows", "dock_weather_location", "shell_desktop_cover", "shell_hide_taskbar", "shell_own_switcher", "shell_taskbar_fully_hidden", "shell_tray_host", "shell_win_key"]),
-+    (Sub::DockGeneral, &["dock_adaptive_tone", "dock_all_monitors", "dock_apps_left", "dock_autohide", "dock_autohide_delay", "dock_autohide_slide", "dock_autohide_windows", "dock_backdrop_always", "dock_corner_radius", "dock_enabled", "dock_gap_menu", "dock_hide_on_typing", "dock_hypertask", "dock_labels", "dock_text_color", "dock_lively", "dock_lock_icons", "dock_magnify", "dock_maximized_backdrop", "dock_minimize_flight", "dock_opaque", "dock_performance", "dock_pins_left", "dock_position", "dock_preview_size", "dock_reserve", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_show_desktop", "dock_side_same", "dock_side_size", "dock_side_tall", "dock_size", "dock_start_grow", "dock_switcher_hover_selects", "dock_tray_compact", "dock_tray_two_rows", "dock_weather_location", "shell_desktop_cover", "shell_hide_taskbar", "shell_own_switcher", "shell_taskbar_fully_hidden", "shell_tray_host", "shell_win_key"]),
+-    (Sub::DockGeneral, &["dock_adaptive_tone", "dock_all_monitors", "dock_apps_left", "dock_autohide", "dock_autohide_delay", "dock_autohide_slide", "dock_autohide_windows", "dock_backdrop_always", "dock_corner_radius", "dock_edge_gap", "dock_enabled", "dock_gap_menu", "dock_hypertask", "dock_labels", "dock_text_color", "dock_lively", "dock_lock_icons", "dock_magnify", "dock_maximized_backdrop", "dock_minimize_flight", "dock_opaque", "dock_performance", "dock_pins_left", "dock_position", "dock_preview_size", "dock_reserve", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_show_desktop", "dock_side_same", "dock_side_size", "dock_side_tall", "dock_size", "dock_start_grow", "dock_switcher_hover_selects", "dock_switcher_leave_grave", "dock_tray_compact", "dock_tray_two_rows", "dock_weather_location", "shell_desktop_cover", "shell_hide_taskbar", "shell_own_switcher", "shell_taskbar_fully_hidden", "shell_tray_host", "shell_win_key"]),
++    (Sub::DockGeneral, &["dock_adaptive_tone", "dock_all_monitors", "dock_apps_left", "dock_autohide", "dock_autohide_delay", "dock_autohide_slide", "dock_autohide_windows", "dock_backdrop_always", "dock_corner_radius", "dock_edge_gap", "dock_enabled", "dock_gap_menu", "dock_hide_on_typing", "dock_hypertask", "dock_labels", "dock_text_color", "dock_lively", "dock_lock_icons", "dock_magnify", "dock_maximized_backdrop", "dock_minimize_flight", "dock_opaque", "dock_performance", "dock_pins_left", "dock_position", "dock_preview_size", "dock_reserve", "dock_scroll_volume", "dock_scroll_volume_overall", "dock_show_desktop", "dock_side_same", "dock_side_size", "dock_side_tall", "dock_size", "dock_start_grow", "dock_switcher_hover_selects", "dock_switcher_leave_grave", "dock_tray_compact", "dock_tray_two_rows", "dock_weather_location", "shell_desktop_cover", "shell_hide_taskbar", "shell_own_switcher", "shell_taskbar_fully_hidden", "shell_tray_host", "shell_win_key"]),
      (Sub::DockLeft, &["dock_own_start", "dock_power_skip_confirmation", "dock_search", "dock_search_hypersearch", "dock_start_main_only", "dock_start_recommended", "dock_start_size", "dock_weather_location", "shell_clip_panel"]),
-     (Sub::DockMiddle, &["dock_app_badges", "dock_app_menu", "dock_apps_where", "dock_compact_when_thin", "dock_hide_downloads", "dock_hide_recycle_bin", "dock_hover_previews", "dock_ignored_apps", "dock_pins_main_only", "dock_preview_middle_close", "dock_recent_apps", "dock_running_divider", "dock_thin_when_maximized", "dock_window_title_size"]),
+     (Sub::DockMiddle, &["dock_app_badges", "dock_app_menu", "dock_apps_where", "dock_attention_bounce", "dock_compact_when_thin", "dock_hide_downloads", "dock_hide_recycle_bin", "dock_hover_previews", "dock_ignored_apps", "dock_middle_low", "dock_pins_main_only", "dock_preview_middle_close", "dock_recent_apps", "dock_running_divider", "dock_thin_when_maximized", "dock_window_title_size"]),
      (Sub::DockRight, &["dock_battery_level", "dock_calendar_url", "dock_cc_hidden", "dock_clock_hide_date", "dock_clock_seconds", "dock_own_calendar", "dock_own_control_centre", "dock_own_notifications", "dock_status_hidden", "dock_status_order", "dock_volume_preview_sound", "dock_volume_right_click_menu"]),
 diff --git a/crates/rf-app/src/shell/keylayer.rs b/crates/rf-app/src/shell/keylayer.rs
-index 24e7c710..17c09a8a 100644
+index a797e57e..11409e2f 100644
 --- a/crates/rf-app/src/shell/keylayer.rs
 +++ b/crates/rf-app/src/shell/keylayer.rs
 @@ -1,14 +1,16 @@
@@ -1317,7 +1295,7 @@ index 24e7c710..17c09a8a 100644
          if role == Role::Dock {
              note_hook(win, alt, true);
          }
-@@ -670,18 +699,19 @@ fn apply(cx: &mut App, role: Role) {
+@@ -673,18 +702,19 @@ fn apply(cx: &mut App, role: Role) {
      let (own_cc, own_notes) = cx.try_global::<Settings>().map_or((false, false), |s| (s.dock_own_control_centre, s.dock_own_notifications));
      let host = cx.global_mut::<KeysHost>();
      host.service.set_panels(role == Role::Dock && win && dock_enabled && own_cc, role == Role::Dock && win && dock_enabled && own_notes);
@@ -1340,7 +1318,7 @@ index 24e7c710..17c09a8a 100644
              }
              if line != host.last_ready {
                  log::info!("{line}");
-@@ -804,7 +834,7 @@ mod win_e_tests {
+@@ -811,7 +841,7 @@ mod win_e_tests {
  #[cfg(test)]
  mod tests {
      // (explicit names: `super::*` would bring in the toolkit's own `test` attribute, which replaces the standard one)
@@ -1349,7 +1327,7 @@ index 24e7c710..17c09a8a 100644
      use rf_win::shellhost::input_panel::View;
      use rf_win::switcher::chord::{Effect, Scope};
      use rf_win::winkey::fakes::FakeCanary;
-@@ -842,6 +872,7 @@ mod tests {
+@@ -849,6 +879,7 @@ mod tests {
          layouts: u32,
          apps: Vec<u8>,
          searches: u32,
@@ -1357,7 +1335,7 @@ index 24e7c710..17c09a8a 100644
      }
  
      impl Actions for Fake {
-@@ -916,6 +947,10 @@ mod tests {
+@@ -923,6 +954,10 @@ mod tests {
              self.closed += 1;
              std::mem::take(&mut self.switcher_up)
          }
@@ -1368,7 +1346,7 @@ index 24e7c710..17c09a8a 100644
          fn log(&mut self, line: &str) {
              self.lines.push(line.to_string());
          }
-@@ -1287,8 +1322,29 @@ mod tests {
+@@ -1294,8 +1329,29 @@ mod tests {
  
      #[test]
      fn the_ready_line_says_what_each_key_does_and_names_no_key_code() {
@@ -1401,8 +1379,30 @@ index 24e7c710..17c09a8a 100644
 +        assert_eq!((f.typings, f.lines.clone()), (0, vec!["typing: would hide the Dock (log only)".to_string()]), "log only: nothing hides");
      }
  }
+diff --git a/crates/rf-settings/src/lib.rs b/crates/rf-settings/src/lib.rs
+index 69b10f54..49b1a97f 100644
+--- a/crates/rf-settings/src/lib.rs
++++ b/crates/rf-settings/src/lib.rs
+@@ -2086,6 +2086,9 @@ pub struct Settings {
+     /// With auto-hide on: the dock slides down over the screen's edge and back up instead of vanishing and appearing at once (off).
+     /// Pa.One1 on Discord, 2026-12-05: "Transitions (slide down) in autohide".
+     pub dock_autohide_slide: bool,
++    /// Typing on the keyboard hides the dock: when a key that types text is pressed (in any program), the dock slides away until the
++    /// pointer reaches the screen's edge or a Dock panel opens (on by default; works without `dock_autohide` and needs `dock_enabled`).
++    pub dock_hide_on_typing: bool,
+     /// With a dock on every monitor: the Start button is on the main screen's dock only, and Start (its button, the Windows key, the
+     /// corner, a search) always opens there (off; issue 907, as Windows' taskbar can be set).
+     pub dock_start_main_only: bool,
+@@ -2787,6 +2790,7 @@ impl Default for Settings {
+             dock_autohide_windows: false,
+             dock_autohide_delay: 9,
+             dock_autohide_slide: false,
++            dock_hide_on_typing: true,
+             dock_start_main_only: false,
+             dock_calendar_url: String::new(),
+             dock_reveal_delay: 0,
 diff --git a/crates/rf-win/src/winkey/layer.rs b/crates/rf-win/src/winkey/layer.rs
-index 75964cd3..f4c7901c 100644
+index fe4de3f1..02272ed1 100644
 --- a/crates/rf-win/src/winkey/layer.rs
 +++ b/crates/rf-win/src/winkey/layer.rs
 @@ -34,6 +34,12 @@
@@ -1482,7 +1482,7 @@ index 75964cd3..f4c7901c 100644
      /// The clipboard panel's keys (rule 9). `Some(swallow)` when the event is one of its keys and was decided here, `None` otherwise.
      fn clip_step(&mut self, k: &RawKey, stale: bool, log_only: bool) -> Option<bool> {
          let Some(key) = ClipKey::from_vk(k.vk) else {
-@@ -476,6 +513,25 @@ fn combo_slot(vk: u32) -> Option<usize> {
+@@ -494,6 +531,25 @@ fn combo_slot(vk: u32) -> Option<usize> {
      }
  }
  
@@ -1508,7 +1508,7 @@ index 75964cd3..f4c7901c 100644
  #[cfg(test)]
  mod tests {
      use super::*;
-@@ -2134,4 +2190,136 @@ mod tests {
+@@ -2229,4 +2285,136 @@ mod tests {
          r.win_up(VK_LWIN);
          assert_eq!(r.posted(), vec![Posted::WinCombo(Combo::InputPanel(View::Clipboard))]);
      }
@@ -1697,7 +1697,7 @@ index e4cac40a..a8f5f8fc 100644
          let mut v = vec![Effect::Choose, Effect::Cancel, Effect::Close];
          for scope in [Scope::AllWindows, Scope::ThisApp] {
 diff --git a/crates/rf-win/src/winkey/service.rs b/crates/rf-win/src/winkey/service.rs
-index aa847cf4..f408a8c2 100644
+index c11e42b4..be925bc5 100644
 --- a/crates/rf-win/src/winkey/service.rs
 +++ b/crates/rf-win/src/winkey/service.rs
 @@ -2,8 +2,8 @@
@@ -1711,24 +1711,24 @@ index aa847cf4..f408a8c2 100644
  //! (called at quit) and `Drop` remove it too. A process that is killed loses its hooks with it: Windows' own behaviour is back at once.
  //!
  //! HOW A DROPPED HOOK IS NOTICED. Windows removes a low-level hook without a word when its callback is too slow; ours never waits, so
-@@ -187,6 +187,8 @@ pub struct KeyService<F: KeyFeed> {
-     panels: (bool, bool),
-     /// Ctrl+Shift+Esc is wanted (see `set_task_manager`).
+@@ -189,6 +189,8 @@ pub struct KeyService<F: KeyFeed> {
      task_manager: bool,
+     /// Alt+` is left to the program in front (see `set_grave_left`).
+     grave_left: bool,
 +    /// A typing key is to be posted as `Posted::Typing` (see `set_typing`).
 +    typing: bool,
      mask_failures_logged: u32,
      /// Consecutive beats at which the chord was held and the keyboard said Alt was up.
      chord_strikes: u8,
-@@ -228,6 +230,7 @@ impl<F: KeyFeed> KeyService<F> {
-             search: false,
+@@ -231,6 +233,7 @@ impl<F: KeyFeed> KeyService<F> {
              panels: (false, false),
              task_manager: false,
+             grave_left: false,
 +            typing: false,
              mask_failures_logged: 0,
              chord_strikes: 0,
              unanswered_strikes: 0,
-@@ -246,7 +249,7 @@ impl<F: KeyFeed> KeyService<F> {
+@@ -249,7 +252,7 @@ impl<F: KeyFeed> KeyService<F> {
          self.running.is_some() && self.feed.running()
      }
  
@@ -1737,7 +1737,7 @@ index aa847cf4..f408a8c2 100644
      pub fn shared(&self) -> Option<Arc<Shared>> {
          self.running.as_ref().map(|r| r.shared.clone())
      }
-@@ -264,8 +267,8 @@ impl<F: KeyFeed> KeyService<F> {
+@@ -267,8 +270,8 @@ impl<F: KeyFeed> KeyService<F> {
      /// removes everything when both are off. An error is a hook that could not be installed; the service keeps trying at its beats
      /// (within the limits above) as long as a setting is on.
      pub fn set_wanted(&mut self, win_key: bool, own_switcher: bool) -> anyhow::Result<()> {
@@ -1748,10 +1748,10 @@ index aa847cf4..f408a8c2 100644
              return Ok(());
          }
          if self.running.is_none() {
-@@ -285,12 +288,13 @@ impl<F: KeyFeed> KeyService<F> {
-             shared.set_search(self.search);
+@@ -289,12 +292,13 @@ impl<F: KeyFeed> KeyService<F> {
              shared.set_panels(self.panels.0, self.panels.1);
              shared.set_task_manager(self.task_manager);
+             shared.set_grave_left(self.grave_left);
 +            shared.set_typing(self.typing);
              let stop = Arc::new(std::sync::atomic::AtomicBool::new(false));
              let dispatcher = spawn_dispatcher(shared.clone(), stop.clone(), self.deliver.clone());
@@ -1763,7 +1763,7 @@ index aa847cf4..f408a8c2 100644
              return self.install();
          }
          if let Some(r) = &self.running {
-@@ -360,6 +364,15 @@ impl<F: KeyFeed> KeyService<F> {
+@@ -373,6 +377,15 @@ impl<F: KeyFeed> KeyService<F> {
          }
      }
  
@@ -1779,7 +1779,7 @@ index aa847cf4..f408a8c2 100644
      /// The interface thread is alive: stamps the heartbeat, hands over whether a full-screen program is in front, and checks that the
      /// hook is still being called. Call it every [`HEARTBEAT_EVERY_MS`](super::shared::HEARTBEAT_EVERY_MS).
      pub fn heartbeat(&mut self, fullscreen: bool) -> Beat {
-@@ -1116,6 +1129,36 @@ mod tests {
+@@ -1130,6 +1143,36 @@ mod tests {
          }
      }
  
@@ -1817,27 +1817,27 @@ index aa847cf4..f408a8c2 100644
      fn the_service_never_asks_for_the_real_hook_in_tests() {
          // The real service is constructed (nothing is installed by that) and dropped without a setting having been on.
 diff --git a/crates/rf-win/src/winkey/shared.rs b/crates/rf-win/src/winkey/shared.rs
-index 62c5b2b5..2b9b68fb 100644
+index 51605b77..e15112d0 100644
 --- a/crates/rf-win/src/winkey/shared.rs
 +++ b/crates/rf-win/src/winkey/shared.rs
-@@ -106,6 +106,8 @@ pub struct Shared {
-     clip_until: AtomicU64,
-     /// Ctrl+Shift+Esc is ours: it opens the HyperTask add-on instead of Windows' Task Manager (a setting, off unless asked for).
-     task_manager_on: AtomicBool,
+@@ -109,6 +109,8 @@ pub struct Shared {
+     /// Alt+` (the key above Tab) is left to the program in front: it does not open the switcher (a setting, off unless asked for;
+     /// issue 4712). An open switcher still steps with it.
+     grave_left: AtomicBool,
 +    /// A key that types text tells the interface the user is typing, so that the dock can hide on typing (`dock_hide_on_typing`).
 +    typing_on: AtomicBool,
      log_only: AtomicBool,
      fullscreen: AtomicBool,
-     /// The clock's reading at the last heartbeat, plus one (0: never stamped).
-@@ -143,6 +145,7 @@ impl Shared {
-             search_on: AtomicBool::new(false),
+     /// A remote-desktop client is in front (issue 4182): Alt+Tab and the Windows key are the remote computer's.
+@@ -149,6 +151,7 @@ impl Shared {
              panels_on: AtomicU8::new(0),
              task_manager_on: AtomicBool::new(false),
+             grave_left: AtomicBool::new(false),
 +            typing_on: AtomicBool::new(false),
              clip_until: AtomicU64::new(0),
              log_only: AtomicBool::new(log_only),
              fullscreen: AtomicBool::new(false),
-@@ -291,11 +294,20 @@ impl Shared {
+@@ -298,6 +301,10 @@ impl Shared {
          self.task_manager_on.load(Ordering::Relaxed)
      }
  
@@ -1848,6 +1848,8 @@ index 62c5b2b5..2b9b68fb 100644
      /// Ctrl+Shift+Esc is to be taken ([`Shared::task_manager_on`]).
      pub fn set_task_manager(&self, on: bool) {
          self.task_manager_on.store(on, Ordering::Relaxed);
+@@ -312,6 +319,11 @@ impl Shared {
+         self.grave_left.store(on, Ordering::Relaxed);
      }
  
 +    /// Typing keys are to be posted as `Posted::Typing` ([`Shared::typing_on`]).
@@ -1858,7 +1860,7 @@ index 62c5b2b5..2b9b68fb 100644
      /// Win+A and Win+N are to be taken ([`Shared::panel_on`]).
      pub fn set_panels(&self, control_centre: bool, notifications: bool) {
          self.panels_on.store(u8::from(control_centre) | (u8::from(notifications) << 1), Ordering::Relaxed);
-@@ -516,6 +528,16 @@ mod tests {
+@@ -543,6 +555,16 @@ mod tests {
          assert!(Shared::new(Arc::new(Clock::manual()), true).log_only());
      }
  
